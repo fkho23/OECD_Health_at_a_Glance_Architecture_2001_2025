@@ -1,8 +1,10 @@
 # Information architecture of OECD *Health at a Glance*, 2001–2025
 
-Code, inputs and derived data for the manuscript *Longitudinal Analysis of the Information Architecture of OECD Health at a Glance Reports, 2001–2025: A Document-Structure Study* (Furkan Karahüseyinoğlu, Mehmet Tevfik Ağdaş, Mehmet Şahin Açıkkapı; Munzur University, Tunceli, Türkiye). The manuscript has not yet been peer reviewed.
+Code, inputs and derived data for the manuscript *Longitudinal Analysis of the Information Architecture of OECD Health at a Glance Reports, 2001–2025: A Document-Structure Study*. The manuscript has not yet been peer reviewed.
 
 The study measures how 13 editions of the report are built: contents hierarchy, allocation of pages, indicator units, text density, in-text references and links to data.
+
+Repository: Furkan Karahüseyinoğlu, Munzur University, Tunceli, Türkiye (ORCID 0000-0003-1641-2387). Archive: https://doi.org/10.5281/zenodo.24902205
 
 ## Contents
 
