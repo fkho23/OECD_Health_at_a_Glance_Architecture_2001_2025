@@ -1,0 +1,33 @@
+{
+ "title": "Information architecture of OECD Health at a Glance, 2001–2025: code and derived data",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "description": "Code, inputs and derived data for a study of the document structure of 13 editions of the OECD report Health at a Glance (2001–2025): contents hierarchy, allocation of pages, indicator units, text density, in-text references and links to data. The reports and their extracted full text are not redistributed; DOIs, addresses and SHA-256 checksums are included.",
+ "creators": [
+  {
+   "name": "Karahüseyinoğlu, Furkan",
+   "affiliation": "Munzur University",
+   "orcid": "0000-0003-1641-2387"
+  },
+  {
+   "name": "Ağdaş, Mehmet Tevfik",
+   "affiliation": "Munzur University"
+  },
+  {
+   "name": "Açıkkapı, Mehmet Şahin",
+   "affiliation": "Munzur University"
+  }
+ ],
+ "license": "mit",
+ "access_right": "open",
+ "language": "eng",
+ "keywords": [
+  "OECD",
+  "Health at a Glance",
+  "health statistics",
+  "document structure",
+  "information architecture",
+  "reproducibility"
+ ],
+ "notes": "Code: MIT. Derived data, tables, figures and documentation: CC BY 4.0."
+}

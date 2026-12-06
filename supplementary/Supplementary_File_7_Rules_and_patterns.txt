@@ -1,0 +1,97 @@
+SUPPLEMENTARY FILE 7
+Rules, thresholds and regular expressions used in the analysis
+Longitudinal Analysis of the Information Architecture of OECD Health at a Glance Reports, 2001–2025: A Document-Structure Study
+
+Patterns are written in Python syntax (module re). All were applied without regard to case unless stated. The code that contains them is in Supplementary File 8 (m3_pipeline.py and upstream_scripts/blockx.py).
+
+
+1. BLOCK TYPES (blockx 0.2.3)
+
+Body size is the most frequent font size of the document. "Size" is the size of a block relative to it. The first rule that fits gives the type.
+
+ 1  running header or footer   block in the top or bottom 7.5% of the page that recurs across pages, is an upper-case running head (under 90 characters), is a page number, or is short (under 140 characters) and not larger than 1.05 x body size
+ 2  figure caption (StatLink)  text with a StatLink address, under 160 characters
+ 3  figure caption             text that begins with Figure, Chart, Graph, Fig., Table, Box, Map or Infographic and a number, or with a number of the form 2.10.1 (or 3.2 in bold at body size)
+ 4  figure caption (note)      text that begins with Source, Sources, Note or Notes and a colon
+ 5  subheading                 "Definition(s)", "Definition and comparability", "Data limitations", "Comparability" and similar lines
+ 6  heading or subheading      size at least 1.18 x body size, under 250 characters, with letters; the largest size gives a heading, smaller ones a subheading
+ 7  table                      block inside a detected table (at least 2 columns and 3 rows, at least half of the cells filled, outside chart regions)
+ 8  body                       size within 16% of body size, at least 60 characters, fewer than 30% numeric tokens
+ 9  chart                      block inside a drawing or image region with under 200 characters or more than 50% numeric tokens
+10  subheading                 bold, size at least 0.95 x body size, under 160 characters, no final full stop
+11  footnote                   size up to 0.86 x body size, in the lower 40% of the page, begins with a note mark
+12  chart (low confidence)     more than 60% numeric tokens and under 120 characters, or size up to 0.9 x body size and under 80 characters
+13  body                       size within 16% of body size and at least 30 characters, or smaller print with at least 30 characters (low confidence)
+14  decorative                 image without text that covers more than 30% of the page
+
+Indicator definitions and bibliography are assigned afterwards from the heading under which a block stands. Every type is a rule-based assignment without a known error rate.
+
+
+2. LEVELS OF THE CONTENTS ENTRIES
+
+2.1 Title normalisation: lower case; characters other than letters, digits, spaces and full stops replaced by spaces; leading chapter or part numbers removed; spaces reduced.
+2.2 Match with the PDF outline: similarity (difflib.SequenceMatcher.ratio) of at least 0.8, after a deduction of 0.05 if the pages differ by more than 4.
+2.3 Level 1 if the matched outline entry is at the top level, otherwise level 2. Entries that begin with "References" and have no match: level 2.
+2.4 2011 edition (no outline): level 1 if the title matches ^\d+\. [A-Z] (case-sensitive) or is "Introduction", "List of Acronyms", "Bibliography", or begins with "Health System Char" or "Data Sources for Non"; otherwise level 2.
+2.5 The later of the two "Introduction" entries in the 2009 edition (a chapter introduction): level 2.
+2.6 Eighteen entries without a match: level by inspection (Supplementary File 1, sheet inspected_entries).
+2.7 Running heads removed from the contents: entries that begin with "Health at a Glance" (38 entries).
+
+
+3. TREE COMPARISON
+
+Root with level 1 entries as children and level 2 entries below the preceding level 1 entry. Node label = level. Zhang–Shasha distance with cost 1 for insertion, deletion and relabelling.
+Main specification: distance / number of nodes of the larger tree (root included).
+Alternatives: distance / sum of both sizes; level 1 entries only; without auxiliary entries; without the 18 inspected entries.
+Auxiliary entries:  ^(references|introduction|foreword|bibliograph|reader|executive|editorial|list of|annex|acknowledg)
+
+
+4. SECTION TYPES (first rule that fits the title of the top-level section)
+
+annexes and bibliography   ^annex|^bibliograph|^additional info|^health system char|^data sources
+thematic chapter           title contains: "what has driven", "pharmaceutical spending trend", "measuring what matter", "the health impact of", "digital health at", "which diseases"
+dashboard chapter          title contains: "indicator overview", "dashboards of"
+indicator chapter          ^(chapter |part )?(\d+|[ivx]+)[. ]
+front matter and summary   everything else, and the pages before the first top-level section
+
+A chapter is continued in the next edition if its title, without numbering, has a similarity of at least 0.8 with a chapter title there.
+
+
+5. INDICATOR UNITS
+
+Level 2 entries whose first page lies in an indicator chapter, except titles that begin with "References" or "Introduction".
+First page: best title match (at least 0.8) in the outline inside indicator chapters; printed contents for 2011.
+End: first page of the next unit or, for the last unit of a chapter, the end of the chapter.
+Pages after the second page of a last unit: "references" if a block begins with References; "blank" if the page has fewer than 40 words; "back matter" if it is one of the last three pages of the file; otherwise "other" (no case).
+Layout regularity: mean cosine similarity between all pairs of units, on the area of body, heading, subheading, indicator definition, chart, table, figure caption and footnote blocks; units with a span of 1 to 6 pages.
+
+
+6. IN-TEXT REFERENCES (blocks of type body)
+
+NUM (number of a figure or table)   (?:[A-Z]\.)?(?:\d+|[IVX]+)(?:\.\d+)+
+Figures, charts, graphs, tables     \b(figure|chart|graph|table)s?\s+(NUM)
+Other parts of the report           \bsee (?:also )?(?:the )?(?:chapter|section|annex|box|indicator|part)\b|\bin chapter \d+\b|\bbox \d+\.\d+
+First pattern (replaced, see audit) \bsee (?:also )?(?:chapter|section|annex|figure|table|box|indicator|the indicator|part)\b|\b(?:figure|table|box) \d+\.\d+\b|\bin chapter \d+\b|\bannex [a-z]\b
+
+The target of a reference is the first caption with the same number (captions first, then headings, then short body blocks of up to 220 characters that begin with the number). Sentences that begin with a figure number and a verb (shows, presents, reveals, illustrates, provides, indicates) or with "and" or an opening bracket are not captions.
+
+
+7. DATA LINKS
+
+DOI formats       10\.1787/(\d{11,12})(?![\d-])     numbers that begin with 978 (books) excluded
+stat.link format  stat\.link/([a-z0-9]+)
+Distinct addresses per edition; blocks of type bibliography excluded. The number used is the larger of printed and clickable addresses. For 2005–2009 the clickable StatLinks in the 12-digit format had been filed as plain DOI links and were added.
+First pattern (replaced, see audit): only the later formats, clickable annotations.
+Sample for the registration check: ten addresses per edition, 2005–2019, Python random.Random(2026).
+
+
+8. STATEMENTS IN THE REPORTS
+
+The first 25 pages of each edition were searched for statements on two-page presentation, annexes and StatLinks, and the passages found were read in context (Supplementary File 3).
+
+
+9. STATISTICS
+
+Kruskal–Wallis H with correction for ties; values rounded to 10 decimals before ranking. Exact p-value by enumeration of all assignments (main specification 4/4/5: 90,090; alternatives 4/3/6 and 3/4/6: 60,060 each).
+Kendall tau-b with 100,000 random permutations, numpy default_rng(2026), two-sided, p = (b + 1)/(B + 1).
+Benjamini–Hochberg and Holm adjustment across the 15 outcomes of each specification.

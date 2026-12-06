@@ -1,0 +1,6852 @@
+{
+"P01_HAG2001": {
+"printed_toc": [
+{
+"title": "Introduction",
+"printed_page": 7,
+"toc_physical_page": 7,
+"mapped_physical_page": 8
+},
+{
+"title": "1. Health status",
+"printed_page": 11,
+"toc_physical_page": 7,
+"mapped_physical_page": 5
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 12,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Life expectancy at age 65",
+"printed_page": 14,
+"toc_physical_page": 7,
+"mapped_physical_page": 14
+},
+{
+"title": "Infant mortality",
+"printed_page": 16,
+"toc_physical_page": 7,
+"mapped_physical_page": 16
+},
+{
+"title": "Premature mortality",
+"printed_page": 18,
+"toc_physical_page": 7,
+"mapped_physical_page": 18
+},
+{
+"title": "Self-reported general health",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 20
+},
+{
+"title": "2. Health care resources",
+"printed_page": 23,
+"toc_physical_page": 7,
+"mapped_physical_page": 17
+},
+{
+"title": "Practising physicians and nurses",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Inpatient and acute-care beds",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 25
+},
+{
+"title": "3. Health care utilisation",
+"printed_page": 29,
+"toc_physical_page": 7,
+"mapped_physical_page": 23
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 27
+},
+{
+"title": "Childhood immunisation",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "Admissions to hospitals and nursing homes",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "Average length of stay in acute care",
+"printed_page": 36,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "4. Expenditure on health",
+"printed_page": 39,
+"toc_physical_page": 7,
+"mapped_physical_page": 33
+},
+{
+"title": "Health expenditure",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Health expenditure in relation to Gross Domestic Product",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 39
+},
+{
+"title": "Responsibility for financing health care",
+"printed_page": 44,
+"toc_physical_page": 7,
+"mapped_physical_page": 41
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 46,
+"toc_physical_page": 7,
+"mapped_physical_page": 43
+},
+{
+"title": "5. Non-medical determinants of health",
+"printed_page": 49,
+"toc_physical_page": 7,
+"mapped_physical_page": 43
+},
+{
+"title": "Tobacco consumption",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 45
+},
+{
+"title": "Alcohol consumption",
+"printed_page": 52,
+"toc_physical_page": 7,
+"mapped_physical_page": 48
+},
+{
+"title": "Body weight",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 50
+},
+{
+"title": "6. Demographic and economic context",
+"printed_page": 57,
+"toc_physical_page": 7,
+"mapped_physical_page": 51
+},
+{
+"title": "Total population",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Share of the population aged 65 and over",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 55
+},
+{
+"title": "Gross Domestic Product per capita and income distribution",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 57
+},
+{
+"title": "Annex 1. Annex tables",
+"printed_page": 65,
+"toc_physical_page": 7,
+"mapped_physical_page": 59
+},
+{
+"title": "currencies to a common monetary unit and correcting for price inflation",
+"printed_page": 95,
+"toc_physical_page": 7,
+"mapped_physical_page": 88
+},
+{
+"title": "Annex 3. Main fields covered in OECD Health Data 2001",
+"printed_page": 97,
+"toc_physical_page": 7,
+"mapped_physical_page": 89
+},
+{
+"title": "Bibliography",
+"printed_page": 99,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+}
+]
+},
+"P02_HAG2003": {
+"printed_toc": [
+{
+"title": "Introduction",
+"printed_page": 7,
+"toc_physical_page": 6,
+"mapped_physical_page": 8
+},
+{
+"title": "Health status",
+"printed_page": 9,
+"toc_physical_page": 6,
+"mapped_physical_page": 10
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 10,
+"toc_physical_page": 6,
+"mapped_physical_page": 11
+},
+{
+"title": "Life expectancy at age 65",
+"printed_page": 12,
+"toc_physical_page": 6,
+"mapped_physical_page": 13
+},
+{
+"title": "Infant mortality",
+"printed_page": 14,
+"toc_physical_page": 6,
+"mapped_physical_page": 15
+},
+{
+"title": "Premature mortality",
+"printed_page": 16,
+"toc_physical_page": 6,
+"mapped_physical_page": 17
+},
+{
+"title": "All cancers, females and males",
+"printed_page": 18,
+"toc_physical_page": 6,
+"mapped_physical_page": 19
+},
+{
+"title": "Cancers among females",
+"printed_page": 20,
+"toc_physical_page": 6,
+"mapped_physical_page": 21
+},
+{
+"title": "Cancers among males",
+"printed_page": 22,
+"toc_physical_page": 6,
+"mapped_physical_page": 23
+},
+{
+"title": "Ischaemic heart disease, mortality",
+"printed_page": 24,
+"toc_physical_page": 6,
+"mapped_physical_page": 25
+},
+{
+"title": "AIDS, incidence and mortality",
+"printed_page": 26,
+"toc_physical_page": 6,
+"mapped_physical_page": 27
+},
+{
+"title": "Suicides",
+"printed_page": 28,
+"toc_physical_page": 6,
+"mapped_physical_page": 29
+},
+{
+"title": "Self-reported general health",
+"printed_page": 30,
+"toc_physical_page": 6,
+"mapped_physical_page": 31
+},
+{
+"title": "Infant health: low birth weight",
+"printed_page": 32,
+"toc_physical_page": 6,
+"mapped_physical_page": 33
+},
+{
+"title": "Health care resources and utilisation",
+"printed_page": 35,
+"toc_physical_page": 6,
+"mapped_physical_page": 35
+},
+{
+"title": "Practising physicians",
+"printed_page": 36,
+"toc_physical_page": 6,
+"mapped_physical_page": 36
+},
+{
+"title": "Practising nurses",
+"printed_page": 38,
+"toc_physical_page": 6,
+"mapped_physical_page": 38
+},
+{
+"title": "Acute and long-term care beds",
+"printed_page": 40,
+"toc_physical_page": 6,
+"mapped_physical_page": 40
+},
+{
+"title": "Diagnostic technologies: computed tomography (CT) and magnetic resonance imaging (MRI) scanners",
+"printed_page": 42,
+"toc_physical_page": 6,
+"mapped_physical_page": 42
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 44,
+"toc_physical_page": 6,
+"mapped_physical_page": 44
+},
+{
+"title": "Childhood immunisation",
+"printed_page": 46,
+"toc_physical_page": 6,
+"mapped_physical_page": 46
+},
+{
+"title": "Hospital discharges",
+"printed_page": 48,
+"toc_physical_page": 6,
+"mapped_physical_page": 48
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 50,
+"toc_physical_page": 6,
+"mapped_physical_page": 50
+},
+{
+"title": "Surgical procedures, ambulatory and inpatient",
+"printed_page": 52,
+"toc_physical_page": 6,
+"mapped_physical_page": 52
+},
+{
+"title": "Cardiovascular procedures",
+"printed_page": 54,
+"toc_physical_page": 6,
+"mapped_physical_page": 54
+},
+{
+"title": "Health expenditure and financing",
+"printed_page": 57,
+"toc_physical_page": 6,
+"mapped_physical_page": 56
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 58,
+"toc_physical_page": 6,
+"mapped_physical_page": 57
+},
+{
+"title": "Health expenditure in relation to gross domestic product (GDP)",
+"printed_page": 60,
+"toc_physical_page": 6,
+"mapped_physical_page": 59
+},
+{
+"title": "Health expenditure per capita, growth trends",
+"printed_page": 62,
+"toc_physical_page": 6,
+"mapped_physical_page": 61
+},
+{
+"title": "Sources of financing for health care",
+"printed_page": 64,
+"toc_physical_page": 6,
+"mapped_physical_page": 63
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 66,
+"toc_physical_page": 6,
+"mapped_physical_page": 65
+},
+{
+"title": "Non-medical determinants of health",
+"printed_page": 69,
+"toc_physical_page": 6,
+"mapped_physical_page": 67
+},
+{
+"title": "Tobacco consumption",
+"printed_page": 70,
+"toc_physical_page": 6,
+"mapped_physical_page": 68
+},
+{
+"title": "Alcohol consumption",
+"printed_page": 72,
+"toc_physical_page": 6,
+"mapped_physical_page": 70
+},
+{
+"title": "Body weight (obesity)",
+"printed_page": 74,
+"toc_physical_page": 6,
+"mapped_physical_page": 72
+},
+{
+"title": "Demographic and economic context",
+"printed_page": 77,
+"toc_physical_page": 6,
+"mapped_physical_page": 74
+},
+{
+"title": "Total population",
+"printed_page": 78,
+"toc_physical_page": 6,
+"mapped_physical_page": 75
+},
+{
+"title": "Share of the population aged 65 and over",
+"printed_page": 80,
+"toc_physical_page": 6,
+"mapped_physical_page": 77
+},
+{
+"title": "Fertility rates",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 79
+},
+{
+"title": "Gross domestic product (GDP)",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 81
+},
+{
+"title": "Annex 1. Annex tables",
+"printed_page": 87,
+"toc_physical_page": 7,
+"mapped_physical_page": 83
+},
+{
+"title": "Annex 2. Definition of health expenditure and methodological notes on data comparability",
+"printed_page": 141,
+"toc_physical_page": 7,
+"mapped_physical_page": 136
+},
+{
+"title": "Annex 3. List of variables in OECD Health Data 2003",
+"printed_page": 143,
+"toc_physical_page": 7,
+"mapped_physical_page": 138
+},
+{
+"title": "Bibliography",
+"printed_page": 145,
+"toc_physical_page": 7,
+"mapped_physical_page": 139
+}
+]
+},
+"P03_HAG2005": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 5,
+"toc_physical_page": 6,
+"mapped_physical_page": 6
+},
+{
+"title": "Reader’s Guide",
+"printed_page": 7,
+"toc_physical_page": 6,
+"mapped_physical_page": 8
+},
+{
+"title": "Executive Summary",
+"printed_page": 9,
+"toc_physical_page": 6,
+"mapped_physical_page": 10
+},
+{
+"title": "Part I. Health Status",
+"printed_page": 17,
+"toc_physical_page": 6,
+"mapped_physical_page": 18
+},
+{
+"title": "1. Life expectancy at birth",
+"printed_page": 18,
+"toc_physical_page": 6,
+"mapped_physical_page": 19
+},
+{
+"title": "2. Life expectancy at age 65",
+"printed_page": 20,
+"toc_physical_page": 6,
+"mapped_physical_page": 21
+},
+{
+"title": "3. Mortality, all causes and leading causes of death",
+"printed_page": 22,
+"toc_physical_page": 6,
+"mapped_physical_page": 23
+},
+{
+"title": "4. Cardio-vascular diseases, mortality",
+"printed_page": 24,
+"toc_physical_page": 6,
+"mapped_physical_page": 25
+},
+{
+"title": "5. Cancer, mortality",
+"printed_page": 26,
+"toc_physical_page": 6,
+"mapped_physical_page": 27
+},
+{
+"title": "6. External causes of death",
+"printed_page": 28,
+"toc_physical_page": 6,
+"mapped_physical_page": 29
+},
+{
+"title": "7. Infant mortality",
+"printed_page": 30,
+"toc_physical_page": 6,
+"mapped_physical_page": 31
+},
+{
+"title": "8. Infant health: low birth weight",
+"printed_page": 32,
+"toc_physical_page": 6,
+"mapped_physical_page": 18
+},
+{
+"title": "9. Dental health among children",
+"printed_page": 34,
+"toc_physical_page": 6,
+"mapped_physical_page": 35
+},
+{
+"title": "Part II. Health Care Resources and Utilisation",
+"printed_page": 37,
+"toc_physical_page": 6,
+"mapped_physical_page": 38
+},
+{
+"title": "1. Practising physicians",
+"printed_page": 38,
+"toc_physical_page": 6,
+"mapped_physical_page": 39
+},
+{
+"title": "2. Practising nurses",
+"printed_page": 40,
+"toc_physical_page": 6,
+"mapped_physical_page": 41
+},
+{
+"title": "3. Remuneration of health professionals (physicians and nurses)",
+"printed_page": 42,
+"toc_physical_page": 6,
+"mapped_physical_page": 43
+},
+{
+"title": "4. Acute care hospital beds, availability and occupancy rates",
+"printed_page": 44,
+"toc_physical_page": 6,
+"mapped_physical_page": 45
+},
+{
+"title": "5. Medical technologies",
+"printed_page": 46,
+"toc_physical_page": 6,
+"mapped_physical_page": 47
+},
+{
+"title": "6. Consultations with doctors",
+"printed_page": 48,
+"toc_physical_page": 6,
+"mapped_physical_page": 49
+},
+{
+"title": "7. Childhood immunisation",
+"printed_page": 50,
+"toc_physical_page": 6,
+"mapped_physical_page": 51
+},
+{
+"title": "8. Influenza immunisation among elderly people",
+"printed_page": 52,
+"toc_physical_page": 6,
+"mapped_physical_page": 53
+},
+{
+"title": "9. Hospital discharges",
+"printed_page": 54,
+"toc_physical_page": 6,
+"mapped_physical_page": 55
+},
+{
+"title": "10. Average length of stay in hospitals",
+"printed_page": 56,
+"toc_physical_page": 6,
+"mapped_physical_page": 57
+},
+{
+"title": "11. Cardio-vascular procedures",
+"printed_page": 58,
+"toc_physical_page": 6,
+"mapped_physical_page": 59
+},
+{
+"title": "12. Caesarean sections",
+"printed_page": 60,
+"toc_physical_page": 6,
+"mapped_physical_page": 38
+},
+{
+"title": "13. Cataract surgeries, ambulatory and inpatient",
+"printed_page": 62,
+"toc_physical_page": 6,
+"mapped_physical_page": 63
+},
+{
+"title": "Part III. Health Expenditure and Financing",
+"printed_page": 65,
+"toc_physical_page": 6,
+"mapped_physical_page": 66
+},
+{
+"title": "1. Health expenditure per capita",
+"printed_page": 66,
+"toc_physical_page": 6,
+"mapped_physical_page": 67
+},
+{
+"title": "2. Health expenditure per capita, growth trends",
+"printed_page": 68,
+"toc_physical_page": 6,
+"mapped_physical_page": 69
+},
+{
+"title": "3. Health expenditure in relation to gross domestic product (GDP)",
+"printed_page": 70,
+"toc_physical_page": 6,
+"mapped_physical_page": 71
+},
+{
+"title": "4. Health expenditure by function",
+"printed_page": 72,
+"toc_physical_page": 6,
+"mapped_physical_page": 73
+},
+{
+"title": "5. Pharmaceutical expenditure",
+"printed_page": 74,
+"toc_physical_page": 6,
+"mapped_physical_page": 66
+},
+{
+"title": "6. Sources of financing for health care",
+"printed_page": 76,
+"toc_physical_page": 6,
+"mapped_physical_page": 77
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 6,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Part IV. Non-medical Determinants of Health",
+"printed_page": 79,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "1. Tobacco consumption",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 81
+},
+{
+"title": "2. Alcohol consumption",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 83
+},
+{
+"title": "3. Food consumption",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "4. Overweight and obesity",
+"printed_page": 86,
+"toc_physical_page": 7,
+"mapped_physical_page": 87
+},
+{
+"title": "Part V. Demographic and Economic Context",
+"printed_page": 89,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "1. Total population and population structure",
+"printed_page": 90,
+"toc_physical_page": 7,
+"mapped_physical_page": 91
+},
+{
+"title": "2. Fertility rates",
+"printed_page": 92,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "3. Gross domestic product (GDP) and income inequality",
+"printed_page": 94,
+"toc_physical_page": 7,
+"mapped_physical_page": 95
+},
+{
+"title": "Bibliography",
+"printed_page": 97,
+"toc_physical_page": 7,
+"mapped_physical_page": 98
+},
+{
+"title": "Annex A. Statistical Annex",
+"printed_page": 101,
+"toc_physical_page": 7,
+"mapped_physical_page": 102
+},
+{
+"title": "on Data Comparability",
+"printed_page": 168,
+"toc_physical_page": 7,
+"mapped_physical_page": 169
+},
+{
+"title": "Annex C. List of Variables in OECD Health Data 2005",
+"printed_page": 170,
+"toc_physical_page": 7,
+"mapped_physical_page": 171
+},
+{
+"title": "Annex D. Disease and Injury Categories and ICD Codes",
+"printed_page": 171,
+"toc_physical_page": 7,
+"mapped_physical_page": 172
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 7,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 8,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 9,
+"toc_physical_page": 10,
+"mapped_physical_page": 10
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 10,
+"toc_physical_page": 11,
+"mapped_physical_page": 11
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 11,
+"toc_physical_page": 12,
+"mapped_physical_page": 12
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 12,
+"toc_physical_page": 13,
+"mapped_physical_page": 13
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 13,
+"toc_physical_page": 14,
+"mapped_physical_page": 14
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 14,
+"toc_physical_page": 15,
+"mapped_physical_page": 15
+},
+{
+"title": "HEALTH AT A GLANCE: OECD INDICATORS 2005 – ISBN 92-64-01262-1 – © OECD 2005",
+"printed_page": 15,
+"toc_physical_page": 16,
+"mapped_physical_page": 16
+}
+]
+},
+"P04_HAG2007": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE 2007: OECD INDICATORS – ISBN 978-92-64-02732-9 – © OECD 2007",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Introduction",
+"printed_page": 7,
+"toc_physical_page": 7,
+"mapped_physical_page": 9
+},
+{
+"title": "Demographic and Economic Context",
+"printed_page": 11,
+"toc_physical_page": 7,
+"mapped_physical_page": 13
+},
+{
+"title": "1.1. Total population and population structure",
+"printed_page": 12,
+"toc_physical_page": 7,
+"mapped_physical_page": 14
+},
+{
+"title": "1.2. Fertility rates",
+"printed_page": 14,
+"toc_physical_page": 7,
+"mapped_physical_page": 13
+},
+{
+"title": "1.3. Gross domestic product and income inequality",
+"printed_page": 16,
+"toc_physical_page": 7,
+"mapped_physical_page": 18
+},
+{
+"title": "Health Status",
+"printed_page": 19,
+"toc_physical_page": 7,
+"mapped_physical_page": 21
+},
+{
+"title": "2.1. Life expectancy at birth",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 21
+},
+{
+"title": "2.2. Life expectancy at age 65",
+"printed_page": 22,
+"toc_physical_page": 7,
+"mapped_physical_page": 24
+},
+{
+"title": "2.3. Premature mortality",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "2.4. Mortality from heart disease and stroke",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "2.5. Mortality from cancer",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "2.6. Mortality from road accidents",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "2.7. Suicide",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "2.8. Infant mortality",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "2.9. Infant health: low birth weight",
+"printed_page": 36,
+"toc_physical_page": 7,
+"mapped_physical_page": 38
+},
+{
+"title": "2.10. Dental health among children",
+"printed_page": 38,
+"toc_physical_page": 7,
+"mapped_physical_page": 40
+},
+{
+"title": "2.11. Perceived health status",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "2.12. AIDS incidence",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "Non-medical Determinants of Health",
+"printed_page": 45,
+"toc_physical_page": 7,
+"mapped_physical_page": 47
+},
+{
+"title": "3.1. Tobacco consumption",
+"printed_page": 46,
+"toc_physical_page": 7,
+"mapped_physical_page": 48
+},
+{
+"title": "3.2. Alcohol consumption",
+"printed_page": 48,
+"toc_physical_page": 7,
+"mapped_physical_page": 47
+},
+{
+"title": "3.3. Overweight and obesity",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Health Care Resources and Utilisation",
+"printed_page": 53,
+"toc_physical_page": 7,
+"mapped_physical_page": 55
+},
+{
+"title": "4.1. Medical and nursing graduates",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "4.2. Practising physicians",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "4.3. Practising nurses",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 60
+},
+{
+"title": "4.4. Remuneration of health professionals (physicians and nurses)",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 62
+},
+{
+"title": "4.5. Acute care hospital beds, availability and occupancy rates",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 64
+},
+{
+"title": "4.6. Long-term care beds in hospitals and nursing homes",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "4.7. Medical technologies",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "4.8. Consultations with doctors",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "4.9. Hospital discharges",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "4.10. Average length of stay in hospitals",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "4.11. Cardio-vascular procedures",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "4.12. Treatment of renal failure (dialysis and kidney transplants)",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "4.13. Caesarean sections",
+"printed_page": 78,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "HEALTH AT A GLANCE 2007: OECD INDICATORS – ISBN 978-92-64-02732-9 – © OECD 2007",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "4.14. Cataract surgeries, ambulatory and inpatient",
+"printed_page": 80,
+"toc_physical_page": 8,
+"mapped_physical_page": 55
+},
+{
+"title": "4.15. Pharmaceutical consumption",
+"printed_page": 82,
+"toc_physical_page": 8,
+"mapped_physical_page": 84
+},
+{
+"title": "Health Expenditure and Financing",
+"printed_page": 85,
+"toc_physical_page": 8,
+"mapped_physical_page": 87
+},
+{
+"title": "5.1. Health expenditure per capita",
+"printed_page": 86,
+"toc_physical_page": 8,
+"mapped_physical_page": 87
+},
+{
+"title": "5.2. Health expenditure in relation to gross domestic product (GDP)",
+"printed_page": 88,
+"toc_physical_page": 8,
+"mapped_physical_page": 90
+},
+{
+"title": "5.3. Health expenditure by function",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "5.4. Pharmaceutical expenditure",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "5.5. Financing of health care",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "5.6. Health insurance coverage (public and private)",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Quality of Care",
+"printed_page": 99,
+"toc_physical_page": 8,
+"mapped_physical_page": 101
+},
+{
+"title": "Introduction",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "6.1. In-hospital case-fatality rate following acute myocardial infarction",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "6.2. In-hospital case-fatality rate following stroke",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "6.3. Survival for colorectal cancer",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "6.4. Survival and screening for breast cancer",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "6.5. Survival and screening for cervical cancer",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "6.6. Avoidable hospital admission and mortality rate for asthma",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "6.7. Annual eye exams for diabetics",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "6.8. Influenza vaccination for elderly people",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "6.9. Childhood vaccination programmes",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Bibliography",
+"printed_page": 123,
+"toc_physical_page": 8,
+"mapped_physical_page": 125
+},
+{
+"title": "Annex A. Statistical Annex",
+"printed_page": 133,
+"toc_physical_page": 8,
+"mapped_physical_page": 135
+},
+{
+"title": "on Data Comparability",
+"printed_page": 191,
+"toc_physical_page": 8,
+"mapped_physical_page": 193
+},
+{
+"title": "Annex C. List of Variables in OECD Health Data 2007",
+"printed_page": 193,
+"toc_physical_page": 8,
+"mapped_physical_page": 195
+},
+{
+"title": "Annex D. Disease and Injury Categories and ICD Codes",
+"printed_page": 194,
+"toc_physical_page": 8,
+"mapped_physical_page": 196
+},
+{
+"title": "HEALTH AT A GLANCE 2007: OECD INDICATORS – ISBN 978-92-64-02732-9 – © OECD 2007",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+},
+{
+"title": "HEALTH AT A GLANCE 2007: OECD INDICATORS – ISBN 978-92-64-02732-9 – © OECD 2007",
+"printed_page": 8,
+"toc_physical_page": 10,
+"mapped_physical_page": 10
+},
+{
+"title": "HEALTH AT A GLANCE 2007: OECD INDICATORS – ISBN 978-92-64-02732-9 – © OECD 2007",
+"printed_page": 9,
+"toc_physical_page": 11,
+"mapped_physical_page": 11
+}
+]
+},
+"P05_HAG2009": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE 2009: OECD INDICATORS © OECD 2009",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Introduction",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "1. Health Status",
+"printed_page": 15,
+"toc_physical_page": 7,
+"mapped_physical_page": 17
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 16,
+"toc_physical_page": 7,
+"mapped_physical_page": 18
+},
+{
+"title": "Life expectancy at age 65",
+"printed_page": 18,
+"toc_physical_page": 7,
+"mapped_physical_page": 20
+},
+{
+"title": "Premature mortality",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Mortality from heart disease and stroke",
+"printed_page": 22,
+"toc_physical_page": 7,
+"mapped_physical_page": 24
+},
+{
+"title": "Mortality from cancer",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "Mortality from road accidents",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "Suicide",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "Infant mortality",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "Infant health: low birth weight",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "1.10. Dental health among children",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "1.11. Perceived health status",
+"printed_page": 36,
+"toc_physical_page": 7,
+"mapped_physical_page": 38
+},
+{
+"title": "1.12. Diabetes prevalence and incidence",
+"printed_page": 38,
+"toc_physical_page": 7,
+"mapped_physical_page": 40
+},
+{
+"title": "1.13. AIDS incidence",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "2. Non-medical Determinants of Health",
+"printed_page": 43,
+"toc_physical_page": 7,
+"mapped_physical_page": 45
+},
+{
+"title": "Smoking and alcohol consumption at age 15",
+"printed_page": 44,
+"toc_physical_page": 7,
+"mapped_physical_page": 46
+},
+{
+"title": "Nutrition at ages 11, 13 and 15",
+"printed_page": 46,
+"toc_physical_page": 7,
+"mapped_physical_page": 48
+},
+{
+"title": "Physical activity at ages 11, 13 and 15",
+"printed_page": 48,
+"toc_physical_page": 7,
+"mapped_physical_page": 50
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Tobacco consumption among adults",
+"printed_page": 52,
+"toc_physical_page": 7,
+"mapped_physical_page": 54
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "3. Health Workforce",
+"printed_page": 59,
+"toc_physical_page": 7,
+"mapped_physical_page": 61
+},
+{
+"title": "Introduction",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 62
+},
+{
+"title": "Employment in the health and social sectors",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 64
+},
+{
+"title": "Practising physicians",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "Medical graduates",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Foreign-trained physicians",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Gynaecologists and obstetricians, and midwives",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Psychiatrists",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Practising nurses",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "Nursing graduates",
+"printed_page": 78,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "3.10. Remuneration of nurses",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "3.11. Dentists",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 84
+},
+{
+"title": "3.12. Pharmacists",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 86
+},
+{
+"title": "HEALTH AT A GLANCE 2009: OECD INDICATORS © OECD 2009",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "4. Health Care Activities",
+"printed_page": 87,
+"toc_physical_page": 8,
+"mapped_physical_page": 89
+},
+{
+"title": "Introduction",
+"printed_page": 88,
+"toc_physical_page": 8,
+"mapped_physical_page": 90
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "Medical technologies (supply and use)",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "Hospital beds (supply and use)",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Hospital discharges",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 98,
+"toc_physical_page": 8,
+"mapped_physical_page": 100
+},
+{
+"title": "Cardiac procedures (coronary bypass and angioplasty)",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "Treatment of renal failure (dialysis and kidney transplants)",
+"printed_page": 102,
+"toc_physical_page": 8,
+"mapped_physical_page": 104
+},
+{
+"title": "Caesarean sections",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Cataract surgeries",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "4.10. Pharmaceutical consumption",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "5. Quality of Care",
+"printed_page": 111,
+"toc_physical_page": 8,
+"mapped_physical_page": 113
+},
+{
+"title": "Introduction",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Care for chronic conditions",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Avoidable admissions: respiratory diseases",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Avoidable admissions: diabetes complications",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "Avoidable admissions: congestive heart failure, hypertension",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Acute care for chronic conditions",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "In-hospital mortality following acute myocardial infarction",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "In-hospital mortality following stroke",
+"printed_page": 124,
+"toc_physical_page": 8,
+"mapped_physical_page": 126
+},
+{
+"title": "Care for mental disorders",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Unplanned hospital re-admissions for mental disorders",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Cancer care",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Screening, survival and mortality for cervical cancer",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Screening, survival and mortality for breast cancer",
+"printed_page": 130,
+"toc_physical_page": 8,
+"mapped_physical_page": 132
+},
+{
+"title": "Survival and mortality for colorectal cancer",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Care for communicable diseases",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "5.10. Childhood vaccination programmes",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "5.11. Influenza vaccination for elderly people",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "6. Access to Care",
+"printed_page": 139,
+"toc_physical_page": 8,
+"mapped_physical_page": 141
+},
+{
+"title": "Introduction",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Unmet health care needs",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Coverage for health care",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Burden of out-of-pocket health expenditure",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "Inequalities in doctor consultations",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Inequalities in dentist consultations",
+"printed_page": 152,
+"toc_physical_page": 8,
+"mapped_physical_page": 154
+},
+{
+"title": "Inequalities in cancer screening",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "HEALTH AT A GLANCE 2009: OECD INDICATORS © OECD 2009",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+},
+{
+"title": "7. Health Expenditure and Financing",
+"printed_page": 157,
+"toc_physical_page": 9,
+"mapped_physical_page": 159
+},
+{
+"title": "Introduction",
+"printed_page": 158,
+"toc_physical_page": 9,
+"mapped_physical_page": 160
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 160,
+"toc_physical_page": 9,
+"mapped_physical_page": 162
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 162,
+"toc_physical_page": 9,
+"mapped_physical_page": 164
+},
+{
+"title": "Health expenditure by function",
+"printed_page": 164,
+"toc_physical_page": 9,
+"mapped_physical_page": 166
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 166,
+"toc_physical_page": 9,
+"mapped_physical_page": 168
+},
+{
+"title": "Expenditure by disease and age",
+"printed_page": 168,
+"toc_physical_page": 9,
+"mapped_physical_page": 170
+},
+{
+"title": "Financing of health care",
+"printed_page": 170,
+"toc_physical_page": 9,
+"mapped_physical_page": 172
+},
+{
+"title": "Trade in health services (medical tourism)",
+"printed_page": 172,
+"toc_physical_page": 9,
+"mapped_physical_page": 174
+},
+{
+"title": "Bibliography",
+"printed_page": 175,
+"toc_physical_page": 9,
+"mapped_physical_page": 177
+},
+{
+"title": "Health System Characteristics, and Health Expenditure and Financing",
+"printed_page": 187,
+"toc_physical_page": 9,
+"mapped_physical_page": 189
+},
+{
+"title": "List of Variables in OECD Health Data 2009",
+"printed_page": 200,
+"toc_physical_page": 9,
+"mapped_physical_page": 202
+}
+]
+},
+"P06_HAG2011": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 13,
+"toc_physical_page": 15,
+"mapped_physical_page": 15
+},
+{
+"title": "Introduction",
+"printed_page": 16,
+"toc_physical_page": 15,
+"mapped_physical_page": 18
+},
+{
+"title": "List of Acronyms",
+"printed_page": 21,
+"toc_physical_page": 15,
+"mapped_physical_page": 23
+},
+{
+"title": "1. Health Status",
+"printed_page": 23,
+"toc_physical_page": 15,
+"mapped_physical_page": 25
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 24,
+"toc_physical_page": 15,
+"mapped_physical_page": 26
+},
+{
+"title": "Premature mortality",
+"printed_page": 26,
+"toc_physical_page": 15,
+"mapped_physical_page": 28
+},
+{
+"title": "Mortality from heart disease and stroke",
+"printed_page": 28,
+"toc_physical_page": 15,
+"mapped_physical_page": 30
+},
+{
+"title": "Mortality from cancer",
+"printed_page": 30,
+"toc_physical_page": 15,
+"mapped_physical_page": 32
+},
+{
+"title": "Mortality from transport accidents",
+"printed_page": 32,
+"toc_physical_page": 15,
+"mapped_physical_page": 34
+},
+{
+"title": "Suicide",
+"printed_page": 34,
+"toc_physical_page": 15,
+"mapped_physical_page": 36
+},
+{
+"title": "Infant mortality",
+"printed_page": 36,
+"toc_physical_page": 15,
+"mapped_physical_page": 38
+},
+{
+"title": "Infant health: Low birth weight",
+"printed_page": 38,
+"toc_physical_page": 15,
+"mapped_physical_page": 40
+},
+{
+"title": "Perceived health status",
+"printed_page": 40,
+"toc_physical_page": 15,
+"mapped_physical_page": 42
+},
+{
+"title": "1.10. Diabetes prevalence and incidence",
+"printed_page": 42,
+"toc_physical_page": 15,
+"mapped_physical_page": 44
+},
+{
+"title": "1.11. Cancer incidence",
+"printed_page": 44,
+"toc_physical_page": 15,
+"mapped_physical_page": 46
+},
+{
+"title": "1.12. AIDS incidence and HIV prevalence",
+"printed_page": 46,
+"toc_physical_page": 15,
+"mapped_physical_page": 48
+},
+{
+"title": "2. Non-medical Determinants of Health",
+"printed_page": 49,
+"toc_physical_page": 15,
+"mapped_physical_page": 51
+},
+{
+"title": "Tobacco consumption among adults",
+"printed_page": 50,
+"toc_physical_page": 15,
+"mapped_physical_page": 52
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 52,
+"toc_physical_page": 15,
+"mapped_physical_page": 54
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 54,
+"toc_physical_page": 15,
+"mapped_physical_page": 56
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 56,
+"toc_physical_page": 15,
+"mapped_physical_page": 58
+},
+{
+"title": "3. Health Workforce",
+"printed_page": 59,
+"toc_physical_page": 15,
+"mapped_physical_page": 61
+},
+{
+"title": "Employment in the health and social sectors",
+"printed_page": 60,
+"toc_physical_page": 15,
+"mapped_physical_page": 62
+},
+{
+"title": "Medical doctors",
+"printed_page": 62,
+"toc_physical_page": 15,
+"mapped_physical_page": 64
+},
+{
+"title": "Medical graduates",
+"printed_page": 64,
+"toc_physical_page": 15,
+"mapped_physical_page": 66
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 66,
+"toc_physical_page": 15,
+"mapped_physical_page": 68
+},
+{
+"title": "Gynaecologists and obstetricians, and midwives",
+"printed_page": 68,
+"toc_physical_page": 15,
+"mapped_physical_page": 70
+},
+{
+"title": "Psychiatrists",
+"printed_page": 70,
+"toc_physical_page": 15,
+"mapped_physical_page": 72
+},
+{
+"title": "Nurses",
+"printed_page": 72,
+"toc_physical_page": 15,
+"mapped_physical_page": 74
+},
+{
+"title": "Nursing graduates",
+"printed_page": 74,
+"toc_physical_page": 15,
+"mapped_physical_page": 76
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 76,
+"toc_physical_page": 15,
+"mapped_physical_page": 78
+},
+{
+"title": "4. Health Care Activities",
+"printed_page": 79,
+"toc_physical_page": 15,
+"mapped_physical_page": 81
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 80,
+"toc_physical_page": 15,
+"mapped_physical_page": 82
+},
+{
+"title": "Medical technologies",
+"printed_page": 82,
+"toc_physical_page": 15,
+"mapped_physical_page": 84
+},
+{
+"title": "Hospital beds",
+"printed_page": 84,
+"toc_physical_page": 15,
+"mapped_physical_page": 86
+},
+{
+"title": "Hospital discharges",
+"printed_page": 86,
+"toc_physical_page": 15,
+"mapped_physical_page": 88
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 88,
+"toc_physical_page": 15,
+"mapped_physical_page": 90
+},
+{
+"title": "Cardiac procedures (coronary angioplasty)",
+"printed_page": 90,
+"toc_physical_page": 15,
+"mapped_physical_page": 92
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 14,
+"toc_physical_page": 16,
+"mapped_physical_page": 16
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 92,
+"toc_physical_page": 16,
+"mapped_physical_page": 94
+},
+{
+"title": "Treatment of renal failure (dialysis and kidney transplants)",
+"printed_page": 94,
+"toc_physical_page": 16,
+"mapped_physical_page": 96
+},
+{
+"title": "Caesarean sections",
+"printed_page": 96,
+"toc_physical_page": 16,
+"mapped_physical_page": 98
+},
+{
+"title": "4.10. Cataract surgeries",
+"printed_page": 98,
+"toc_physical_page": 16,
+"mapped_physical_page": 100
+},
+{
+"title": "4.11. Pharmaceutical consumption",
+"printed_page": 100,
+"toc_physical_page": 16,
+"mapped_physical_page": 102
+},
+{
+"title": "5. Quality of Care",
+"printed_page": 103,
+"toc_physical_page": 16,
+"mapped_physical_page": 105
+},
+{
+"title": "Care for chronic conditions",
+"printed_page": 104,
+"toc_physical_page": 16,
+"mapped_physical_page": 106
+},
+{
+"title": "Avoidable admissions: Respiratory diseases",
+"printed_page": 104,
+"toc_physical_page": 16,
+"mapped_physical_page": 106
+},
+{
+"title": "Avoidable admissions: Uncontrolled diabetes",
+"printed_page": 106,
+"toc_physical_page": 16,
+"mapped_physical_page": 108
+},
+{
+"title": "Care for acute exacerbation of chronic conditions",
+"printed_page": 108,
+"toc_physical_page": 16,
+"mapped_physical_page": 110
+},
+{
+"title": "In-hospital mortality following acute myocardial infarction",
+"printed_page": 108,
+"toc_physical_page": 16,
+"mapped_physical_page": 110
+},
+{
+"title": "In-hospital mortality following stroke",
+"printed_page": 110,
+"toc_physical_page": 16,
+"mapped_physical_page": 112
+},
+{
+"title": "Patient safety",
+"printed_page": 112,
+"toc_physical_page": 16,
+"mapped_physical_page": 114
+},
+{
+"title": "Obstetric trauma",
+"printed_page": 112,
+"toc_physical_page": 16,
+"mapped_physical_page": 114
+},
+{
+"title": "Procedural or postoperative complications",
+"printed_page": 114,
+"toc_physical_page": 16,
+"mapped_physical_page": 116
+},
+{
+"title": "Care for mental disorders",
+"printed_page": 116,
+"toc_physical_page": 16,
+"mapped_physical_page": 118
+},
+{
+"title": "Unplanned hospital re-admissions for mental disorders",
+"printed_page": 116,
+"toc_physical_page": 16,
+"mapped_physical_page": 118
+},
+{
+"title": "Cancer care",
+"printed_page": 118,
+"toc_physical_page": 16,
+"mapped_physical_page": 120
+},
+{
+"title": "Screening, survival and mortality for cervical cancer",
+"printed_page": 118,
+"toc_physical_page": 16,
+"mapped_physical_page": 120
+},
+{
+"title": "Screening, survival and mortality for breast cancer",
+"printed_page": 120,
+"toc_physical_page": 16,
+"mapped_physical_page": 122
+},
+{
+"title": "5.10. Survival and mortality for colorectal cancer",
+"printed_page": 122,
+"toc_physical_page": 16,
+"mapped_physical_page": 124
+},
+{
+"title": "Care for communicable diseases",
+"printed_page": 124,
+"toc_physical_page": 16,
+"mapped_physical_page": 126
+},
+{
+"title": "5.11. Childhood vaccination programmes",
+"printed_page": 124,
+"toc_physical_page": 16,
+"mapped_physical_page": 126
+},
+{
+"title": "5.12. Influenza vaccination for older people",
+"printed_page": 126,
+"toc_physical_page": 16,
+"mapped_physical_page": 128
+},
+{
+"title": "6. Access to Care",
+"printed_page": 129,
+"toc_physical_page": 16,
+"mapped_physical_page": 131
+},
+{
+"title": "Unmet health care needs",
+"printed_page": 130,
+"toc_physical_page": 16,
+"mapped_physical_page": 132
+},
+{
+"title": "Coverage for health care",
+"printed_page": 132,
+"toc_physical_page": 16,
+"mapped_physical_page": 134
+},
+{
+"title": "Burden of out-of-pocket health expenditure",
+"printed_page": 134,
+"toc_physical_page": 16,
+"mapped_physical_page": 136
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 136,
+"toc_physical_page": 16,
+"mapped_physical_page": 138
+},
+{
+"title": "Inequalities in doctor consultations",
+"printed_page": 138,
+"toc_physical_page": 16,
+"mapped_physical_page": 140
+},
+{
+"title": "Inequalities in dentist consultations",
+"printed_page": 140,
+"toc_physical_page": 16,
+"mapped_physical_page": 142
+},
+{
+"title": "Inequalities in cancer screening",
+"printed_page": 142,
+"toc_physical_page": 16,
+"mapped_physical_page": 144
+},
+{
+"title": "Waiting times",
+"printed_page": 144,
+"toc_physical_page": 16,
+"mapped_physical_page": 146
+},
+{
+"title": "7. Health Expenditure and Financing",
+"printed_page": 147,
+"toc_physical_page": 16,
+"mapped_physical_page": 149
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 148,
+"toc_physical_page": 16,
+"mapped_physical_page": 150
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 150,
+"toc_physical_page": 16,
+"mapped_physical_page": 152
+},
+{
+"title": "Health expenditure by function",
+"printed_page": 152,
+"toc_physical_page": 16,
+"mapped_physical_page": 154
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 154,
+"toc_physical_page": 16,
+"mapped_physical_page": 156
+},
+{
+"title": "Financing of health care",
+"printed_page": 156,
+"toc_physical_page": 16,
+"mapped_physical_page": 158
+},
+{
+"title": "Trade in health services (medical tourism)",
+"printed_page": 158,
+"toc_physical_page": 16,
+"mapped_physical_page": 160
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 15,
+"toc_physical_page": 17,
+"mapped_physical_page": 17
+},
+{
+"title": "8. Long-term Care",
+"printed_page": 161,
+"toc_physical_page": 17,
+"mapped_physical_page": 163
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 162,
+"toc_physical_page": 17,
+"mapped_physical_page": 164
+},
+{
+"title": "Self-reported health and disability at age 65",
+"printed_page": 164,
+"toc_physical_page": 17,
+"mapped_physical_page": 166
+},
+{
+"title": "Prevalence and economic burden of dementia",
+"printed_page": 166,
+"toc_physical_page": 17,
+"mapped_physical_page": 168
+},
+{
+"title": "Recipients of long-term care",
+"printed_page": 168,
+"toc_physical_page": 17,
+"mapped_physical_page": 170
+},
+{
+"title": "Informal carers",
+"printed_page": 170,
+"toc_physical_page": 17,
+"mapped_physical_page": 172
+},
+{
+"title": "Long-term care workers",
+"printed_page": 172,
+"toc_physical_page": 17,
+"mapped_physical_page": 174
+},
+{
+"title": "Long-term care beds in institutions and hospitals",
+"printed_page": 174,
+"toc_physical_page": 17,
+"mapped_physical_page": 176
+},
+{
+"title": "Long-term care expenditure",
+"printed_page": 176,
+"toc_physical_page": 17,
+"mapped_physical_page": 178
+},
+{
+"title": "Bibliography",
+"printed_page": 179,
+"toc_physical_page": 17,
+"mapped_physical_page": 181
+},
+{
+"title": "Health System Characteristics, and Health Expenditure and Financing",
+"printed_page": 190,
+"toc_physical_page": 17,
+"mapped_physical_page": 192
+},
+{
+"title": "Data Sources for Non-OECD Countries",
+"printed_page": 198,
+"toc_physical_page": 17,
+"mapped_physical_page": 200
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 16,
+"toc_physical_page": 18,
+"mapped_physical_page": 18
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 17,
+"toc_physical_page": 19,
+"mapped_physical_page": 19
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 18,
+"toc_physical_page": 20,
+"mapped_physical_page": 20
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 19,
+"toc_physical_page": 21,
+"mapped_physical_page": 21
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 20,
+"toc_physical_page": 22,
+"mapped_physical_page": 22
+},
+{
+"title": "HEALTH AT A GLANCE 2011: OECD INDICATORS © OECD 2011",
+"printed_page": 21,
+"toc_physical_page": 23,
+"mapped_physical_page": 23
+}
+]
+},
+"P07_HAG2013": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE 2013: OECD INDICATORS © OECD 2013",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Editorial",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Executive summary",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "Reader’s guide",
+"printed_page": 17,
+"toc_physical_page": 7,
+"mapped_physical_page": 19
+},
+{
+"title": "Chapter 1. Health status",
+"printed_page": 23,
+"toc_physical_page": 7,
+"mapped_physical_page": 25
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "Life expectancy by sex and education level",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "Mortality from cardiovascular diseases",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "Mortality from cancer",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "Mortality from transport accidents",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "Suicide",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Infant mortality",
+"printed_page": 36,
+"toc_physical_page": 7,
+"mapped_physical_page": 38
+},
+{
+"title": "Infant health: Low birth weight",
+"printed_page": 38,
+"toc_physical_page": 7,
+"mapped_physical_page": 40
+},
+{
+"title": "Perceived health status",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "1.10. Diabetes prevalence and incidence",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "Chapter 2. Non-medical determinants of health",
+"printed_page": 45,
+"toc_physical_page": 7,
+"mapped_physical_page": 47
+},
+{
+"title": "Smoking and alcohol consumption among children",
+"printed_page": 46,
+"toc_physical_page": 7,
+"mapped_physical_page": 48
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 48,
+"toc_physical_page": 7,
+"mapped_physical_page": 50
+},
+{
+"title": "Fruit and vegetable consumption among children",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Physical activity among children",
+"printed_page": 52,
+"toc_physical_page": 7,
+"mapped_physical_page": 54
+},
+{
+"title": "Tobacco consumption among adults",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 60
+},
+{
+"title": "Fruit and vegetable consumption among adults",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 62
+},
+{
+"title": "Chapter 3. Health workforce",
+"printed_page": 63,
+"toc_physical_page": 7,
+"mapped_physical_page": 65
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "Doctors by age, sex and category",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Gynaecologists and obstetricians, and midwives",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "Psychiatrists and mental health nurses",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Medical graduates",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Nurses",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "Nursing graduates",
+"printed_page": 78,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "Chapter 4. Health care activities",
+"printed_page": 83,
+"toc_physical_page": 7,
+"mapped_physical_page": 85
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 86
+},
+{
+"title": "Medical technologies",
+"printed_page": 86,
+"toc_physical_page": 7,
+"mapped_physical_page": 88
+},
+{
+"title": "Hospital beds",
+"printed_page": 88,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "HEALTH AT A GLANCE 2013: OECD INDICATORS © OECD 2013",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "Hospital discharges",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "Cardiac procedures",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Caesarean sections",
+"printed_page": 98,
+"toc_physical_page": 8,
+"mapped_physical_page": 100
+},
+{
+"title": "Cataract surgeries",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "4.10. Pharmaceutical consumption",
+"printed_page": 102,
+"toc_physical_page": 8,
+"mapped_physical_page": 104
+},
+{
+"title": "4.11. Pharmaceutical generic market share",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Chapter 5. Quality of care",
+"printed_page": 107,
+"toc_physical_page": 8,
+"mapped_physical_page": 109
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "Prescribing in primary care",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Mortality following stroke",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Surgical complications",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Obstetric trauma",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "Unplanned hospital re-admissions for patients with mental disorders",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Excess mortality from mental disorders",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "Screening, survival and mortality for cervical cancer",
+"printed_page": 124,
+"toc_physical_page": 8,
+"mapped_physical_page": 126
+},
+{
+"title": "5.10. Screening, survival and mortality for breast cancer",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "5.11. Survival and mortality for colorectal cancer",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "5.12. Childhood vaccination programmes",
+"printed_page": 130,
+"toc_physical_page": 8,
+"mapped_physical_page": 132
+},
+{
+"title": "5.13. Influenza vaccination for older people",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "5.14. Patient experience with ambulatory care",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "Chapter 6. Access to care",
+"printed_page": 137,
+"toc_physical_page": 8,
+"mapped_physical_page": 139
+},
+{
+"title": "Coverage for health care",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Out-of-pocket medical expenditure",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Inequalities in doctor consultations",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Inequalities in dentist consultations",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Inequalities in cancer screening",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Chapter 7. Health expenditure and financing",
+"printed_page": 153,
+"toc_physical_page": 8,
+"mapped_physical_page": 155
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "Health expenditure by function",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 162
+},
+{
+"title": "Expenditure by disease and age",
+"printed_page": 162,
+"toc_physical_page": 8,
+"mapped_physical_page": 164
+},
+{
+"title": "Financing of health care",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Trade in health services",
+"printed_page": 166,
+"toc_physical_page": 8,
+"mapped_physical_page": 168
+},
+{
+"title": "Chapter 8. Ageing and long-term care",
+"printed_page": 169,
+"toc_physical_page": 8,
+"mapped_physical_page": 171
+},
+{
+"title": "Demographic trends",
+"printed_page": 170,
+"toc_physical_page": 8,
+"mapped_physical_page": 172
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 172,
+"toc_physical_page": 8,
+"mapped_physical_page": 174
+},
+{
+"title": "Self-reported health and disability at age 65",
+"printed_page": 174,
+"toc_physical_page": 8,
+"mapped_physical_page": 176
+},
+{
+"title": "Dementia prevalence",
+"printed_page": 176,
+"toc_physical_page": 8,
+"mapped_physical_page": 178
+},
+{
+"title": "Recipients of long-term care",
+"printed_page": 178,
+"toc_physical_page": 8,
+"mapped_physical_page": 180
+},
+{
+"title": "Informal carers",
+"printed_page": 180,
+"toc_physical_page": 8,
+"mapped_physical_page": 182
+},
+{
+"title": "Long-term care workers",
+"printed_page": 182,
+"toc_physical_page": 8,
+"mapped_physical_page": 184
+},
+{
+"title": "HEALTH AT A GLANCE 2013: OECD INDICATORS © OECD 2013",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+},
+{
+"title": "Long-term care beds in institutions and hospitals",
+"printed_page": 184,
+"toc_physical_page": 9,
+"mapped_physical_page": 186
+},
+{
+"title": "Long-term care expenditure",
+"printed_page": 186,
+"toc_physical_page": 9,
+"mapped_physical_page": 188
+},
+{
+"title": "Bibliography",
+"printed_page": 189,
+"toc_physical_page": 9,
+"mapped_physical_page": 191
+},
+{
+"title": "and health expenditure and financing",
+"printed_page": 203,
+"toc_physical_page": 9,
+"mapped_physical_page": 205
+}
+]
+},
+"P08_HAG2015": {
+"printed_toc": [
+{
+"title": "HEALTH AT A GLANCE 2015 © OECD 2015",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Executive summary",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Reader’s guide",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "Chapter 1. Dashboards of health indicators",
+"printed_page": 17,
+"toc_physical_page": 7,
+"mapped_physical_page": 19
+},
+{
+"title": "Health status",
+"printed_page": 19,
+"toc_physical_page": 7,
+"mapped_physical_page": 21
+},
+{
+"title": "Risk factors to health",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Access to care",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Quality of care",
+"printed_page": 21,
+"toc_physical_page": 7,
+"mapped_physical_page": 23
+},
+{
+"title": "Health care resources",
+"printed_page": 21,
+"toc_physical_page": 7,
+"mapped_physical_page": 23
+},
+{
+"title": "Chapter 2. Pharmaceutical spending trends and future challenges",
+"printed_page": 29,
+"toc_physical_page": 7,
+"mapped_physical_page": 31
+},
+{
+"title": "Introduction",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "One in every five health dollars is spent on pharmaceuticals",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "The share of private funding of pharmaceuticals increases",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "and therapeutic mix",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Drivers of spending growth vary across therapeutic areas",
+"printed_page": 38,
+"toc_physical_page": 7,
+"mapped_physical_page": 40
+},
+{
+"title": "New challenges in the pharmaceutical market",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "Conclusions",
+"printed_page": 41,
+"toc_physical_page": 7,
+"mapped_physical_page": 43
+},
+{
+"title": "Notes",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "References",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "Chapter 3. Health status",
+"printed_page": 45,
+"toc_physical_page": 7,
+"mapped_physical_page": 47
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 46,
+"toc_physical_page": 7,
+"mapped_physical_page": 48
+},
+{
+"title": "Life expectancy by sex and education level",
+"printed_page": 48,
+"toc_physical_page": 7,
+"mapped_physical_page": 50
+},
+{
+"title": "Mortality from cardiovascular diseases",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Mortality from cancer",
+"printed_page": 52,
+"toc_physical_page": 7,
+"mapped_physical_page": 54
+},
+{
+"title": "Mortality from transport accidents",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Suicide",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "Infant mortality",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 60
+},
+{
+"title": "Infant health: Low birth weight",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 62
+},
+{
+"title": "Perceived health status",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 64
+},
+{
+"title": "Cancer incidence",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "Chapter 4. Non-medical determinants of health",
+"printed_page": 67,
+"toc_physical_page": 7,
+"mapped_physical_page": 69
+},
+{
+"title": "Tobacco consumption among adults",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Fruit and vegetable consumption among adults",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Obesity among adults",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "HEALTH AT A GLANCE 2015 © OECD 2015",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "Chapter 5. Health workforce",
+"printed_page": 79,
+"toc_physical_page": 8,
+"mapped_physical_page": 81
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 80,
+"toc_physical_page": 8,
+"mapped_physical_page": 82
+},
+{
+"title": "Doctors by age, sex and category",
+"printed_page": 82,
+"toc_physical_page": 8,
+"mapped_physical_page": 84
+},
+{
+"title": "Medical graduates",
+"printed_page": 84,
+"toc_physical_page": 8,
+"mapped_physical_page": 86
+},
+{
+"title": "International migration of doctors",
+"printed_page": 86,
+"toc_physical_page": 8,
+"mapped_physical_page": 88
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 88,
+"toc_physical_page": 8,
+"mapped_physical_page": 90
+},
+{
+"title": "Nurses",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "Nursing graduates",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "International migration of nurses",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Chapter 6. Health care activities",
+"printed_page": 99,
+"toc_physical_page": 8,
+"mapped_physical_page": 101
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "Medical technologies",
+"printed_page": 102,
+"toc_physical_page": 8,
+"mapped_physical_page": 104
+},
+{
+"title": "Hospital beds",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Hospital discharges",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "Cardiac procedures",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Caesarean sections",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Chapter 7. Access to care",
+"printed_page": 119,
+"toc_physical_page": 8,
+"mapped_physical_page": 121
+},
+{
+"title": "Coverage for health care",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Unmet needs for medical care and dental care",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "Out-of-pocket medical expenditure",
+"printed_page": 124,
+"toc_physical_page": 8,
+"mapped_physical_page": 126
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Chapter 8. Quality of care",
+"printed_page": 131,
+"toc_physical_page": 8,
+"mapped_physical_page": 133
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Diabetes care",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "Prescribing in primary care",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Mortality following stroke",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Waiting times for hip fracture surgery",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Surgical complications",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Obstetric trauma",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "Screening, survival and mortality for cervical cancer",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Screening, survival and mortality for breast cancer",
+"printed_page": 152,
+"toc_physical_page": 8,
+"mapped_physical_page": 154
+},
+{
+"title": "Survival and mortality for colorectal cancer",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Childhood vaccination programme",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "Influenza vaccination for older people",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Patient experience with ambulatory care",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 162
+},
+{
+"title": "Chapter 9. Health expenditure and financing",
+"printed_page": 163,
+"toc_physical_page": 8,
+"mapped_physical_page": 165
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 166,
+"toc_physical_page": 8,
+"mapped_physical_page": 168
+},
+{
+"title": "Health expenditure by function",
+"printed_page": 168,
+"toc_physical_page": 8,
+"mapped_physical_page": 170
+},
+{
+"title": "Financing of health care",
+"printed_page": 170,
+"toc_physical_page": 8,
+"mapped_physical_page": 172
+},
+{
+"title": "HEALTH AT A GLANCE 2015 © OECD 2015",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+},
+{
+"title": "Expenditure by disease and age",
+"printed_page": 172,
+"toc_physical_page": 9,
+"mapped_physical_page": 174
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 174,
+"toc_physical_page": 9,
+"mapped_physical_page": 176
+},
+{
+"title": "Chapter 10. Pharmaceutical sector",
+"printed_page": 177,
+"toc_physical_page": 9,
+"mapped_physical_page": 179
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 178,
+"toc_physical_page": 9,
+"mapped_physical_page": 180
+},
+{
+"title": "Financing of pharmaceutical expenditure",
+"printed_page": 180,
+"toc_physical_page": 9,
+"mapped_physical_page": 182
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 182,
+"toc_physical_page": 9,
+"mapped_physical_page": 184
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 184,
+"toc_physical_page": 9,
+"mapped_physical_page": 186
+},
+{
+"title": "Share of generic market",
+"printed_page": 186,
+"toc_physical_page": 9,
+"mapped_physical_page": 188
+},
+{
+"title": "Research and development in the pharmaceutical sector",
+"printed_page": 188,
+"toc_physical_page": 9,
+"mapped_physical_page": 190
+},
+{
+"title": "Chapter 11. Ageing and long-term care",
+"printed_page": 191,
+"toc_physical_page": 9,
+"mapped_physical_page": 193
+},
+{
+"title": "Demographic trends",
+"printed_page": 192,
+"toc_physical_page": 9,
+"mapped_physical_page": 194
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 194,
+"toc_physical_page": 9,
+"mapped_physical_page": 196
+},
+{
+"title": "Self-reported health and disability at age 65",
+"printed_page": 196,
+"toc_physical_page": 9,
+"mapped_physical_page": 198
+},
+{
+"title": "Dementia prevalence",
+"printed_page": 198,
+"toc_physical_page": 9,
+"mapped_physical_page": 200
+},
+{
+"title": "Recipients of long-term care",
+"printed_page": 200,
+"toc_physical_page": 9,
+"mapped_physical_page": 202
+},
+{
+"title": "Informal carers",
+"printed_page": 202,
+"toc_physical_page": 9,
+"mapped_physical_page": 204
+},
+{
+"title": "Long-term care workers",
+"printed_page": 204,
+"toc_physical_page": 9,
+"mapped_physical_page": 206
+},
+{
+"title": "Long-term care beds in institutions and hospitals",
+"printed_page": 206,
+"toc_physical_page": 9,
+"mapped_physical_page": 208
+},
+{
+"title": "Long-term care expenditure",
+"printed_page": 208,
+"toc_physical_page": 9,
+"mapped_physical_page": 210
+},
+{
+"title": "and health expenditure and financing",
+"printed_page": 211,
+"toc_physical_page": 9,
+"mapped_physical_page": 213
+}
+]
+},
+"P09_HAG2017": {
+"printed_toc": [
+{
+"title": "Executive summary",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Reader’s guide",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "Chapter 1.\t Indicator overview: OECD snapshots and country dashboards",
+"printed_page": 17,
+"toc_physical_page": 7,
+"mapped_physical_page": 19
+},
+{
+"title": "OECD snapshots and country dashboards",
+"printed_page": 18,
+"toc_physical_page": 7,
+"mapped_physical_page": 20
+},
+{
+"title": "Health status",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Risk factors for health",
+"printed_page": 23,
+"toc_physical_page": 7,
+"mapped_physical_page": 25
+},
+{
+"title": "Access to care",
+"printed_page": 25,
+"toc_physical_page": 7,
+"mapped_physical_page": 27
+},
+{
+"title": "Quality and outcomes of care",
+"printed_page": 27,
+"toc_physical_page": 7,
+"mapped_physical_page": 29
+},
+{
+"title": "Health care resources",
+"printed_page": 29,
+"toc_physical_page": 7,
+"mapped_physical_page": 31
+},
+{
+"title": "A cross-country analysis of OECD member states",
+"printed_page": 31,
+"toc_physical_page": 7,
+"mapped_physical_page": 33
+},
+{
+"title": "Introduction",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "Understanding the determinants of health",
+"printed_page": 33,
+"toc_physical_page": 7,
+"mapped_physical_page": 35
+},
+{
+"title": "healthier lifestyles and improving socio-economic conditions",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "and a person’s living environment affect health is essential for policy",
+"printed_page": 39,
+"toc_physical_page": 7,
+"mapped_physical_page": 41
+},
+{
+"title": "Conclusion",
+"printed_page": 41,
+"toc_physical_page": 7,
+"mapped_physical_page": 43
+},
+{
+"title": "Notes",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "References",
+"printed_page": 42,
+"toc_physical_page": 7,
+"mapped_physical_page": 44
+},
+{
+"title": "Chapter 3.\t Health status",
+"printed_page": 47,
+"toc_physical_page": 7,
+"mapped_physical_page": 49
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 48,
+"toc_physical_page": 7,
+"mapped_physical_page": 50
+},
+{
+"title": "Life expectancy by sex and education level",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "Main causes of mortality",
+"printed_page": 52,
+"toc_physical_page": 7,
+"mapped_physical_page": 54
+},
+{
+"title": "Mortality from circulatory diseases",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Mortality from cancer",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "Infant health",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 60
+},
+{
+"title": "Mental health",
+"printed_page": 60,
+"toc_physical_page": 7,
+"mapped_physical_page": 62
+},
+{
+"title": "Perceived health status",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 64
+},
+{
+"title": "Cancer incidence",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "Diabetes prevalence",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Chapter 4.\t Risk factors for health",
+"printed_page": 69,
+"toc_physical_page": 7,
+"mapped_physical_page": 71
+},
+{
+"title": "Smoking among adults",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Smoking and alcohol consumption among children",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Healthy lifestyles among adults",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "Healthy lifestyles among children",
+"printed_page": 78,
+"toc_physical_page": 8,
+"mapped_physical_page": 80
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 80,
+"toc_physical_page": 8,
+"mapped_physical_page": 82
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 82,
+"toc_physical_page": 8,
+"mapped_physical_page": 84
+},
+{
+"title": "Air pollution",
+"printed_page": 84,
+"toc_physical_page": 8,
+"mapped_physical_page": 86
+},
+{
+"title": "Chapter 5.\t Access to care",
+"printed_page": 87,
+"toc_physical_page": 8,
+"mapped_physical_page": 89
+},
+{
+"title": "Population coverage for health care",
+"printed_page": 88,
+"toc_physical_page": 8,
+"mapped_physical_page": 90
+},
+{
+"title": "Unmet needs for health care due to cost",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "Out-of-pocket medical expenditure",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Chapter 6.\t Quality and outcomes of care",
+"printed_page": 99,
+"toc_physical_page": 8,
+"mapped_physical_page": 101
+},
+{
+"title": "Patient experience with ambulatory care",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "Prescribing in primary care",
+"printed_page": 102,
+"toc_physical_page": 8,
+"mapped_physical_page": 104
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Diabetes care",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "Mortality following ischaemic stroke",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "Hospital mortality rates",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Waiting times for hip fracture surgery",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Surgical complications",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Obstetric trauma",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Screening, survival and mortality for breast cancer",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "Survival and mortality for colorectal cancer",
+"printed_page": 124,
+"toc_physical_page": 8,
+"mapped_physical_page": 126
+},
+{
+"title": "Survival and mortality for leukaemia in children",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Vaccinations",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Chapter 7.\t Health expenditure",
+"printed_page": 131,
+"toc_physical_page": 8,
+"mapped_physical_page": 133
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "Financing of health care",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "Sources of health care financing",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Health expenditure by type of service",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Health expenditure by provider",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Chapter 8.\t Health workforce",
+"printed_page": 147,
+"toc_physical_page": 8,
+"mapped_physical_page": 149
+},
+{
+"title": "Health and social care workforce",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Doctors by age, sex and category",
+"printed_page": 152,
+"toc_physical_page": 8,
+"mapped_physical_page": 154
+},
+{
+"title": "Medical graduates",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "Nurses",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Nursing graduates",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 162
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 162,
+"toc_physical_page": 8,
+"mapped_physical_page": 164
+},
+{
+"title": "Foreign-trained doctors and nurses",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Chapter 9.\t Health care activities",
+"printed_page": 167,
+"toc_physical_page": 9,
+"mapped_physical_page": 169
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 168,
+"toc_physical_page": 9,
+"mapped_physical_page": 170
+},
+{
+"title": "Medical technologies",
+"printed_page": 170,
+"toc_physical_page": 9,
+"mapped_physical_page": 172
+},
+{
+"title": "Hospital beds",
+"printed_page": 172,
+"toc_physical_page": 9,
+"mapped_physical_page": 174
+},
+{
+"title": "Hospital discharges",
+"printed_page": 174,
+"toc_physical_page": 9,
+"mapped_physical_page": 176
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 176,
+"toc_physical_page": 9,
+"mapped_physical_page": 178
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 178,
+"toc_physical_page": 9,
+"mapped_physical_page": 180
+},
+{
+"title": "Caesarean sections",
+"printed_page": 180,
+"toc_physical_page": 9,
+"mapped_physical_page": 182
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 182,
+"toc_physical_page": 9,
+"mapped_physical_page": 184
+},
+{
+"title": "Chapter 10.\t Pharmaceutical sector",
+"printed_page": 185,
+"toc_physical_page": 9,
+"mapped_physical_page": 187
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 186,
+"toc_physical_page": 9,
+"mapped_physical_page": 188
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 188,
+"toc_physical_page": 9,
+"mapped_physical_page": 190
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 190,
+"toc_physical_page": 9,
+"mapped_physical_page": 192
+},
+{
+"title": "Generics and biosimilars",
+"printed_page": 192,
+"toc_physical_page": 9,
+"mapped_physical_page": 194
+},
+{
+"title": "Research and development in the pharmaceutical sector",
+"printed_page": 194,
+"toc_physical_page": 9,
+"mapped_physical_page": 196
+},
+{
+"title": "Chapter 11.\t Ageing and long-term care",
+"printed_page": 197,
+"toc_physical_page": 9,
+"mapped_physical_page": 199
+},
+{
+"title": "Demographic trends",
+"printed_page": 198,
+"toc_physical_page": 9,
+"mapped_physical_page": 200
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 200,
+"toc_physical_page": 9,
+"mapped_physical_page": 202
+},
+{
+"title": "Self-reported health and disability at age 65",
+"printed_page": 202,
+"toc_physical_page": 9,
+"mapped_physical_page": 204
+},
+{
+"title": "Dementia prevalence",
+"printed_page": 204,
+"toc_physical_page": 9,
+"mapped_physical_page": 206
+},
+{
+"title": "Recipients of long-term care",
+"printed_page": 206,
+"toc_physical_page": 9,
+"mapped_physical_page": 208
+},
+{
+"title": "Informal carers",
+"printed_page": 208,
+"toc_physical_page": 9,
+"mapped_physical_page": 210
+},
+{
+"title": "Long-term care workers",
+"printed_page": 210,
+"toc_physical_page": 9,
+"mapped_physical_page": 212
+},
+{
+"title": "Long-term care beds in institutions and hospitals",
+"printed_page": 212,
+"toc_physical_page": 9,
+"mapped_physical_page": 214
+},
+{
+"title": "Long-term care expenditure",
+"printed_page": 214,
+"toc_physical_page": 9,
+"mapped_physical_page": 216
+}
+]
+},
+"P10_HAG2019": {
+"printed_toc": [
+{
+"title": "Executive summary",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Reader’s guide",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "trends",
+"printed_page": 19,
+"toc_physical_page": 7,
+"mapped_physical_page": 21
+},
+{
+"title": "Introduction",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Health status",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "Risk factors for health",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "Access to care",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "Quality of care",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "Health care resources",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "health outcomes, and more health professionals?",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Chapter 2. Measuring what matters for people-centred health systems",
+"printed_page": 39,
+"toc_physical_page": 7,
+"mapped_physical_page": 41
+},
+{
+"title": "Introduction",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "A people-centred health system needs to measure what matters to patients",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "Joint replacement rates are rising but are patients reporting improvement?",
+"printed_page": 44,
+"toc_physical_page": 7,
+"mapped_physical_page": 46
+},
+{
+"title": "treatment choices",
+"printed_page": 50,
+"toc_physical_page": 7,
+"mapped_physical_page": 52
+},
+{
+"title": "care",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "Conclusion",
+"printed_page": 59,
+"toc_physical_page": 7,
+"mapped_physical_page": 61
+},
+{
+"title": "Chapter 3. Health status",
+"printed_page": 65,
+"toc_physical_page": 7,
+"mapped_physical_page": 67
+},
+{
+"title": "Trends in life expectancy",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Life expectancy by sex and education level",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "Main causes of mortality",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Avoidable mortality (preventable and treatable)",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Mortality from circulatory diseases",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Cancer incidence and mortality",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "Chronic disease morbidity",
+"printed_page": 78,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "Infant health",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "Mental health",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 84
+},
+{
+"title": "Self-rated health",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 86
+},
+{
+"title": "Chapter 4. Risk factors for health",
+"printed_page": 87,
+"toc_physical_page": 7,
+"mapped_physical_page": 89
+},
+{
+"title": "Smoking among adults",
+"printed_page": 88,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 90,
+"toc_physical_page": 7,
+"mapped_physical_page": 92
+},
+{
+"title": "Opioids use",
+"printed_page": 92,
+"toc_physical_page": 7,
+"mapped_physical_page": 94
+},
+{
+"title": "HEALTH AT A GLANCE 2019 © OECD 2019",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Diet and physical activity among adults",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "Overweight and obesity among children",
+"printed_page": 98,
+"toc_physical_page": 8,
+"mapped_physical_page": 100
+},
+{
+"title": "Air pollution and extreme temperatures",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "Chapter 5. Access to care",
+"printed_page": 103,
+"toc_physical_page": 8,
+"mapped_physical_page": 105
+},
+{
+"title": "Population coverage for health care",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Extent of health care coverage",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "Use of primary care services",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "Unmet need for health care",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "Financial hardship and out-of-pocket expenditure",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Chapter 6. Quality and outcomes of care",
+"printed_page": 119,
+"toc_physical_page": 8,
+"mapped_physical_page": 121
+},
+{
+"title": "Safe primary care – prescribing",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Safe acute care – surgical complications and health care-associated infections",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "Safe acute care – obstetric trauma",
+"printed_page": 124,
+"toc_physical_page": 8,
+"mapped_physical_page": 126
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Diabetes care",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Mortality following ischaemic stroke",
+"printed_page": 130,
+"toc_physical_page": 8,
+"mapped_physical_page": 132
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Hip and knee surgery",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "Breast cancer outcomes",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Screening and survival for colorectal cancer",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Survival for other major cancers",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Vaccinations",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Patient experiences of ambulatory care",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Chapter 7. Health expenditure",
+"printed_page": 149,
+"toc_physical_page": 8,
+"mapped_physical_page": 151
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 152,
+"toc_physical_page": 8,
+"mapped_physical_page": 154
+},
+{
+"title": "Prices in the health sector",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Health expenditure by financing scheme",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "Public funding of health spending",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Health expenditure by type of service",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 162
+},
+{
+"title": "Health expenditure by provider",
+"printed_page": 162,
+"toc_physical_page": 8,
+"mapped_physical_page": 164
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Projections of health expenditure",
+"printed_page": 166,
+"toc_physical_page": 8,
+"mapped_physical_page": 168
+},
+{
+"title": "Chapter 8. Health workforce",
+"printed_page": 169,
+"toc_physical_page": 8,
+"mapped_physical_page": 171
+},
+{
+"title": "Health and social care workforce",
+"printed_page": 170,
+"toc_physical_page": 8,
+"mapped_physical_page": 172
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 172,
+"toc_physical_page": 8,
+"mapped_physical_page": 174
+},
+{
+"title": "Doctors (by age, sex and category)",
+"printed_page": 174,
+"toc_physical_page": 8,
+"mapped_physical_page": 176
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 176,
+"toc_physical_page": 8,
+"mapped_physical_page": 178
+},
+{
+"title": "Nurses",
+"printed_page": 178,
+"toc_physical_page": 8,
+"mapped_physical_page": 180
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 180,
+"toc_physical_page": 8,
+"mapped_physical_page": 182
+},
+{
+"title": "Medical graduates",
+"printed_page": 182,
+"toc_physical_page": 8,
+"mapped_physical_page": 184
+},
+{
+"title": "Medical graduates. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 182",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "Nursing graduates",
+"printed_page": 184,
+"toc_physical_page": 9,
+"mapped_physical_page": 186
+},
+{
+"title": "International migration of doctors and nurses",
+"printed_page": 186,
+"toc_physical_page": 9,
+"mapped_physical_page": 188
+},
+{
+"title": "Chapter 9. Health care activities",
+"printed_page": 189,
+"toc_physical_page": 9,
+"mapped_physical_page": 191
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 190,
+"toc_physical_page": 9,
+"mapped_physical_page": 192
+},
+{
+"title": "Medical technologies",
+"printed_page": 192,
+"toc_physical_page": 9,
+"mapped_physical_page": 194
+},
+{
+"title": "Hospital beds and discharge rates",
+"printed_page": 194,
+"toc_physical_page": 9,
+"mapped_physical_page": 196
+},
+{
+"title": "Average length of stay in hospitals",
+"printed_page": 196,
+"toc_physical_page": 9,
+"mapped_physical_page": 198
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 198,
+"toc_physical_page": 9,
+"mapped_physical_page": 200
+},
+{
+"title": "Caesarean sections",
+"printed_page": 200,
+"toc_physical_page": 9,
+"mapped_physical_page": 202
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 202,
+"toc_physical_page": 9,
+"mapped_physical_page": 204
+},
+{
+"title": "Chapter 10. Pharmaceutical sector",
+"printed_page": 205,
+"toc_physical_page": 9,
+"mapped_physical_page": 207
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 206,
+"toc_physical_page": 9,
+"mapped_physical_page": 208
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 208,
+"toc_physical_page": 9,
+"mapped_physical_page": 210
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 210,
+"toc_physical_page": 9,
+"mapped_physical_page": 212
+},
+{
+"title": "Generics and biosimilars",
+"printed_page": 212,
+"toc_physical_page": 9,
+"mapped_physical_page": 214
+},
+{
+"title": "Research and development in the pharmaceutical sector",
+"printed_page": 214,
+"toc_physical_page": 9,
+"mapped_physical_page": 216
+},
+{
+"title": "Chapter 11. Ageing and long-term care",
+"printed_page": 217,
+"toc_physical_page": 9,
+"mapped_physical_page": 219
+},
+{
+"title": "Demographic trends",
+"printed_page": 218,
+"toc_physical_page": 9,
+"mapped_physical_page": 220
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 220,
+"toc_physical_page": 9,
+"mapped_physical_page": 222
+},
+{
+"title": "Self-rated health and disability at age 65 and over",
+"printed_page": 222,
+"toc_physical_page": 9,
+"mapped_physical_page": 224
+},
+{
+"title": "Dementia",
+"printed_page": 224,
+"toc_physical_page": 9,
+"mapped_physical_page": 226
+},
+{
+"title": "Safe prescribing in older populations",
+"printed_page": 226,
+"toc_physical_page": 9,
+"mapped_physical_page": 228
+},
+{
+"title": "Safe long-term care",
+"printed_page": 228,
+"toc_physical_page": 9,
+"mapped_physical_page": 230
+},
+{
+"title": "Recipients of long-term care",
+"printed_page": 230,
+"toc_physical_page": 9,
+"mapped_physical_page": 232
+},
+{
+"title": "Informal carers",
+"printed_page": 232,
+"toc_physical_page": 9,
+"mapped_physical_page": 234
+},
+{
+"title": "Long-term care workers",
+"printed_page": 234,
+"toc_physical_page": 9,
+"mapped_physical_page": 236
+},
+{
+"title": "Long-term beds in facilities and hospitals",
+"printed_page": 236,
+"toc_physical_page": 9,
+"mapped_physical_page": 238
+},
+{
+"title": "Long-term care spending and unit costs",
+"printed_page": 238,
+"toc_physical_page": 9,
+"mapped_physical_page": 240
+},
+{
+"title": "HEALTH AT A GLANCE 2019 © OECD 2019",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+}
+]
+},
+"P11_HAG2021": {
+"printed_toc": [
+{
+"title": "Reader’s guide",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Executive summary",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "Chapter 1. Indicator overview: Country dashboards and major trends",
+"printed_page": 17,
+"toc_physical_page": 7,
+"mapped_physical_page": 19
+},
+{
+"title": "Introduction",
+"printed_page": 18,
+"toc_physical_page": 7,
+"mapped_physical_page": 20
+},
+{
+"title": "Health status",
+"printed_page": 22,
+"toc_physical_page": 7,
+"mapped_physical_page": 24
+},
+{
+"title": "Risk factors for health",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "Access to care",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "Quality of care",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "Health system capacity and resources",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "COVID‑19",
+"printed_page": 32,
+"toc_physical_page": 7,
+"mapped_physical_page": 34
+},
+{
+"title": "outcomes?",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Chapter 2. The health impact of COVID‑19",
+"printed_page": 37,
+"toc_physical_page": 7,
+"mapped_physical_page": 39
+},
+{
+"title": "Introduction",
+"printed_page": 38,
+"toc_physical_page": 7,
+"mapped_physical_page": 40
+},
+{
+"title": "The direct impact of COVID‑19",
+"printed_page": 39,
+"toc_physical_page": 7,
+"mapped_physical_page": 41
+},
+{
+"title": "COVID‑19 has disproportionately hit vulnerable populations",
+"printed_page": 49,
+"toc_physical_page": 7,
+"mapped_physical_page": 51
+},
+{
+"title": "The longer-term impacts of COVID‑19 on health systems and society are still emerging",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Eighteen months into the pandemic – where do we stand?",
+"printed_page": 65,
+"toc_physical_page": 7,
+"mapped_physical_page": 67
+},
+{
+"title": "References",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Annex 2.A. Data on excess mortality and COVID‑19 deaths",
+"printed_page": 75,
+"toc_physical_page": 7,
+"mapped_physical_page": 77
+},
+{
+"title": "Chapter 3. Health status",
+"printed_page": 79,
+"toc_physical_page": 7,
+"mapped_physical_page": 81
+},
+{
+"title": "Trends in life expectancy",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "Life expectancy by sex and education level",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 84
+},
+{
+"title": "Excess mortality",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 86
+},
+{
+"title": "Main causes of mortality",
+"printed_page": 86,
+"toc_physical_page": 7,
+"mapped_physical_page": 88
+},
+{
+"title": "Avoidable mortality (preventable and treatable)",
+"printed_page": 88,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "Mortality from circulatory diseases",
+"printed_page": 90,
+"toc_physical_page": 7,
+"mapped_physical_page": 92
+},
+{
+"title": "Cancer incidence and mortality",
+"printed_page": 92,
+"toc_physical_page": 7,
+"mapped_physical_page": 94
+},
+{
+"title": "Chronic conditions",
+"printed_page": 94,
+"toc_physical_page": 7,
+"mapped_physical_page": 96
+},
+{
+"title": "Infant, child and adolescent health",
+"printed_page": 96,
+"toc_physical_page": 7,
+"mapped_physical_page": 98
+},
+{
+"title": "Mental health",
+"printed_page": 98,
+"toc_physical_page": 7,
+"mapped_physical_page": 100
+},
+{
+"title": "Self-rated health",
+"printed_page": 100,
+"toc_physical_page": 7,
+"mapped_physical_page": 102
+},
+{
+"title": "References",
+"printed_page": 102,
+"toc_physical_page": 7,
+"mapped_physical_page": 104
+},
+{
+"title": "Chapter 4. Risk factors for health",
+"printed_page": 105,
+"toc_physical_page": 7,
+"mapped_physical_page": 107
+},
+{
+"title": "Smoking among adults",
+"printed_page": 106,
+"toc_physical_page": 7,
+"mapped_physical_page": 108
+},
+{
+"title": "Alcohol consumption among adults",
+"printed_page": 108,
+"toc_physical_page": 7,
+"mapped_physical_page": 110
+},
+{
+"title": "Smoking and alcohol consumption among adolescents",
+"printed_page": 110,
+"toc_physical_page": 7,
+"mapped_physical_page": 112
+},
+{
+"title": "Diet and physical activity among adults",
+"printed_page": 112,
+"toc_physical_page": 7,
+"mapped_physical_page": 114
+},
+{
+"title": "HEALTH AT A GLANCE 2021 © OECD 2021",
+"printed_page": 5,
+"toc_physical_page": 7,
+"mapped_physical_page": 7
+},
+{
+"title": "Diet and physical activity among adolescents",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Overweight and obesity among adults",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Overweight and obesity among adolescents",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "Air pollution and environmental degradation",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "References",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "Chapter 5. Access: Affordability, availability and use of services",
+"printed_page": 125,
+"toc_physical_page": 8,
+"mapped_physical_page": 127
+},
+{
+"title": "Population coverage for health care",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Unmet needs for health care",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Extent of health care coverage",
+"printed_page": 130,
+"toc_physical_page": 8,
+"mapped_physical_page": 132
+},
+{
+"title": "Financial hardship and out-of-pocket expenditure",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "Digital health",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "Hospital beds and occupancy",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Hospital discharges and average length of stay",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Diagnostic technologies",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "References",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "Chapter 6. Quality and outcomes of care",
+"printed_page": 153,
+"toc_physical_page": 8,
+"mapped_physical_page": 155
+},
+{
+"title": "Routine vaccinations",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Safe prescribing in primary care",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "People‑centredness of ambulatory care",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 162
+},
+{
+"title": "Diabetes care",
+"printed_page": 162,
+"toc_physical_page": 8,
+"mapped_physical_page": 164
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Mortality following ischaemic stroke",
+"printed_page": 166,
+"toc_physical_page": 8,
+"mapped_physical_page": 168
+},
+{
+"title": "Hip and knee surgery",
+"printed_page": 168,
+"toc_physical_page": 8,
+"mapped_physical_page": 170
+},
+{
+"title": "Safe acute care – surgical complications and obstetric trauma",
+"printed_page": 170,
+"toc_physical_page": 8,
+"mapped_physical_page": 172
+},
+{
+"title": "Safe acute care – workplace culture and patient experiences",
+"printed_page": 172,
+"toc_physical_page": 8,
+"mapped_physical_page": 174
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 174,
+"toc_physical_page": 8,
+"mapped_physical_page": 176
+},
+{
+"title": "Breast cancer care",
+"printed_page": 176,
+"toc_physical_page": 8,
+"mapped_physical_page": 178
+},
+{
+"title": "Survival for other major cancers",
+"printed_page": 178,
+"toc_physical_page": 8,
+"mapped_physical_page": 180
+},
+{
+"title": "Integrated care",
+"printed_page": 180,
+"toc_physical_page": 8,
+"mapped_physical_page": 182
+},
+{
+"title": "References",
+"printed_page": 182,
+"toc_physical_page": 8,
+"mapped_physical_page": 184
+},
+{
+"title": "Chapter 7. Health expenditure",
+"printed_page": 187,
+"toc_physical_page": 8,
+"mapped_physical_page": 189
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 188,
+"toc_physical_page": 8,
+"mapped_physical_page": 190
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 190,
+"toc_physical_page": 8,
+"mapped_physical_page": 192
+},
+{
+"title": "Prices in the health sector",
+"printed_page": 192,
+"toc_physical_page": 8,
+"mapped_physical_page": 194
+},
+{
+"title": "Health expenditure by financing scheme",
+"printed_page": 194,
+"toc_physical_page": 8,
+"mapped_physical_page": 196
+},
+{
+"title": "Public funding of health spending",
+"printed_page": 196,
+"toc_physical_page": 8,
+"mapped_physical_page": 198
+},
+{
+"title": "Health expenditure by type of service",
+"printed_page": 198,
+"toc_physical_page": 8,
+"mapped_physical_page": 200
+},
+{
+"title": "Health expenditure on primary health care",
+"printed_page": 200,
+"toc_physical_page": 8,
+"mapped_physical_page": 202
+},
+{
+"title": "Health expenditure by provider",
+"printed_page": 202,
+"toc_physical_page": 8,
+"mapped_physical_page": 204
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 204,
+"toc_physical_page": 8,
+"mapped_physical_page": 206
+},
+{
+"title": "References",
+"printed_page": 206,
+"toc_physical_page": 8,
+"mapped_physical_page": 208
+},
+{
+"title": "References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206",
+"printed_page": 6,
+"toc_physical_page": 8,
+"mapped_physical_page": 8
+},
+{
+"title": "Chapter 8. Health workforce",
+"printed_page": 209,
+"toc_physical_page": 9,
+"mapped_physical_page": 211
+},
+{
+"title": "Health and social care workforce",
+"printed_page": 210,
+"toc_physical_page": 9,
+"mapped_physical_page": 212
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 212,
+"toc_physical_page": 9,
+"mapped_physical_page": 214
+},
+{
+"title": "Doctors (by age, sex and category)",
+"printed_page": 214,
+"toc_physical_page": 9,
+"mapped_physical_page": 216
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 216,
+"toc_physical_page": 9,
+"mapped_physical_page": 218
+},
+{
+"title": "Remuneration of doctors (general practitioners and specialists)",
+"printed_page": 218,
+"toc_physical_page": 9,
+"mapped_physical_page": 220
+},
+{
+"title": "Nurses",
+"printed_page": 220,
+"toc_physical_page": 9,
+"mapped_physical_page": 222
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 222,
+"toc_physical_page": 9,
+"mapped_physical_page": 224
+},
+{
+"title": "Hospital workers",
+"printed_page": 224,
+"toc_physical_page": 9,
+"mapped_physical_page": 226
+},
+{
+"title": "Medical graduates",
+"printed_page": 226,
+"toc_physical_page": 9,
+"mapped_physical_page": 228
+},
+{
+"title": "Nursing graduates",
+"printed_page": 228,
+"toc_physical_page": 9,
+"mapped_physical_page": 230
+},
+{
+"title": "International migration of doctors and nurses",
+"printed_page": 230,
+"toc_physical_page": 9,
+"mapped_physical_page": 232
+},
+{
+"title": "References",
+"printed_page": 232,
+"toc_physical_page": 9,
+"mapped_physical_page": 234
+},
+{
+"title": "Chapter 9. Pharmaceutical sector",
+"printed_page": 235,
+"toc_physical_page": 9,
+"mapped_physical_page": 237
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 236,
+"toc_physical_page": 9,
+"mapped_physical_page": 238
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 238,
+"toc_physical_page": 9,
+"mapped_physical_page": 240
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 240,
+"toc_physical_page": 9,
+"mapped_physical_page": 242
+},
+{
+"title": "Generics and biosimilars",
+"printed_page": 242,
+"toc_physical_page": 9,
+"mapped_physical_page": 244
+},
+{
+"title": "Pharmaceutical research and development",
+"printed_page": 244,
+"toc_physical_page": 9,
+"mapped_physical_page": 246
+},
+{
+"title": "References",
+"printed_page": 246,
+"toc_physical_page": 9,
+"mapped_physical_page": 248
+},
+{
+"title": "Chapter 10. Ageing and long-term care",
+"printed_page": 249,
+"toc_physical_page": 9,
+"mapped_physical_page": 251
+},
+{
+"title": "Demographic trends",
+"printed_page": 250,
+"toc_physical_page": 9,
+"mapped_physical_page": 252
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 252,
+"toc_physical_page": 9,
+"mapped_physical_page": 254
+},
+{
+"title": "Self-rated health and disability at age 65 and over",
+"printed_page": 254,
+"toc_physical_page": 9,
+"mapped_physical_page": 256
+},
+{
+"title": "Dementia",
+"printed_page": 256,
+"toc_physical_page": 9,
+"mapped_physical_page": 258
+},
+{
+"title": "Safe long-term care",
+"printed_page": 258,
+"toc_physical_page": 9,
+"mapped_physical_page": 260
+},
+{
+"title": "Access to long-term care",
+"printed_page": 260,
+"toc_physical_page": 9,
+"mapped_physical_page": 262
+},
+{
+"title": "Informal carers",
+"printed_page": 262,
+"toc_physical_page": 9,
+"mapped_physical_page": 264
+},
+{
+"title": "Long-term care workers",
+"printed_page": 264,
+"toc_physical_page": 9,
+"mapped_physical_page": 266
+},
+{
+"title": "Long-term care settings",
+"printed_page": 266,
+"toc_physical_page": 9,
+"mapped_physical_page": 268
+},
+{
+"title": "Long-term care spending and unit costs",
+"printed_page": 268,
+"toc_physical_page": 9,
+"mapped_physical_page": 270
+},
+{
+"title": "End-of-life care",
+"printed_page": 270,
+"toc_physical_page": 9,
+"mapped_physical_page": 272
+},
+{
+"title": "References",
+"printed_page": 272,
+"toc_physical_page": 9,
+"mapped_physical_page": 274
+},
+{
+"title": "HEALTH AT A GLANCE 2021 © OECD 2021",
+"printed_page": 7,
+"toc_physical_page": 9,
+"mapped_physical_page": 9
+}
+]
+},
+"P12_HAG2023": {
+"printed_toc": [
+{
+"title": "Foreword",
+"printed_page": 3,
+"toc_physical_page": 7,
+"mapped_physical_page": 5
+},
+{
+"title": "Reader’s guide",
+"printed_page": 9,
+"toc_physical_page": 7,
+"mapped_physical_page": 11
+},
+{
+"title": "Executive summary",
+"printed_page": 13,
+"toc_physical_page": 7,
+"mapped_physical_page": 15
+},
+{
+"title": "1 Indicator overview: Country dashboards and major trends",
+"printed_page": 17,
+"toc_physical_page": 7,
+"mapped_physical_page": 19
+},
+{
+"title": "Introduction",
+"printed_page": 18,
+"toc_physical_page": 7,
+"mapped_physical_page": 20
+},
+{
+"title": "Health status",
+"printed_page": 20,
+"toc_physical_page": 7,
+"mapped_physical_page": 22
+},
+{
+"title": "Risk factors for health",
+"printed_page": 22,
+"toc_physical_page": 7,
+"mapped_physical_page": 24
+},
+{
+"title": "Access to care",
+"printed_page": 24,
+"toc_physical_page": 7,
+"mapped_physical_page": 26
+},
+{
+"title": "Quality of care",
+"printed_page": 26,
+"toc_physical_page": 7,
+"mapped_physical_page": 28
+},
+{
+"title": "Health system capacity and resources",
+"printed_page": 28,
+"toc_physical_page": 7,
+"mapped_physical_page": 30
+},
+{
+"title": "To what extent does health spending translate into better health outcomes, access and quality of care?",
+"printed_page": 30,
+"toc_physical_page": 7,
+"mapped_physical_page": 32
+},
+{
+"title": "2 Digital health at a glance",
+"printed_page": 33,
+"toc_physical_page": 7,
+"mapped_physical_page": 35
+},
+{
+"title": "Introduction",
+"printed_page": 34,
+"toc_physical_page": 7,
+"mapped_physical_page": 36
+},
+{
+"title": "Framework for digital health readiness assessment",
+"printed_page": 36,
+"toc_physical_page": 7,
+"mapped_physical_page": 38
+},
+{
+"title": "Indicators of digital health readiness",
+"printed_page": 40,
+"toc_physical_page": 7,
+"mapped_physical_page": 42
+},
+{
+"title": "Assessing digital health as a determinant of health",
+"printed_page": 54,
+"toc_physical_page": 7,
+"mapped_physical_page": 56
+},
+{
+"title": "Concluding thoughts",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "References",
+"printed_page": 56,
+"toc_physical_page": 7,
+"mapped_physical_page": 58
+},
+{
+"title": "Notes",
+"printed_page": 58,
+"toc_physical_page": 7,
+"mapped_physical_page": 60
+},
+{
+"title": "3 Health status",
+"printed_page": 61,
+"toc_physical_page": 7,
+"mapped_physical_page": 63
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 62,
+"toc_physical_page": 7,
+"mapped_physical_page": 64
+},
+{
+"title": "Trends in all-cause mortality",
+"printed_page": 64,
+"toc_physical_page": 7,
+"mapped_physical_page": 66
+},
+{
+"title": "Main causes of mortality",
+"printed_page": 66,
+"toc_physical_page": 7,
+"mapped_physical_page": 68
+},
+{
+"title": "Avoidable mortality (preventable and treatable)",
+"printed_page": 68,
+"toc_physical_page": 7,
+"mapped_physical_page": 70
+},
+{
+"title": "Major public health threats",
+"printed_page": 70,
+"toc_physical_page": 7,
+"mapped_physical_page": 72
+},
+{
+"title": "Mortality from circulatory diseases",
+"printed_page": 72,
+"toc_physical_page": 7,
+"mapped_physical_page": 74
+},
+{
+"title": "Cancer mortality",
+"printed_page": 74,
+"toc_physical_page": 7,
+"mapped_physical_page": 76
+},
+{
+"title": "Chronic conditions",
+"printed_page": 76,
+"toc_physical_page": 7,
+"mapped_physical_page": 78
+},
+{
+"title": "Maternal and infant mortality",
+"printed_page": 78,
+"toc_physical_page": 7,
+"mapped_physical_page": 80
+},
+{
+"title": "Mental health",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "Self-rated health",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 84
+},
+{
+"title": "4 Risk factors for health",
+"printed_page": 85,
+"toc_physical_page": 8,
+"mapped_physical_page": 87
+},
+{
+"title": "Smoking",
+"printed_page": 86,
+"toc_physical_page": 8,
+"mapped_physical_page": 88
+},
+{
+"title": "Alcohol consumption",
+"printed_page": 88,
+"toc_physical_page": 8,
+"mapped_physical_page": 90
+},
+{
+"title": "Illicit drug use",
+"printed_page": 90,
+"toc_physical_page": 8,
+"mapped_physical_page": 92
+},
+{
+"title": "Diet and physical activity",
+"printed_page": 92,
+"toc_physical_page": 8,
+"mapped_physical_page": 94
+},
+{
+"title": "Overweight and obesity",
+"printed_page": 94,
+"toc_physical_page": 8,
+"mapped_physical_page": 96
+},
+{
+"title": "Environment and health",
+"printed_page": 96,
+"toc_physical_page": 8,
+"mapped_physical_page": 98
+},
+{
+"title": "5 Access: Affordability, availability and use of services",
+"printed_page": 99,
+"toc_physical_page": 8,
+"mapped_physical_page": 101
+},
+{
+"title": "Population coverage for healthcare",
+"printed_page": 100,
+"toc_physical_page": 8,
+"mapped_physical_page": 102
+},
+{
+"title": "Unmet needs for healthcare",
+"printed_page": 102,
+"toc_physical_page": 8,
+"mapped_physical_page": 104
+},
+{
+"title": "Extent of healthcare coverage",
+"printed_page": 104,
+"toc_physical_page": 8,
+"mapped_physical_page": 106
+},
+{
+"title": "Financial hardship and out-of-pocket expenditure",
+"printed_page": 106,
+"toc_physical_page": 8,
+"mapped_physical_page": 108
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 108,
+"toc_physical_page": 8,
+"mapped_physical_page": 110
+},
+{
+"title": "Digital health",
+"printed_page": 110,
+"toc_physical_page": 8,
+"mapped_physical_page": 112
+},
+{
+"title": "Hospital beds and occupancy",
+"printed_page": 112,
+"toc_physical_page": 8,
+"mapped_physical_page": 114
+},
+{
+"title": "Hospital activity",
+"printed_page": 114,
+"toc_physical_page": 8,
+"mapped_physical_page": 116
+},
+{
+"title": "Diagnostic technologies",
+"printed_page": 116,
+"toc_physical_page": 8,
+"mapped_physical_page": 118
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 118,
+"toc_physical_page": 8,
+"mapped_physical_page": 120
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 120,
+"toc_physical_page": 8,
+"mapped_physical_page": 122
+},
+{
+"title": "Waiting times for elective surgery",
+"printed_page": 122,
+"toc_physical_page": 8,
+"mapped_physical_page": 124
+},
+{
+"title": "6 Quality and outcomes of care",
+"printed_page": 125,
+"toc_physical_page": 8,
+"mapped_physical_page": 127
+},
+{
+"title": "Routine vaccinations",
+"printed_page": 126,
+"toc_physical_page": 8,
+"mapped_physical_page": 128
+},
+{
+"title": "Cancer screening",
+"printed_page": 128,
+"toc_physical_page": 8,
+"mapped_physical_page": 130
+},
+{
+"title": "Safe prescribing in primary care",
+"printed_page": 130,
+"toc_physical_page": 8,
+"mapped_physical_page": 132
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 132,
+"toc_physical_page": 8,
+"mapped_physical_page": 134
+},
+{
+"title": "Diabetes care",
+"printed_page": 134,
+"toc_physical_page": 8,
+"mapped_physical_page": 136
+},
+{
+"title": "People-centredness of ambulatory care",
+"printed_page": 136,
+"toc_physical_page": 8,
+"mapped_physical_page": 138
+},
+{
+"title": "Safe acute care – workplace culture and patient experiences",
+"printed_page": 138,
+"toc_physical_page": 8,
+"mapped_physical_page": 140
+},
+{
+"title": "Safe acute care – surgical complications and obstetric trauma",
+"printed_page": 140,
+"toc_physical_page": 8,
+"mapped_physical_page": 142
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 142,
+"toc_physical_page": 8,
+"mapped_physical_page": 144
+},
+{
+"title": "Mortality following ischaemic stroke",
+"printed_page": 144,
+"toc_physical_page": 8,
+"mapped_physical_page": 146
+},
+{
+"title": "Patient-reported outcomes in acute care",
+"printed_page": 146,
+"toc_physical_page": 8,
+"mapped_physical_page": 148
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 148,
+"toc_physical_page": 8,
+"mapped_physical_page": 150
+},
+{
+"title": "Integrated care",
+"printed_page": 150,
+"toc_physical_page": 8,
+"mapped_physical_page": 152
+},
+{
+"title": "7 Health expenditure",
+"printed_page": 153,
+"toc_physical_page": 8,
+"mapped_physical_page": 155
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 154,
+"toc_physical_page": 8,
+"mapped_physical_page": 156
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 156,
+"toc_physical_page": 8,
+"mapped_physical_page": 158
+},
+{
+"title": "Prices in the health sector",
+"printed_page": 158,
+"toc_physical_page": 8,
+"mapped_physical_page": 160
+},
+{
+"title": "Health expenditure by financing scheme",
+"printed_page": 160,
+"toc_physical_page": 8,
+"mapped_physical_page": 161
+},
+{
+"title": "Public funding of health spending",
+"printed_page": 162,
+"toc_physical_page": 8,
+"mapped_physical_page": 164
+},
+{
+"title": "Health expenditure by type of service",
+"printed_page": 164,
+"toc_physical_page": 8,
+"mapped_physical_page": 166
+},
+{
+"title": "Health expenditure on primary healthcare",
+"printed_page": 166,
+"toc_physical_page": 8,
+"mapped_physical_page": 168
+},
+{
+"title": "Health expenditure by provider",
+"printed_page": 168,
+"toc_physical_page": 8,
+"mapped_physical_page": 170
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 170,
+"toc_physical_page": 8,
+"mapped_physical_page": 172
+},
+{
+"title": "8 Health workforce",
+"printed_page": 173,
+"toc_physical_page": 9,
+"mapped_physical_page": 175
+},
+{
+"title": "Health and social care workforce",
+"printed_page": 174,
+"toc_physical_page": 9,
+"mapped_physical_page": 176
+},
+{
+"title": "Doctors (overall number)",
+"printed_page": 176,
+"toc_physical_page": 9,
+"mapped_physical_page": 178
+},
+{
+"title": "Doctors (by age, sex and category)",
+"printed_page": 178,
+"toc_physical_page": 9,
+"mapped_physical_page": 180
+},
+{
+"title": "Geographic distribution of doctors",
+"printed_page": 180,
+"toc_physical_page": 9,
+"mapped_physical_page": 182
+},
+{
+"title": "Remuneration of doctors",
+"printed_page": 182,
+"toc_physical_page": 9,
+"mapped_physical_page": 184
+},
+{
+"title": "Nurses",
+"printed_page": 184,
+"toc_physical_page": 9,
+"mapped_physical_page": 186
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 186,
+"toc_physical_page": 9,
+"mapped_physical_page": 188
+},
+{
+"title": "Hospital workers",
+"printed_page": 188,
+"toc_physical_page": 9,
+"mapped_physical_page": 190
+},
+{
+"title": "Medical graduates",
+"printed_page": 190,
+"toc_physical_page": 9,
+"mapped_physical_page": 192
+},
+{
+"title": "Nursing graduates",
+"printed_page": 192,
+"toc_physical_page": 9,
+"mapped_physical_page": 194
+},
+{
+"title": "International migration of doctors and nurses",
+"printed_page": 194,
+"toc_physical_page": 9,
+"mapped_physical_page": 196
+},
+{
+"title": "9 Pharmaceutical sector",
+"printed_page": 197,
+"toc_physical_page": 9,
+"mapped_physical_page": 199
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 198,
+"toc_physical_page": 9,
+"mapped_physical_page": 200
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 200,
+"toc_physical_page": 9,
+"mapped_physical_page": 202
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 202,
+"toc_physical_page": 9,
+"mapped_physical_page": 204
+},
+{
+"title": "Generics and biosimilars",
+"printed_page": 204,
+"toc_physical_page": 9,
+"mapped_physical_page": 206
+},
+{
+"title": "Pharmaceutical research and development",
+"printed_page": 206,
+"toc_physical_page": 9,
+"mapped_physical_page": 208
+},
+{
+"title": "10 Ageing and long-term care",
+"printed_page": 209,
+"toc_physical_page": 9,
+"mapped_physical_page": 211
+},
+{
+"title": "Demographic trends",
+"printed_page": 210,
+"toc_physical_page": 9,
+"mapped_physical_page": 212
+},
+{
+"title": "Life expectancy and healthy life expectancy at age 65",
+"printed_page": 212,
+"toc_physical_page": 9,
+"mapped_physical_page": 214
+},
+{
+"title": "Self-rated health and disability at age 65 and over",
+"printed_page": 214,
+"toc_physical_page": 9,
+"mapped_physical_page": 216
+},
+{
+"title": "Dementia",
+"printed_page": 216,
+"toc_physical_page": 9,
+"mapped_physical_page": 218
+},
+{
+"title": "Safe long-term care",
+"printed_page": 218,
+"toc_physical_page": 9,
+"mapped_physical_page": 220
+},
+{
+"title": "Access to long-term care",
+"printed_page": 220,
+"toc_physical_page": 9,
+"mapped_physical_page": 222
+},
+{
+"title": "Informal carers",
+"printed_page": 222,
+"toc_physical_page": 9,
+"mapped_physical_page": 224
+},
+{
+"title": "Long-term care workers",
+"printed_page": 224,
+"toc_physical_page": 9,
+"mapped_physical_page": 226
+},
+{
+"title": "Long-term care settings",
+"printed_page": 226,
+"toc_physical_page": 9,
+"mapped_physical_page": 228
+},
+{
+"title": "Long-term care spending and unit costs",
+"printed_page": 228,
+"toc_physical_page": 9,
+"mapped_physical_page": 230
+},
+{
+"title": "End-of-life care",
+"printed_page": 230,
+"toc_physical_page": 9,
+"mapped_physical_page": 232
+}
+]
+},
+"P13_HAG2025": {
+"printed_toc": [
+{
+"title": "Foreword",
+"printed_page": 3,
+"toc_physical_page": 6,
+"mapped_physical_page": 5
+},
+{
+"title": "Reader’s guide",
+"printed_page": 7,
+"toc_physical_page": 6,
+"mapped_physical_page": 9
+},
+{
+"title": "Executive summary",
+"printed_page": 10,
+"toc_physical_page": 6,
+"mapped_physical_page": 12
+},
+{
+"title": "1 Indicator overview: Country dashboards and major trends",
+"printed_page": 13,
+"toc_physical_page": 6,
+"mapped_physical_page": 15
+},
+{
+"title": "Introduction",
+"printed_page": 14,
+"toc_physical_page": 6,
+"mapped_physical_page": 16
+},
+{
+"title": "Health status",
+"printed_page": 16,
+"toc_physical_page": 6,
+"mapped_physical_page": 18
+},
+{
+"title": "Non-medical determinants and risk factors for health",
+"printed_page": 18,
+"toc_physical_page": 6,
+"mapped_physical_page": 20
+},
+{
+"title": "Access to care",
+"printed_page": 20,
+"toc_physical_page": 6,
+"mapped_physical_page": 22
+},
+{
+"title": "Quality of care",
+"printed_page": 22,
+"toc_physical_page": 6,
+"mapped_physical_page": 24
+},
+{
+"title": "Health system capacity and resources",
+"printed_page": 24,
+"toc_physical_page": 6,
+"mapped_physical_page": 26
+},
+{
+"title": "Cross-cutting dimensions of health system performance – quadrant charts",
+"printed_page": 26,
+"toc_physical_page": 6,
+"mapped_physical_page": 28
+},
+{
+"title": "Links to further indicators of cross-cutting health system performance",
+"printed_page": 27,
+"toc_physical_page": 6,
+"mapped_physical_page": 29
+},
+{
+"title": "References",
+"printed_page": 28,
+"toc_physical_page": 6,
+"mapped_physical_page": 30
+},
+{
+"title": "2 Which diseases affect men and women differently – and why this matters",
+"printed_page": 29,
+"toc_physical_page": 6,
+"mapped_physical_page": 31
+},
+{
+"title": "Introduction",
+"printed_page": 31,
+"toc_physical_page": 6,
+"mapped_physical_page": 33
+},
+{
+"title": "How do causes of mortality differ between women and men?",
+"printed_page": 33,
+"toc_physical_page": 6,
+"mapped_physical_page": 35
+},
+{
+"title": "Despite living longer, women experience more prolonged physical and mental illness",
+"printed_page": 40,
+"toc_physical_page": 6,
+"mapped_physical_page": 42
+},
+{
+"title": "access to and experiences of healthcare",
+"printed_page": 45,
+"toc_physical_page": 6,
+"mapped_physical_page": 47
+},
+{
+"title": "Concluding thoughts",
+"printed_page": 51,
+"toc_physical_page": 6,
+"mapped_physical_page": 53
+},
+{
+"title": "References",
+"printed_page": 51,
+"toc_physical_page": 6,
+"mapped_physical_page": 53
+},
+{
+"title": "Notes",
+"printed_page": 55,
+"toc_physical_page": 6,
+"mapped_physical_page": 57
+},
+{
+"title": "3 Health status",
+"printed_page": 57,
+"toc_physical_page": 6,
+"mapped_physical_page": 59
+},
+{
+"title": "Life expectancy at birth",
+"printed_page": 58,
+"toc_physical_page": 6,
+"mapped_physical_page": 60
+},
+{
+"title": "Main causes of mortality",
+"printed_page": 60,
+"toc_physical_page": 6,
+"mapped_physical_page": 62
+},
+{
+"title": "Avoidable mortality (preventable and treatable)",
+"printed_page": 62,
+"toc_physical_page": 6,
+"mapped_physical_page": 64
+},
+{
+"title": "Mortality from circulatory diseases",
+"printed_page": 64,
+"toc_physical_page": 6,
+"mapped_physical_page": 66
+},
+{
+"title": "Cancer incidence and mortality",
+"printed_page": 66,
+"toc_physical_page": 6,
+"mapped_physical_page": 68
+},
+{
+"title": "Maternal and infant mortality",
+"printed_page": 68,
+"toc_physical_page": 6,
+"mapped_physical_page": 70
+},
+{
+"title": "Adolescent health",
+"printed_page": 70,
+"toc_physical_page": 6,
+"mapped_physical_page": 72
+},
+{
+"title": "Chronic conditions",
+"printed_page": 72,
+"toc_physical_page": 6,
+"mapped_physical_page": 74
+},
+{
+"title": "Mental health",
+"printed_page": 74,
+"toc_physical_page": 6,
+"mapped_physical_page": 76
+},
+{
+"title": "Self-rated health",
+"printed_page": 76,
+"toc_physical_page": 6,
+"mapped_physical_page": 78
+},
+{
+"title": "4 Non-medical determinants and risk factors",
+"printed_page": 79,
+"toc_physical_page": 7,
+"mapped_physical_page": 81
+},
+{
+"title": "Smoking and vaping",
+"printed_page": 80,
+"toc_physical_page": 7,
+"mapped_physical_page": 82
+},
+{
+"title": "Illicit drug use",
+"printed_page": 82,
+"toc_physical_page": 7,
+"mapped_physical_page": 84
+},
+{
+"title": "Smoking, vaping and cannabis use among adolescents",
+"printed_page": 84,
+"toc_physical_page": 7,
+"mapped_physical_page": 86
+},
+{
+"title": "Alcohol consumption",
+"printed_page": 86,
+"toc_physical_page": 7,
+"mapped_physical_page": 88
+},
+{
+"title": "Alcohol consumption among adolescents",
+"printed_page": 88,
+"toc_physical_page": 7,
+"mapped_physical_page": 90
+},
+{
+"title": "Nutrition and physical activity",
+"printed_page": 90,
+"toc_physical_page": 7,
+"mapped_physical_page": 92
+},
+{
+"title": "Nutrition and physical activity among adolescents",
+"printed_page": 92,
+"toc_physical_page": 7,
+"mapped_physical_page": 94
+},
+{
+"title": "Overweight and obesity",
+"printed_page": 94,
+"toc_physical_page": 7,
+"mapped_physical_page": 96
+},
+{
+"title": "Overweight and obesity among adolescents",
+"printed_page": 96,
+"toc_physical_page": 7,
+"mapped_physical_page": 98
+},
+{
+"title": "Environment and health",
+"printed_page": 98,
+"toc_physical_page": 7,
+"mapped_physical_page": 100
+},
+{
+"title": "5 Access and coverage",
+"printed_page": 101,
+"toc_physical_page": 7,
+"mapped_physical_page": 103
+},
+{
+"title": "Population coverage for healthcare",
+"printed_page": 102,
+"toc_physical_page": 7,
+"mapped_physical_page": 104
+},
+{
+"title": "Unmet needs for healthcare",
+"printed_page": 104,
+"toc_physical_page": 7,
+"mapped_physical_page": 106
+},
+{
+"title": "Extent of healthcare coverage",
+"printed_page": 106,
+"toc_physical_page": 7,
+"mapped_physical_page": 108
+},
+{
+"title": "Financial hardship and out-of-pocket expenditure",
+"printed_page": 108,
+"toc_physical_page": 7,
+"mapped_physical_page": 110
+},
+{
+"title": "Waiting times",
+"printed_page": 110,
+"toc_physical_page": 7,
+"mapped_physical_page": 112
+},
+{
+"title": "Physical access to services",
+"printed_page": 112,
+"toc_physical_page": 7,
+"mapped_physical_page": 114
+},
+{
+"title": "Consultations with doctors",
+"printed_page": 114,
+"toc_physical_page": 7,
+"mapped_physical_page": 116
+},
+{
+"title": "Hospital beds and occupancy",
+"printed_page": 116,
+"toc_physical_page": 7,
+"mapped_physical_page": 118
+},
+{
+"title": "Hospital activity",
+"printed_page": 118,
+"toc_physical_page": 7,
+"mapped_physical_page": 120
+},
+{
+"title": "Hip and knee replacement",
+"printed_page": 120,
+"toc_physical_page": 7,
+"mapped_physical_page": 122
+},
+{
+"title": "Ambulatory surgery",
+"printed_page": 122,
+"toc_physical_page": 7,
+"mapped_physical_page": 124
+},
+{
+"title": "6 Quality and outcomes of care",
+"printed_page": 125,
+"toc_physical_page": 7,
+"mapped_physical_page": 127
+},
+{
+"title": "Routine vaccinations",
+"printed_page": 126,
+"toc_physical_page": 7,
+"mapped_physical_page": 128
+},
+{
+"title": "Cancer screening",
+"printed_page": 128,
+"toc_physical_page": 7,
+"mapped_physical_page": 130
+},
+{
+"title": "Safe prescribing in primary care",
+"printed_page": 130,
+"toc_physical_page": 7,
+"mapped_physical_page": 132
+},
+{
+"title": "Avoidable hospital admissions",
+"printed_page": 132,
+"toc_physical_page": 7,
+"mapped_physical_page": 134
+},
+{
+"title": "Effective care for chronic conditions",
+"printed_page": 134,
+"toc_physical_page": 7,
+"mapped_physical_page": 136
+},
+{
+"title": "Person-centredness of primary care",
+"printed_page": 136,
+"toc_physical_page": 7,
+"mapped_physical_page": 138
+},
+{
+"title": "Safe acute care – workplace culture and patient experiences",
+"printed_page": 138,
+"toc_physical_page": 7,
+"mapped_physical_page": 140
+},
+{
+"title": "Safe acute care – surgical complications and handling of errors",
+"printed_page": 140,
+"toc_physical_page": 7,
+"mapped_physical_page": 142
+},
+{
+"title": "Mortality following acute myocardial infarction (AMI)",
+"printed_page": 142,
+"toc_physical_page": 7,
+"mapped_physical_page": 144
+},
+{
+"title": "Mortality following ischaemic stroke",
+"printed_page": 144,
+"toc_physical_page": 7,
+"mapped_physical_page": 146
+},
+{
+"title": "Care for people with mental health disorders",
+"printed_page": 146,
+"toc_physical_page": 7,
+"mapped_physical_page": 148
+},
+{
+"title": "Patient-reported outcomes in hospital care",
+"printed_page": 148,
+"toc_physical_page": 7,
+"mapped_physical_page": 150
+},
+{
+"title": "Integrated care",
+"printed_page": 150,
+"toc_physical_page": 7,
+"mapped_physical_page": 152
+},
+{
+"title": "7 Health expenditure",
+"printed_page": 153,
+"toc_physical_page": 7,
+"mapped_physical_page": 155
+},
+{
+"title": "Health expenditure in relation to GDP",
+"printed_page": 154,
+"toc_physical_page": 7,
+"mapped_physical_page": 156
+},
+{
+"title": "Health expenditure per capita",
+"printed_page": 156,
+"toc_physical_page": 7,
+"mapped_physical_page": 158
+},
+{
+"title": "Prices in the health sector",
+"printed_page": 158,
+"toc_physical_page": 7,
+"mapped_physical_page": 160
+},
+{
+"title": "Health expenditure by financing scheme",
+"printed_page": 160,
+"toc_physical_page": 7,
+"mapped_physical_page": 162
+},
+{
+"title": "Public funding of health spending",
+"printed_page": 162,
+"toc_physical_page": 7,
+"mapped_physical_page": 164
+},
+{
+"title": "Health expenditure by type of service",
+"printed_page": 164,
+"toc_physical_page": 7,
+"mapped_physical_page": 166
+},
+{
+"title": "Health expenditure on prevention and primary healthcare",
+"printed_page": 166,
+"toc_physical_page": 7,
+"mapped_physical_page": 168
+},
+{
+"title": "Health expenditure by provider",
+"printed_page": 168,
+"toc_physical_page": 7,
+"mapped_physical_page": 170
+},
+{
+"title": "Capital expenditure in the health sector",
+"printed_page": 170,
+"toc_physical_page": 7,
+"mapped_physical_page": 172
+},
+{
+"title": "Spending on crisis preparedness and critical care capacities",
+"printed_page": 172,
+"toc_physical_page": 8,
+"mapped_physical_page": 174
+},
+{
+"title": "Health spending projections",
+"printed_page": 174,
+"toc_physical_page": 8,
+"mapped_physical_page": 176
+},
+{
+"title": "8 Health workforce",
+"printed_page": 177,
+"toc_physical_page": 8,
+"mapped_physical_page": 179
+},
+{
+"title": "Health and social care workforce",
+"printed_page": 178,
+"toc_physical_page": 8,
+"mapped_physical_page": 180
+},
+{
+"title": "Doctors (overall number and distribution)",
+"printed_page": 180,
+"toc_physical_page": 8,
+"mapped_physical_page": 182
+},
+{
+"title": "Doctors (by age, gender and category)",
+"printed_page": 182,
+"toc_physical_page": 8,
+"mapped_physical_page": 184
+},
+{
+"title": "Remuneration of general practitioners",
+"printed_page": 184,
+"toc_physical_page": 8,
+"mapped_physical_page": 186
+},
+{
+"title": "Remuneration of specialists",
+"printed_page": 186,
+"toc_physical_page": 8,
+"mapped_physical_page": 188
+},
+{
+"title": "Nurses",
+"printed_page": 188,
+"toc_physical_page": 8,
+"mapped_physical_page": 190
+},
+{
+"title": "Remuneration of nurses",
+"printed_page": 190,
+"toc_physical_page": 8,
+"mapped_physical_page": 192
+},
+{
+"title": "Hospital workers",
+"printed_page": 192,
+"toc_physical_page": 8,
+"mapped_physical_page": 194
+},
+{
+"title": "Medical graduates",
+"printed_page": 194,
+"toc_physical_page": 8,
+"mapped_physical_page": 196
+},
+{
+"title": "Nursing graduates",
+"printed_page": 196,
+"toc_physical_page": 8,
+"mapped_physical_page": 198
+},
+{
+"title": "International migration of doctors",
+"printed_page": 198,
+"toc_physical_page": 8,
+"mapped_physical_page": 200
+},
+{
+"title": "International migration of nurses",
+"printed_page": 200,
+"toc_physical_page": 8,
+"mapped_physical_page": 202
+},
+{
+"title": "9 Pharmaceuticals, technologies, and digital health",
+"printed_page": 203,
+"toc_physical_page": 8,
+"mapped_physical_page": 205
+},
+{
+"title": "Pharmaceutical expenditure",
+"printed_page": 204,
+"toc_physical_page": 8,
+"mapped_physical_page": 206
+},
+{
+"title": "Pharmacists and pharmacies",
+"printed_page": 206,
+"toc_physical_page": 8,
+"mapped_physical_page": 208
+},
+{
+"title": "Pharmaceutical consumption",
+"printed_page": 208,
+"toc_physical_page": 8,
+"mapped_physical_page": 210
+},
+{
+"title": "Generics and biosimilars",
+"printed_page": 210,
+"toc_physical_page": 8,
+"mapped_physical_page": 212
+},
+{
+"title": "Diagnostic technologies",
+"printed_page": 212,
+"toc_physical_page": 8,
+"mapped_physical_page": 214
+},
+{
+"title": "Data and digital",
+"printed_page": 214,
+"toc_physical_page": 8,
+"mapped_physical_page": 216
+},
+{
+"title": "Pharmaceutical knowledge and innovation",
+"printed_page": 216,
+"toc_physical_page": 8,
+"mapped_physical_page": 218
+},
+{
+"title": "10 Ageing and long-term care",
+"printed_page": 219,
+"toc_physical_page": 8,
+"mapped_physical_page": 221
+},
+{
+"title": "Demographic trends",
+"printed_page": 220,
+"toc_physical_page": 8,
+"mapped_physical_page": 222
+},
+{
+"title": "Life expectancy and healthy life expectancy at older ages",
+"printed_page": 222,
+"toc_physical_page": 8,
+"mapped_physical_page": 224
+},
+{
+"title": "Self-rated health and disability at age 65 and over",
+"printed_page": 224,
+"toc_physical_page": 8,
+"mapped_physical_page": 226
+},
+{
+"title": "Dementia",
+"printed_page": 226,
+"toc_physical_page": 8,
+"mapped_physical_page": 228
+},
+{
+"title": "Safe long-term care",
+"printed_page": 228,
+"toc_physical_page": 8,
+"mapped_physical_page": 230
+},
+{
+"title": "Access to long-term care",
+"printed_page": 230,
+"toc_physical_page": 8,
+"mapped_physical_page": 232
+},
+{
+"title": "Informal carers",
+"printed_page": 232,
+"toc_physical_page": 8,
+"mapped_physical_page": 234
+},
+{
+"title": "Long-term care workers",
+"printed_page": 234,
+"toc_physical_page": 8,
+"mapped_physical_page": 236
+},
+{
+"title": "Long-term care settings",
+"printed_page": 236,
+"toc_physical_page": 8,
+"mapped_physical_page": 238
+},
+{
+"title": "Long-term care spending and unit costs",
+"printed_page": 238,
+"toc_physical_page": 8,
+"mapped_physical_page": 240
+},
+{
+"title": "End-of-life care",
+"printed_page": 240,
+"toc_physical_page": 8,
+"mapped_physical_page": 242
+}
+]
+}
+}

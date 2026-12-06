@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Information architecture of OECD Health at a Glance, 2001–2025: code and derived data"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+type: software
+authors:
+  - family-names: "Karahüseyinoğlu"
+    given-names: "Furkan"
+    affiliation: "Munzur University"
+    orcid: "https://orcid.org/0000-0003-1641-2387"
+  - family-names: "Ağdaş"
+    given-names: "Mehmet Tevfik"
+    affiliation: "Munzur University"
+  - family-names: "Açıkkapı"
+    given-names: "Mehmet Şahin"
+    affiliation: "Munzur University"

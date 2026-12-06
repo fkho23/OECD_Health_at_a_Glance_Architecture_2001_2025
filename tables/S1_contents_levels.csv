@@ -1,0 +1,1096 @@
+document_id,toc_index,level,title,printed_page,mapped_page,rule
+P01_HAG2001,0,1,Introduction,7,8,outline
+P01_HAG2001,1,1,1. Health status,11,5,outline
+P01_HAG2001,2,2,Life expectancy at birth,12,11,outline
+P01_HAG2001,3,2,Life expectancy at age 65,14,14,outline
+P01_HAG2001,4,2,Infant mortality,16,16,outline
+P01_HAG2001,5,2,Premature mortality,18,18,outline
+P01_HAG2001,6,2,Self-reported general health,20,20,outline
+P01_HAG2001,7,1,2. Health care resources,23,17,outline
+P01_HAG2001,8,2,Practising physicians and nurses,24,22,outline
+P01_HAG2001,9,2,Inpatient and acute-care beds,26,25,outline
+P01_HAG2001,10,1,3. Health care utilisation,29,23,outline
+P01_HAG2001,11,2,Consultations with doctors,30,27,outline
+P01_HAG2001,12,2,Childhood immunisation,32,30,outline
+P01_HAG2001,13,2,Admissions to hospitals and nursing homes,34,32,outline
+P01_HAG2001,14,2,Average length of stay in acute care,36,34,outline
+P01_HAG2001,15,1,4. Expenditure on health,39,33,outline
+P01_HAG2001,16,2,Health expenditure,40,36,outline
+P01_HAG2001,17,2,Health expenditure in relation to Gross Domestic Product,42,39,outline
+P01_HAG2001,18,2,Responsibility for financing health care,44,41,outline
+P01_HAG2001,19,2,Pharmaceutical expenditure,46,43,outline
+P01_HAG2001,20,1,5. Non-medical determinants of health,49,43,outline
+P01_HAG2001,21,2,Tobacco consumption,50,45,outline
+P01_HAG2001,22,2,Alcohol consumption,52,48,outline
+P01_HAG2001,23,2,Body weight,54,50,outline
+P01_HAG2001,24,1,6. Demographic and economic context,57,51,outline
+P01_HAG2001,25,2,Total population,58,52,outline
+P01_HAG2001,26,2,Share of the population aged 65 and over,60,55,outline
+P01_HAG2001,27,2,Gross Domestic Product per capita and income distribution,62,57,outline
+P01_HAG2001,28,1,Annex 1. Annex tables,65,59,outline
+P01_HAG2001,29,1,currencies to a common monetary unit and correcting for price inflation,95,88,manual
+P01_HAG2001,30,1,Annex 3. Main fields covered in OECD Health Data 2001,97,89,outline
+P01_HAG2001,31,1,Bibliography,99,90,outline
+P02_HAG2003,0,1,Introduction,7,8,outline
+P02_HAG2003,1,1,Health status,9,10,outline
+P02_HAG2003,2,2,Life expectancy at birth,10,11,outline
+P02_HAG2003,3,2,Life expectancy at age 65,12,13,outline
+P02_HAG2003,4,2,Infant mortality,14,15,outline
+P02_HAG2003,5,2,Premature mortality,16,17,outline
+P02_HAG2003,6,2,"All cancers, females and males",18,19,outline
+P02_HAG2003,7,2,Cancers among females,20,21,outline
+P02_HAG2003,8,2,Cancers among males,22,23,outline
+P02_HAG2003,9,2,"Ischaemic heart disease, mortality",24,25,outline
+P02_HAG2003,10,2,"AIDS, incidence and mortality",26,27,outline
+P02_HAG2003,11,2,Suicides,28,29,outline
+P02_HAG2003,12,2,Self-reported general health,30,31,outline
+P02_HAG2003,13,2,Infant health: low birth weight,32,33,outline
+P02_HAG2003,14,1,Health care resources and utilisation,35,35,outline
+P02_HAG2003,15,2,Practising physicians,36,36,outline
+P02_HAG2003,16,2,Practising nurses,38,38,outline
+P02_HAG2003,17,2,Acute and long-term care beds,40,40,outline
+P02_HAG2003,18,2,Diagnostic technologies: computed tomography (CT) and magnetic resonance imaging (MRI) scanners,42,42,outline
+P02_HAG2003,19,2,Consultations with doctors,44,44,outline
+P02_HAG2003,20,2,Childhood immunisation,46,46,outline
+P02_HAG2003,21,2,Hospital discharges,48,48,outline
+P02_HAG2003,22,2,Average length of stay in hospitals,50,50,outline
+P02_HAG2003,23,2,"Surgical procedures, ambulatory and inpatient",52,52,outline
+P02_HAG2003,24,2,Cardiovascular procedures,54,54,outline
+P02_HAG2003,25,1,Health expenditure and financing,57,56,outline
+P02_HAG2003,26,2,Health expenditure per capita,58,57,outline
+P02_HAG2003,27,2,Health expenditure in relation to gross domestic product (GDP),60,59,outline
+P02_HAG2003,28,2,"Health expenditure per capita, growth trends",62,61,outline
+P02_HAG2003,29,2,Sources of financing for health care,64,63,outline
+P02_HAG2003,30,2,Pharmaceutical expenditure,66,65,outline
+P02_HAG2003,31,1,Non-medical determinants of health,69,67,outline
+P02_HAG2003,32,2,Tobacco consumption,70,68,outline
+P02_HAG2003,33,2,Alcohol consumption,72,70,outline
+P02_HAG2003,34,2,Body weight (obesity),74,72,outline
+P02_HAG2003,35,1,Demographic and economic context,77,74,outline
+P02_HAG2003,36,2,Total population,78,75,outline
+P02_HAG2003,37,2,Share of the population aged 65 and over,80,77,outline
+P02_HAG2003,38,2,Fertility rates,82,79,outline
+P02_HAG2003,39,2,Gross domestic product (GDP),84,81,outline
+P02_HAG2003,40,1,Annex 1. Annex tables,87,83,outline
+P02_HAG2003,41,1,Annex 2. Definition of health expenditure and methodological notes on data comparability,141,136,outline
+P02_HAG2003,42,1,Annex 3. List of variables in OECD Health Data 2003,143,138,outline
+P02_HAG2003,43,1,Bibliography,145,139,manual
+P03_HAG2005,1,1,Reader’s Guide,7,8,outline
+P03_HAG2005,2,1,Executive Summary,9,10,outline
+P03_HAG2005,3,1,Part I. Health Status,17,18,outline
+P03_HAG2005,4,2,1. Life expectancy at birth,18,19,outline
+P03_HAG2005,5,2,2. Life expectancy at age 65,20,21,outline
+P03_HAG2005,6,2,"3. Mortality, all causes and leading causes of death",22,23,outline
+P03_HAG2005,7,2,"4. Cardio-vascular diseases, mortality",24,25,outline
+P03_HAG2005,8,2,"5. Cancer, mortality",26,27,outline
+P03_HAG2005,9,2,6. External causes of death,28,29,outline
+P03_HAG2005,10,2,7. Infant mortality,30,31,outline
+P03_HAG2005,11,2,8. Infant health: low birth weight,32,18,outline
+P03_HAG2005,12,2,9. Dental health among children,34,35,outline
+P03_HAG2005,13,1,Part II. Health Care Resources and Utilisation,37,38,outline
+P03_HAG2005,14,2,1. Practising physicians,38,39,outline
+P03_HAG2005,15,2,2. Practising nurses,40,41,outline
+P03_HAG2005,16,2,3. Remuneration of health professionals (physicians and nurses),42,43,manual
+P03_HAG2005,17,2,"4. Acute care hospital beds, availability and occupancy rates",44,45,outline
+P03_HAG2005,18,2,5. Medical technologies,46,47,outline
+P03_HAG2005,19,2,6. Consultations with doctors,48,49,outline
+P03_HAG2005,20,2,7. Childhood immunisation,50,51,outline
+P03_HAG2005,21,2,8. Influenza immunisation among elderly people,52,53,outline
+P03_HAG2005,22,2,9. Hospital discharges,54,55,outline
+P03_HAG2005,23,2,10. Average length of stay in hospitals,56,57,outline
+P03_HAG2005,24,2,11. Cardio-vascular procedures,58,59,outline
+P03_HAG2005,25,2,12. Caesarean sections,60,38,outline
+P03_HAG2005,26,2,"13. Cataract surgeries, ambulatory and inpatient",62,63,outline
+P03_HAG2005,27,1,Part III. Health Expenditure and Financing,65,66,outline
+P03_HAG2005,28,2,1. Health expenditure per capita,66,67,outline
+P03_HAG2005,29,2,"2. Health expenditure per capita, growth trends",68,69,outline
+P03_HAG2005,30,2,3. Health expenditure in relation to gross domestic product (GDP),70,71,outline
+P03_HAG2005,31,2,4. Health expenditure by function,72,73,outline
+P03_HAG2005,32,2,5. Pharmaceutical expenditure,74,66,outline
+P03_HAG2005,33,2,6. Sources of financing for health care,76,77,outline
+P03_HAG2005,35,1,Part IV. Non-medical Determinants of Health,79,80,outline
+P03_HAG2005,36,2,1. Tobacco consumption,80,81,outline
+P03_HAG2005,37,2,2. Alcohol consumption,82,83,outline
+P03_HAG2005,38,2,3. Food consumption,84,80,outline
+P03_HAG2005,39,2,4. Overweight and obesity,86,87,outline
+P03_HAG2005,40,1,Part V. Demographic and Economic Context,89,90,outline
+P03_HAG2005,41,2,1. Total population and population structure,90,91,outline
+P03_HAG2005,42,2,2. Fertility rates,92,90,outline
+P03_HAG2005,43,2,3. Gross domestic product (GDP) and income inequality,94,95,outline
+P03_HAG2005,44,1,Bibliography,97,98,outline
+P03_HAG2005,45,1,Annex A. Statistical Annex,101,102,outline
+P03_HAG2005,46,1,on Data Comparability,168,169,manual
+P03_HAG2005,47,1,Annex C. List of Variables in OECD Health Data 2005,170,171,outline
+P03_HAG2005,48,1,Annex D. Disease and Injury Categories and ICD Codes,171,172,outline
+P04_HAG2007,1,1,Introduction,7,9,outline
+P04_HAG2007,2,1,Demographic and Economic Context,11,13,outline
+P04_HAG2007,3,2,1.1. Total population and population structure,12,14,outline
+P04_HAG2007,4,2,1.2. Fertility rates,14,13,outline
+P04_HAG2007,5,2,1.3. Gross domestic product and income inequality,16,18,outline
+P04_HAG2007,6,1,Health Status,19,21,outline
+P04_HAG2007,7,2,2.1. Life expectancy at birth,20,21,outline
+P04_HAG2007,8,2,2.2. Life expectancy at age 65,22,24,outline
+P04_HAG2007,9,2,2.3. Premature mortality,24,26,outline
+P04_HAG2007,10,2,2.4. Mortality from heart disease and stroke,26,28,outline
+P04_HAG2007,11,2,2.5. Mortality from cancer,28,30,outline
+P04_HAG2007,12,2,2.6. Mortality from road accidents,30,32,outline
+P04_HAG2007,13,2,2.7. Suicide,32,34,outline
+P04_HAG2007,14,2,2.8. Infant mortality,34,36,outline
+P04_HAG2007,15,2,2.9. Infant health: low birth weight,36,38,outline
+P04_HAG2007,16,2,2.10. Dental health among children,38,40,outline
+P04_HAG2007,17,2,2.11. Perceived health status,40,42,outline
+P04_HAG2007,18,2,2.12. AIDS incidence,42,44,outline
+P04_HAG2007,19,1,Non-medical Determinants of Health,45,47,outline
+P04_HAG2007,20,2,3.1. Tobacco consumption,46,48,outline
+P04_HAG2007,21,2,3.2. Alcohol consumption,48,47,outline
+P04_HAG2007,22,2,3.3. Overweight and obesity,50,52,outline
+P04_HAG2007,23,1,Health Care Resources and Utilisation,53,55,outline
+P04_HAG2007,24,2,4.1. Medical and nursing graduates,54,56,outline
+P04_HAG2007,25,2,4.2. Practising physicians,56,58,outline
+P04_HAG2007,26,2,4.3. Practising nurses,58,60,outline
+P04_HAG2007,27,2,4.4. Remuneration of health professionals (physicians and nurses),60,62,outline
+P04_HAG2007,28,2,"4.5. Acute care hospital beds, availability and occupancy rates",62,64,outline
+P04_HAG2007,29,2,4.6. Long-term care beds in hospitals and nursing homes,64,66,outline
+P04_HAG2007,30,2,4.7. Medical technologies,66,68,outline
+P04_HAG2007,31,2,4.8. Consultations with doctors,68,70,outline
+P04_HAG2007,32,2,4.9. Hospital discharges,70,72,outline
+P04_HAG2007,33,2,4.10. Average length of stay in hospitals,72,74,outline
+P04_HAG2007,34,2,4.11. Cardio-vascular procedures,74,76,outline
+P04_HAG2007,35,2,4.12. Treatment of renal failure (dialysis and kidney transplants),76,78,outline
+P04_HAG2007,36,2,4.13. Caesarean sections,78,80,outline
+P04_HAG2007,38,2,"4.14. Cataract surgeries, ambulatory and inpatient",80,55,outline
+P04_HAG2007,39,2,4.15. Pharmaceutical consumption,82,84,outline
+P04_HAG2007,40,1,Health Expenditure and Financing,85,87,outline
+P04_HAG2007,41,2,5.1. Health expenditure per capita,86,87,outline
+P04_HAG2007,42,2,5.2. Health expenditure in relation to gross domestic product (GDP),88,90,outline
+P04_HAG2007,43,2,5.3. Health expenditure by function,90,92,outline
+P04_HAG2007,44,2,5.4. Pharmaceutical expenditure,92,94,outline
+P04_HAG2007,45,2,5.5. Financing of health care,94,96,outline
+P04_HAG2007,46,2,5.6. Health insurance coverage (public and private),96,98,outline
+P04_HAG2007,47,1,Quality of Care,99,101,outline
+P04_HAG2007,48,2,Introduction,100,102,outline
+P04_HAG2007,49,2,6.1. In-hospital case-fatality rate following acute myocardial infarction,104,106,outline
+P04_HAG2007,50,2,6.2. In-hospital case-fatality rate following stroke,106,108,outline
+P04_HAG2007,51,2,6.3. Survival for colorectal cancer,108,110,outline
+P04_HAG2007,52,2,6.4. Survival and screening for breast cancer,110,112,outline
+P04_HAG2007,53,2,6.5. Survival and screening for cervical cancer,112,114,outline
+P04_HAG2007,54,2,6.6. Avoidable hospital admission and mortality rate for asthma,114,116,outline
+P04_HAG2007,55,2,6.7. Annual eye exams for diabetics,116,118,outline
+P04_HAG2007,56,2,6.8. Influenza vaccination for elderly people,118,120,outline
+P04_HAG2007,57,2,6.9. Childhood vaccination programmes,120,122,outline
+P04_HAG2007,58,1,Bibliography,123,125,outline
+P04_HAG2007,59,1,Annex A. Statistical Annex,133,135,outline
+P04_HAG2007,60,1,on Data Comparability,191,193,manual
+P04_HAG2007,61,1,Annex C. List of Variables in OECD Health Data 2007,193,195,outline
+P04_HAG2007,62,1,Annex D. Disease and Injury Categories and ICD Codes,194,196,outline
+P05_HAG2009,1,1,Introduction,9,11,outline
+P05_HAG2009,2,1,1. Health Status,15,17,outline
+P05_HAG2009,3,2,Life expectancy at birth,16,18,outline
+P05_HAG2009,4,2,Life expectancy at age 65,18,20,outline
+P05_HAG2009,5,2,Premature mortality,20,22,outline
+P05_HAG2009,6,2,Mortality from heart disease and stroke,22,24,outline
+P05_HAG2009,7,2,Mortality from cancer,24,26,outline
+P05_HAG2009,8,2,Mortality from road accidents,26,28,outline
+P05_HAG2009,9,2,Suicide,28,30,outline
+P05_HAG2009,10,2,Infant mortality,30,32,outline
+P05_HAG2009,11,2,Infant health: low birth weight,32,34,outline
+P05_HAG2009,12,2,1.10. Dental health among children,34,36,outline
+P05_HAG2009,13,2,1.11. Perceived health status,36,38,outline
+P05_HAG2009,14,2,1.12. Diabetes prevalence and incidence,38,40,outline
+P05_HAG2009,15,2,1.13. AIDS incidence,40,42,outline
+P05_HAG2009,16,1,2. Non-medical Determinants of Health,43,45,outline
+P05_HAG2009,17,2,Smoking and alcohol consumption at age 15,44,46,outline
+P05_HAG2009,18,2,"Nutrition at ages 11, 13 and 15",46,48,outline
+P05_HAG2009,19,2,"Physical activity at ages 11, 13 and 15",48,50,outline
+P05_HAG2009,20,2,Overweight and obesity among children,50,52,outline
+P05_HAG2009,21,2,Tobacco consumption among adults,52,54,outline
+P05_HAG2009,22,2,Alcohol consumption among adults,54,56,outline
+P05_HAG2009,23,2,Overweight and obesity among adults,56,58,outline
+P05_HAG2009,24,1,3. Health Workforce,59,61,outline
+P05_HAG2009,25,2,Introduction,60,62,outline
+P05_HAG2009,26,2,Employment in the health and social sectors,62,64,outline
+P05_HAG2009,27,2,Practising physicians,64,66,outline
+P05_HAG2009,28,2,Medical graduates,66,68,outline
+P05_HAG2009,29,2,Foreign-trained physicians,68,70,outline
+P05_HAG2009,30,2,Remuneration of doctors (general practitioners and specialists),70,72,outline
+P05_HAG2009,31,2,"Gynaecologists and obstetricians, and midwives",72,74,outline
+P05_HAG2009,32,2,Psychiatrists,74,76,outline
+P05_HAG2009,33,2,Practising nurses,76,78,outline
+P05_HAG2009,34,2,Nursing graduates,78,80,outline
+P05_HAG2009,35,2,3.10. Remuneration of nurses,80,82,outline
+P05_HAG2009,36,2,3.11. Dentists,82,84,outline
+P05_HAG2009,37,2,3.12. Pharmacists,84,86,outline
+P05_HAG2009,39,1,4. Health Care Activities,87,89,outline
+P05_HAG2009,40,2,Introduction,88,90,outline
+P05_HAG2009,41,2,Consultations with doctors,90,92,outline
+P05_HAG2009,42,2,Medical technologies (supply and use),92,94,outline
+P05_HAG2009,43,2,Hospital beds (supply and use),94,96,outline
+P05_HAG2009,44,2,Hospital discharges,96,98,outline
+P05_HAG2009,45,2,Average length of stay in hospitals,98,100,outline
+P05_HAG2009,46,2,Cardiac procedures (coronary bypass and angioplasty),100,102,outline
+P05_HAG2009,47,2,Treatment of renal failure (dialysis and kidney transplants),102,104,outline
+P05_HAG2009,48,2,Caesarean sections,104,106,outline
+P05_HAG2009,49,2,Cataract surgeries,106,108,outline
+P05_HAG2009,50,2,4.10. Pharmaceutical consumption,108,110,outline
+P05_HAG2009,51,1,5. Quality of Care,111,113,outline
+P05_HAG2009,52,2,Introduction,112,114,outline
+P05_HAG2009,53,2,Care for chronic conditions,116,118,outline
+P05_HAG2009,54,2,Avoidable admissions: respiratory diseases,116,118,outline
+P05_HAG2009,55,2,Avoidable admissions: diabetes complications,118,120,outline
+P05_HAG2009,56,2,"Avoidable admissions: congestive heart failure, hypertension",120,122,outline
+P05_HAG2009,57,2,Acute care for chronic conditions,122,124,outline
+P05_HAG2009,58,2,In-hospital mortality following acute myocardial infarction,122,124,outline
+P05_HAG2009,59,2,In-hospital mortality following stroke,124,126,outline
+P05_HAG2009,60,2,Care for mental disorders,126,128,outline
+P05_HAG2009,61,2,Unplanned hospital re-admissions for mental disorders,126,128,outline
+P05_HAG2009,62,2,Cancer care,128,130,outline
+P05_HAG2009,63,2,"Screening, survival and mortality for cervical cancer",128,130,outline
+P05_HAG2009,64,2,"Screening, survival and mortality for breast cancer",130,132,outline
+P05_HAG2009,65,2,Survival and mortality for colorectal cancer,132,134,outline
+P05_HAG2009,66,2,Care for communicable diseases,134,136,outline
+P05_HAG2009,67,2,5.10. Childhood vaccination programmes,134,136,outline
+P05_HAG2009,68,2,5.11. Influenza vaccination for elderly people,136,138,outline
+P05_HAG2009,69,1,6. Access to Care,139,141,outline
+P05_HAG2009,70,2,Introduction,140,142,outline
+P05_HAG2009,71,2,Unmet health care needs,142,144,outline
+P05_HAG2009,72,2,Coverage for health care,144,146,outline
+P05_HAG2009,73,2,Burden of out-of-pocket health expenditure,146,148,outline
+P05_HAG2009,74,2,Geographic distribution of doctors,148,150,outline
+P05_HAG2009,75,2,Inequalities in doctor consultations,150,152,outline
+P05_HAG2009,76,2,Inequalities in dentist consultations,152,154,outline
+P05_HAG2009,77,2,Inequalities in cancer screening,154,156,outline
+P05_HAG2009,79,1,7. Health Expenditure and Financing,157,159,outline
+P05_HAG2009,80,2,Introduction,158,160,outline
+P05_HAG2009,81,2,Health expenditure per capita,160,162,outline
+P05_HAG2009,82,2,Health expenditure in relation to GDP,162,164,outline
+P05_HAG2009,83,2,Health expenditure by function,164,166,outline
+P05_HAG2009,84,2,Pharmaceutical expenditure,166,168,outline
+P05_HAG2009,85,2,Expenditure by disease and age,168,170,outline
+P05_HAG2009,86,2,Financing of health care,170,172,outline
+P05_HAG2009,87,2,Trade in health services (medical tourism),172,174,outline
+P05_HAG2009,88,1,Bibliography,175,177,outline
+P05_HAG2009,89,1,"Health System Characteristics, and Health Expenditure and Financing",187,189,manual
+P05_HAG2009,90,1,List of Variables in OECD Health Data 2009,200,202,outline
+P06_HAG2011,1,1,Introduction,16,18,numbering
+P06_HAG2011,2,1,List of Acronyms,21,23,numbering
+P06_HAG2011,3,1,1. Health Status,23,25,numbering
+P06_HAG2011,4,2,Life expectancy at birth,24,26,numbering
+P06_HAG2011,5,2,Premature mortality,26,28,numbering
+P06_HAG2011,6,2,Mortality from heart disease and stroke,28,30,numbering
+P06_HAG2011,7,2,Mortality from cancer,30,32,numbering
+P06_HAG2011,8,2,Mortality from transport accidents,32,34,numbering
+P06_HAG2011,9,2,Suicide,34,36,numbering
+P06_HAG2011,10,2,Infant mortality,36,38,numbering
+P06_HAG2011,11,2,Infant health: Low birth weight,38,40,numbering
+P06_HAG2011,12,2,Perceived health status,40,42,numbering
+P06_HAG2011,13,2,1.10. Diabetes prevalence and incidence,42,44,numbering
+P06_HAG2011,14,2,1.11. Cancer incidence,44,46,numbering
+P06_HAG2011,15,2,1.12. AIDS incidence and HIV prevalence,46,48,numbering
+P06_HAG2011,16,1,2. Non-medical Determinants of Health,49,51,numbering
+P06_HAG2011,17,2,Tobacco consumption among adults,50,52,numbering
+P06_HAG2011,18,2,Alcohol consumption among adults,52,54,numbering
+P06_HAG2011,19,2,Overweight and obesity among adults,54,56,numbering
+P06_HAG2011,20,2,Overweight and obesity among children,56,58,numbering
+P06_HAG2011,21,1,3. Health Workforce,59,61,numbering
+P06_HAG2011,22,2,Employment in the health and social sectors,60,62,numbering
+P06_HAG2011,23,2,Medical doctors,62,64,numbering
+P06_HAG2011,24,2,Medical graduates,64,66,numbering
+P06_HAG2011,25,2,Remuneration of doctors (general practitioners and specialists),66,68,numbering
+P06_HAG2011,26,2,"Gynaecologists and obstetricians, and midwives",68,70,numbering
+P06_HAG2011,27,2,Psychiatrists,70,72,numbering
+P06_HAG2011,28,2,Nurses,72,74,numbering
+P06_HAG2011,29,2,Nursing graduates,74,76,numbering
+P06_HAG2011,30,2,Remuneration of nurses,76,78,numbering
+P06_HAG2011,31,1,4. Health Care Activities,79,81,numbering
+P06_HAG2011,32,2,Consultations with doctors,80,82,numbering
+P06_HAG2011,33,2,Medical technologies,82,84,numbering
+P06_HAG2011,34,2,Hospital beds,84,86,numbering
+P06_HAG2011,35,2,Hospital discharges,86,88,numbering
+P06_HAG2011,36,2,Average length of stay in hospitals,88,90,numbering
+P06_HAG2011,37,2,Cardiac procedures (coronary angioplasty),90,92,numbering
+P06_HAG2011,39,2,Hip and knee replacement,92,94,numbering
+P06_HAG2011,40,2,Treatment of renal failure (dialysis and kidney transplants),94,96,numbering
+P06_HAG2011,41,2,Caesarean sections,96,98,numbering
+P06_HAG2011,42,2,4.10. Cataract surgeries,98,100,numbering
+P06_HAG2011,43,2,4.11. Pharmaceutical consumption,100,102,numbering
+P06_HAG2011,44,1,5. Quality of Care,103,105,numbering
+P06_HAG2011,45,2,Care for chronic conditions,104,106,numbering
+P06_HAG2011,46,2,Avoidable admissions: Respiratory diseases,104,106,numbering
+P06_HAG2011,47,2,Avoidable admissions: Uncontrolled diabetes,106,108,numbering
+P06_HAG2011,48,2,Care for acute exacerbation of chronic conditions,108,110,numbering
+P06_HAG2011,49,2,In-hospital mortality following acute myocardial infarction,108,110,numbering
+P06_HAG2011,50,2,In-hospital mortality following stroke,110,112,numbering
+P06_HAG2011,51,2,Patient safety,112,114,numbering
+P06_HAG2011,52,2,Obstetric trauma,112,114,numbering
+P06_HAG2011,53,2,Procedural or postoperative complications,114,116,numbering
+P06_HAG2011,54,2,Care for mental disorders,116,118,numbering
+P06_HAG2011,55,2,Unplanned hospital re-admissions for mental disorders,116,118,numbering
+P06_HAG2011,56,2,Cancer care,118,120,numbering
+P06_HAG2011,57,2,"Screening, survival and mortality for cervical cancer",118,120,numbering
+P06_HAG2011,58,2,"Screening, survival and mortality for breast cancer",120,122,numbering
+P06_HAG2011,59,2,5.10. Survival and mortality for colorectal cancer,122,124,numbering
+P06_HAG2011,60,2,Care for communicable diseases,124,126,numbering
+P06_HAG2011,61,2,5.11. Childhood vaccination programmes,124,126,numbering
+P06_HAG2011,62,2,5.12. Influenza vaccination for older people,126,128,numbering
+P06_HAG2011,63,1,6. Access to Care,129,131,numbering
+P06_HAG2011,64,2,Unmet health care needs,130,132,numbering
+P06_HAG2011,65,2,Coverage for health care,132,134,numbering
+P06_HAG2011,66,2,Burden of out-of-pocket health expenditure,134,136,numbering
+P06_HAG2011,67,2,Geographic distribution of doctors,136,138,numbering
+P06_HAG2011,68,2,Inequalities in doctor consultations,138,140,numbering
+P06_HAG2011,69,2,Inequalities in dentist consultations,140,142,numbering
+P06_HAG2011,70,2,Inequalities in cancer screening,142,144,numbering
+P06_HAG2011,71,2,Waiting times,144,146,numbering
+P06_HAG2011,72,1,7. Health Expenditure and Financing,147,149,numbering
+P06_HAG2011,73,2,Health expenditure per capita,148,150,numbering
+P06_HAG2011,74,2,Health expenditure in relation to GDP,150,152,numbering
+P06_HAG2011,75,2,Health expenditure by function,152,154,numbering
+P06_HAG2011,76,2,Pharmaceutical expenditure,154,156,numbering
+P06_HAG2011,77,2,Financing of health care,156,158,numbering
+P06_HAG2011,78,2,Trade in health services (medical tourism),158,160,numbering
+P06_HAG2011,80,1,8. Long-term Care,161,163,numbering
+P06_HAG2011,81,2,Life expectancy and healthy life expectancy at age 65,162,164,numbering
+P06_HAG2011,82,2,Self-reported health and disability at age 65,164,166,numbering
+P06_HAG2011,83,2,Prevalence and economic burden of dementia,166,168,numbering
+P06_HAG2011,84,2,Recipients of long-term care,168,170,numbering
+P06_HAG2011,85,2,Informal carers,170,172,numbering
+P06_HAG2011,86,2,Long-term care workers,172,174,numbering
+P06_HAG2011,87,2,Long-term care beds in institutions and hospitals,174,176,numbering
+P06_HAG2011,88,2,Long-term care expenditure,176,178,numbering
+P06_HAG2011,89,1,Bibliography,179,181,numbering
+P06_HAG2011,90,1,"Health System Characteristics, and Health Expenditure and Financing",190,192,numbering
+P06_HAG2011,91,1,Data Sources for Non-OECD Countries,198,200,numbering
+P07_HAG2013,1,1,Editorial,9,11,manual
+P07_HAG2013,2,1,Executive summary,13,15,outline
+P07_HAG2013,3,1,Reader’s guide,17,19,outline
+P07_HAG2013,4,1,Chapter 1. Health status,23,25,outline
+P07_HAG2013,5,2,Life expectancy at birth,24,26,outline
+P07_HAG2013,6,2,Life expectancy by sex and education level,26,28,outline
+P07_HAG2013,7,2,Mortality from cardiovascular diseases,28,30,outline
+P07_HAG2013,8,2,Mortality from cancer,30,32,outline
+P07_HAG2013,9,2,Mortality from transport accidents,32,34,outline
+P07_HAG2013,10,2,Suicide,34,36,outline
+P07_HAG2013,11,2,Infant mortality,36,38,outline
+P07_HAG2013,12,2,Infant health: Low birth weight,38,40,outline
+P07_HAG2013,13,2,Perceived health status,40,42,outline
+P07_HAG2013,14,2,1.10. Diabetes prevalence and incidence,42,44,outline
+P07_HAG2013,15,1,Chapter 2. Non-medical determinants of health,45,47,outline
+P07_HAG2013,16,2,Smoking and alcohol consumption among children,46,48,outline
+P07_HAG2013,17,2,Overweight and obesity among children,48,50,outline
+P07_HAG2013,18,2,Fruit and vegetable consumption among children,50,52,outline
+P07_HAG2013,19,2,Physical activity among children,52,54,outline
+P07_HAG2013,20,2,Tobacco consumption among adults,54,56,outline
+P07_HAG2013,21,2,Alcohol consumption among adults,56,58,outline
+P07_HAG2013,22,2,Overweight and obesity among adults,58,60,outline
+P07_HAG2013,23,2,Fruit and vegetable consumption among adults,60,62,outline
+P07_HAG2013,24,1,Chapter 3. Health workforce,63,65,outline
+P07_HAG2013,25,2,Doctors (overall number),64,66,outline
+P07_HAG2013,26,2,"Doctors by age, sex and category",66,68,outline
+P07_HAG2013,27,2,"Gynaecologists and obstetricians, and midwives",68,70,outline
+P07_HAG2013,28,2,Psychiatrists and mental health nurses,70,72,outline
+P07_HAG2013,29,2,Medical graduates,72,74,outline
+P07_HAG2013,30,2,Remuneration of doctors (general practitioners and specialists),74,76,outline
+P07_HAG2013,31,2,Nurses,76,78,outline
+P07_HAG2013,32,2,Nursing graduates,78,80,outline
+P07_HAG2013,33,2,Remuneration of nurses,80,82,outline
+P07_HAG2013,34,1,Chapter 4. Health care activities,83,85,outline
+P07_HAG2013,35,2,Consultations with doctors,84,86,outline
+P07_HAG2013,36,2,Medical technologies,86,88,outline
+P07_HAG2013,37,2,Hospital beds,88,90,outline
+P07_HAG2013,39,2,Hospital discharges,90,92,outline
+P07_HAG2013,40,2,Average length of stay in hospitals,92,94,outline
+P07_HAG2013,41,2,Cardiac procedures,94,96,outline
+P07_HAG2013,42,2,Hip and knee replacement,96,98,outline
+P07_HAG2013,43,2,Caesarean sections,98,100,outline
+P07_HAG2013,44,2,Cataract surgeries,100,102,outline
+P07_HAG2013,45,2,4.10. Pharmaceutical consumption,102,104,outline
+P07_HAG2013,46,2,4.11. Pharmaceutical generic market share,104,106,outline
+P07_HAG2013,47,1,Chapter 5. Quality of care,107,109,outline
+P07_HAG2013,48,2,Avoidable hospital admissions,108,110,outline
+P07_HAG2013,49,2,Prescribing in primary care,110,112,outline
+P07_HAG2013,50,2,Mortality following acute myocardial infarction (AMI),112,114,outline
+P07_HAG2013,51,2,Mortality following stroke,114,116,outline
+P07_HAG2013,52,2,Surgical complications,116,118,outline
+P07_HAG2013,53,2,Obstetric trauma,118,120,outline
+P07_HAG2013,54,2,Unplanned hospital re-admissions for patients with mental disorders,120,122,outline
+P07_HAG2013,55,2,Excess mortality from mental disorders,122,124,outline
+P07_HAG2013,56,2,"Screening, survival and mortality for cervical cancer",124,126,outline
+P07_HAG2013,57,2,"5.10. Screening, survival and mortality for breast cancer",126,128,outline
+P07_HAG2013,58,2,5.11. Survival and mortality for colorectal cancer,128,130,outline
+P07_HAG2013,59,2,5.12. Childhood vaccination programmes,130,132,outline
+P07_HAG2013,60,2,5.13. Influenza vaccination for older people,132,134,outline
+P07_HAG2013,61,2,5.14. Patient experience with ambulatory care,134,136,outline
+P07_HAG2013,62,1,Chapter 6. Access to care,137,139,outline
+P07_HAG2013,63,2,Coverage for health care,138,140,outline
+P07_HAG2013,64,2,Out-of-pocket medical expenditure,140,142,outline
+P07_HAG2013,65,2,Geographic distribution of doctors,142,144,outline
+P07_HAG2013,66,2,Inequalities in doctor consultations,144,146,outline
+P07_HAG2013,67,2,Inequalities in dentist consultations,146,148,outline
+P07_HAG2013,68,2,Inequalities in cancer screening,148,150,outline
+P07_HAG2013,69,2,Waiting times for elective surgery,150,152,outline
+P07_HAG2013,70,1,Chapter 7. Health expenditure and financing,153,155,outline
+P07_HAG2013,71,2,Health expenditure per capita,154,156,outline
+P07_HAG2013,72,2,Health expenditure in relation to GDP,156,158,outline
+P07_HAG2013,73,2,Health expenditure by function,158,160,outline
+P07_HAG2013,74,2,Pharmaceutical expenditure,160,162,outline
+P07_HAG2013,75,2,Expenditure by disease and age,162,164,outline
+P07_HAG2013,76,2,Financing of health care,164,166,outline
+P07_HAG2013,77,2,Trade in health services,166,168,outline
+P07_HAG2013,78,1,Chapter 8. Ageing and long-term care,169,171,outline
+P07_HAG2013,79,2,Demographic trends,170,172,outline
+P07_HAG2013,80,2,Life expectancy and healthy life expectancy at age 65,172,174,outline
+P07_HAG2013,81,2,Self-reported health and disability at age 65,174,176,outline
+P07_HAG2013,82,2,Dementia prevalence,176,178,outline
+P07_HAG2013,83,2,Recipients of long-term care,178,180,outline
+P07_HAG2013,84,2,Informal carers,180,182,outline
+P07_HAG2013,85,2,Long-term care workers,182,184,outline
+P07_HAG2013,87,2,Long-term care beds in institutions and hospitals,184,186,outline
+P07_HAG2013,88,2,Long-term care expenditure,186,188,outline
+P07_HAG2013,89,1,Bibliography,189,191,outline
+P07_HAG2013,90,1,and health expenditure and financing,203,205,outline
+P08_HAG2015,1,1,Executive summary,9,11,outline
+P08_HAG2015,2,1,Reader’s guide,13,15,outline
+P08_HAG2015,3,1,Chapter 1. Dashboards of health indicators,17,19,outline
+P08_HAG2015,4,2,Health status,19,21,outline
+P08_HAG2015,5,2,Risk factors to health,20,22,outline
+P08_HAG2015,6,2,Access to care,20,22,outline
+P08_HAG2015,7,2,Quality of care,21,23,outline
+P08_HAG2015,8,2,Health care resources,21,23,outline
+P08_HAG2015,9,1,Chapter 2. Pharmaceutical spending trends and future challenges,29,31,outline
+P08_HAG2015,10,2,Introduction,30,32,outline
+P08_HAG2015,11,2,One in every five health dollars is spent on pharmaceuticals,30,32,outline
+P08_HAG2015,12,2,The share of private funding of pharmaceuticals increases,32,34,outline
+P08_HAG2015,13,2,and therapeutic mix,34,36,manual
+P08_HAG2015,14,2,Drivers of spending growth vary across therapeutic areas,38,40,outline
+P08_HAG2015,15,2,New challenges in the pharmaceutical market,40,42,outline
+P08_HAG2015,16,2,Conclusions,41,43,outline
+P08_HAG2015,17,2,Notes,42,44,outline
+P08_HAG2015,18,2,References,42,44,outline
+P08_HAG2015,19,1,Chapter 3. Health status,45,47,outline
+P08_HAG2015,20,2,Life expectancy at birth,46,48,outline
+P08_HAG2015,21,2,Life expectancy by sex and education level,48,50,outline
+P08_HAG2015,22,2,Mortality from cardiovascular diseases,50,52,outline
+P08_HAG2015,23,2,Mortality from cancer,52,54,outline
+P08_HAG2015,24,2,Mortality from transport accidents,54,56,outline
+P08_HAG2015,25,2,Suicide,56,58,outline
+P08_HAG2015,26,2,Infant mortality,58,60,outline
+P08_HAG2015,27,2,Infant health: Low birth weight,60,62,outline
+P08_HAG2015,28,2,Perceived health status,62,64,outline
+P08_HAG2015,29,2,Cancer incidence,64,66,outline
+P08_HAG2015,30,1,Chapter 4. Non-medical determinants of health,67,69,outline
+P08_HAG2015,31,2,Tobacco consumption among adults,68,70,outline
+P08_HAG2015,32,2,Alcohol consumption among adults,70,72,outline
+P08_HAG2015,33,2,Fruit and vegetable consumption among adults,72,74,outline
+P08_HAG2015,34,2,Obesity among adults,74,76,outline
+P08_HAG2015,35,2,Overweight and obesity among children,76,78,outline
+P08_HAG2015,37,1,Chapter 5. Health workforce,79,81,outline
+P08_HAG2015,38,2,Doctors (overall number),80,82,outline
+P08_HAG2015,39,2,"Doctors by age, sex and category",82,84,outline
+P08_HAG2015,40,2,Medical graduates,84,86,outline
+P08_HAG2015,41,2,International migration of doctors,86,88,outline
+P08_HAG2015,42,2,Remuneration of doctors (general practitioners and specialists),88,90,outline
+P08_HAG2015,43,2,Nurses,90,92,outline
+P08_HAG2015,44,2,Nursing graduates,92,94,outline
+P08_HAG2015,45,2,International migration of nurses,94,96,outline
+P08_HAG2015,46,2,Remuneration of nurses,96,98,outline
+P08_HAG2015,47,1,Chapter 6. Health care activities,99,101,outline
+P08_HAG2015,48,2,Consultations with doctors,100,102,outline
+P08_HAG2015,49,2,Medical technologies,102,104,outline
+P08_HAG2015,50,2,Hospital beds,104,106,outline
+P08_HAG2015,51,2,Hospital discharges,106,108,outline
+P08_HAG2015,52,2,Average length of stay in hospitals,108,110,outline
+P08_HAG2015,53,2,Cardiac procedures,110,112,outline
+P08_HAG2015,54,2,Hip and knee replacement,112,114,outline
+P08_HAG2015,55,2,Caesarean sections,114,116,outline
+P08_HAG2015,56,2,Ambulatory surgery,116,118,outline
+P08_HAG2015,57,1,Chapter 7. Access to care,119,121,outline
+P08_HAG2015,58,2,Coverage for health care,120,122,outline
+P08_HAG2015,59,2,Unmet needs for medical care and dental care,122,124,outline
+P08_HAG2015,60,2,Out-of-pocket medical expenditure,124,126,outline
+P08_HAG2015,61,2,Geographic distribution of doctors,126,128,outline
+P08_HAG2015,62,2,Waiting times for elective surgery,128,130,outline
+P08_HAG2015,63,1,Chapter 8. Quality of care,131,133,outline
+P08_HAG2015,64,2,Avoidable hospital admissions,132,134,outline
+P08_HAG2015,65,2,Diabetes care,134,136,outline
+P08_HAG2015,66,2,Prescribing in primary care,136,138,outline
+P08_HAG2015,67,2,Mortality following acute myocardial infarction (AMI),138,140,outline
+P08_HAG2015,68,2,Mortality following stroke,140,142,outline
+P08_HAG2015,69,2,Waiting times for hip fracture surgery,142,144,outline
+P08_HAG2015,70,2,Surgical complications,144,146,outline
+P08_HAG2015,71,2,Obstetric trauma,146,148,outline
+P08_HAG2015,72,2,Care for people with mental health disorders,148,150,outline
+P08_HAG2015,73,2,"Screening, survival and mortality for cervical cancer",150,152,outline
+P08_HAG2015,74,2,"Screening, survival and mortality for breast cancer",152,154,outline
+P08_HAG2015,75,2,Survival and mortality for colorectal cancer,154,156,outline
+P08_HAG2015,76,2,Childhood vaccination programme,156,158,outline
+P08_HAG2015,77,2,Influenza vaccination for older people,158,160,outline
+P08_HAG2015,78,2,Patient experience with ambulatory care,160,162,outline
+P08_HAG2015,79,1,Chapter 9. Health expenditure and financing,163,165,outline
+P08_HAG2015,80,2,Health expenditure per capita,164,166,outline
+P08_HAG2015,81,2,Health expenditure in relation to GDP,166,168,outline
+P08_HAG2015,82,2,Health expenditure by function,168,170,outline
+P08_HAG2015,83,2,Financing of health care,170,172,outline
+P08_HAG2015,85,2,Expenditure by disease and age,172,174,outline
+P08_HAG2015,86,2,Capital expenditure in the health sector,174,176,outline
+P08_HAG2015,87,1,Chapter 10. Pharmaceutical sector,177,179,outline
+P08_HAG2015,88,2,Pharmaceutical expenditure,178,180,outline
+P08_HAG2015,89,2,Financing of pharmaceutical expenditure,180,182,outline
+P08_HAG2015,90,2,Pharmacists and pharmacies,182,184,outline
+P08_HAG2015,91,2,Pharmaceutical consumption,184,186,outline
+P08_HAG2015,92,2,Share of generic market,186,188,outline
+P08_HAG2015,93,2,Research and development in the pharmaceutical sector,188,190,outline
+P08_HAG2015,94,1,Chapter 11. Ageing and long-term care,191,193,outline
+P08_HAG2015,95,2,Demographic trends,192,194,outline
+P08_HAG2015,96,2,Life expectancy and healthy life expectancy at age 65,194,196,outline
+P08_HAG2015,97,2,Self-reported health and disability at age 65,196,198,outline
+P08_HAG2015,98,2,Dementia prevalence,198,200,outline
+P08_HAG2015,99,2,Recipients of long-term care,200,202,outline
+P08_HAG2015,100,2,Informal carers,202,204,outline
+P08_HAG2015,101,2,Long-term care workers,204,206,outline
+P08_HAG2015,102,2,Long-term care beds in institutions and hospitals,206,208,outline
+P08_HAG2015,103,2,Long-term care expenditure,208,210,outline
+P08_HAG2015,104,1,and health expenditure and financing,211,213,outline
+P09_HAG2017,0,1,Executive summary,9,11,outline
+P09_HAG2017,1,1,Reader’s guide,13,15,outline
+P09_HAG2017,2,1,Chapter 1.	 Indicator overview: OECD snapshots and country dashboards,17,19,outline
+P09_HAG2017,3,2,OECD snapshots and country dashboards,18,20,outline
+P09_HAG2017,4,2,Health status,20,22,outline
+P09_HAG2017,5,2,Risk factors for health,23,25,outline
+P09_HAG2017,6,2,Access to care,25,27,outline
+P09_HAG2017,7,2,Quality and outcomes of care,27,29,outline
+P09_HAG2017,8,2,Health care resources,29,31,outline
+P09_HAG2017,9,1,A cross-country analysis of OECD member states,31,33,manual
+P09_HAG2017,10,2,Introduction,32,34,outline
+P09_HAG2017,11,2,Understanding the determinants of health,33,35,outline
+P09_HAG2017,12,2,healthier lifestyles and improving socio-economic conditions,34,36,manual
+P09_HAG2017,13,2,and a person’s living environment affect health is essential for policy,39,41,manual
+P09_HAG2017,14,2,Conclusion,41,43,outline
+P09_HAG2017,15,2,Notes,42,44,outline
+P09_HAG2017,16,2,References,42,44,outline
+P09_HAG2017,17,1,Chapter 3.	 Health status,47,49,outline
+P09_HAG2017,18,2,Life expectancy at birth,48,50,outline
+P09_HAG2017,19,2,Life expectancy by sex and education level,50,52,outline
+P09_HAG2017,20,2,Main causes of mortality,52,54,outline
+P09_HAG2017,21,2,Mortality from circulatory diseases,54,56,outline
+P09_HAG2017,22,2,Mortality from cancer,56,58,outline
+P09_HAG2017,23,2,Infant health,58,60,outline
+P09_HAG2017,24,2,Mental health,60,62,outline
+P09_HAG2017,25,2,Perceived health status,62,64,outline
+P09_HAG2017,26,2,Cancer incidence,64,66,outline
+P09_HAG2017,27,2,Diabetes prevalence,66,68,outline
+P09_HAG2017,28,1,Chapter 4.	 Risk factors for health,69,71,outline
+P09_HAG2017,29,2,Smoking among adults,70,72,outline
+P09_HAG2017,30,2,Alcohol consumption among adults,72,74,outline
+P09_HAG2017,31,2,Smoking and alcohol consumption among children,74,76,outline
+P09_HAG2017,32,2,Healthy lifestyles among adults,76,78,outline
+P09_HAG2017,33,2,Healthy lifestyles among children,78,80,outline
+P09_HAG2017,34,2,Overweight and obesity among adults,80,82,outline
+P09_HAG2017,35,2,Overweight and obesity among children,82,84,outline
+P09_HAG2017,36,2,Air pollution,84,86,outline
+P09_HAG2017,37,1,Chapter 5.	 Access to care,87,89,outline
+P09_HAG2017,38,2,Population coverage for health care,88,90,outline
+P09_HAG2017,39,2,Unmet needs for health care due to cost,90,92,outline
+P09_HAG2017,40,2,Out-of-pocket medical expenditure,92,94,outline
+P09_HAG2017,41,2,Geographic distribution of doctors,94,96,outline
+P09_HAG2017,42,2,Waiting times for elective surgery,96,98,outline
+P09_HAG2017,43,1,Chapter 6.	 Quality and outcomes of care,99,101,outline
+P09_HAG2017,44,2,Patient experience with ambulatory care,100,102,outline
+P09_HAG2017,45,2,Prescribing in primary care,102,104,outline
+P09_HAG2017,46,2,Avoidable hospital admissions,104,106,outline
+P09_HAG2017,47,2,Diabetes care,106,108,outline
+P09_HAG2017,48,2,Mortality following ischaemic stroke,108,110,outline
+P09_HAG2017,49,2,Mortality following acute myocardial infarction (AMI),110,112,outline
+P09_HAG2017,50,2,Hospital mortality rates,112,114,outline
+P09_HAG2017,51,2,Waiting times for hip fracture surgery,114,116,outline
+P09_HAG2017,52,2,Surgical complications,116,118,outline
+P09_HAG2017,53,2,Obstetric trauma,118,120,outline
+P09_HAG2017,54,2,Care for people with mental health disorders,120,122,outline
+P09_HAG2017,55,2,"Screening, survival and mortality for breast cancer",122,124,outline
+P09_HAG2017,56,2,Survival and mortality for colorectal cancer,124,126,outline
+P09_HAG2017,57,2,Survival and mortality for leukaemia in children,126,128,outline
+P09_HAG2017,58,2,Vaccinations,128,130,outline
+P09_HAG2017,59,1,Chapter 7.	 Health expenditure,131,133,outline
+P09_HAG2017,60,2,Health expenditure per capita,132,134,outline
+P09_HAG2017,61,2,Health expenditure in relation to GDP,134,136,outline
+P09_HAG2017,62,2,Financing of health care,136,138,outline
+P09_HAG2017,63,2,Sources of health care financing,138,140,outline
+P09_HAG2017,64,2,Health expenditure by type of service,140,142,outline
+P09_HAG2017,65,2,Health expenditure by provider,142,144,outline
+P09_HAG2017,66,2,Capital expenditure in the health sector,144,146,outline
+P09_HAG2017,67,1,Chapter 8.	 Health workforce,147,149,outline
+P09_HAG2017,68,2,Health and social care workforce,148,150,outline
+P09_HAG2017,69,2,Doctors (overall number),150,152,outline
+P09_HAG2017,70,2,"Doctors by age, sex and category",152,154,outline
+P09_HAG2017,71,2,Medical graduates,154,156,outline
+P09_HAG2017,72,2,Remuneration of doctors (general practitioners and specialists),156,158,outline
+P09_HAG2017,73,2,Nurses,158,160,outline
+P09_HAG2017,74,2,Nursing graduates,160,162,outline
+P09_HAG2017,75,2,Remuneration of nurses,162,164,outline
+P09_HAG2017,76,2,Foreign-trained doctors and nurses,164,166,outline
+P09_HAG2017,77,1,Chapter 9.	 Health care activities,167,169,outline
+P09_HAG2017,78,2,Consultations with doctors,168,170,outline
+P09_HAG2017,79,2,Medical technologies,170,172,outline
+P09_HAG2017,80,2,Hospital beds,172,174,outline
+P09_HAG2017,81,2,Hospital discharges,174,176,outline
+P09_HAG2017,82,2,Average length of stay in hospitals,176,178,outline
+P09_HAG2017,83,2,Hip and knee replacement,178,180,outline
+P09_HAG2017,84,2,Caesarean sections,180,182,outline
+P09_HAG2017,85,2,Ambulatory surgery,182,184,outline
+P09_HAG2017,86,1,Chapter 10.	 Pharmaceutical sector,185,187,outline
+P09_HAG2017,87,2,Pharmaceutical expenditure,186,188,outline
+P09_HAG2017,88,2,Pharmacists and pharmacies,188,190,outline
+P09_HAG2017,89,2,Pharmaceutical consumption,190,192,outline
+P09_HAG2017,90,2,Generics and biosimilars,192,194,outline
+P09_HAG2017,91,2,Research and development in the pharmaceutical sector,194,196,outline
+P09_HAG2017,92,1,Chapter 11.	 Ageing and long-term care,197,199,outline
+P09_HAG2017,93,2,Demographic trends,198,200,outline
+P09_HAG2017,94,2,Life expectancy and healthy life expectancy at age 65,200,202,outline
+P09_HAG2017,95,2,Self-reported health and disability at age 65,202,204,outline
+P09_HAG2017,96,2,Dementia prevalence,204,206,outline
+P09_HAG2017,97,2,Recipients of long-term care,206,208,outline
+P09_HAG2017,98,2,Informal carers,208,210,outline
+P09_HAG2017,99,2,Long-term care workers,210,212,outline
+P09_HAG2017,100,2,Long-term care beds in institutions and hospitals,212,214,outline
+P09_HAG2017,101,2,Long-term care expenditure,214,216,outline
+P10_HAG2019,0,1,Executive summary,9,11,outline
+P10_HAG2019,1,1,Reader’s guide,13,15,outline
+P10_HAG2019,2,1,trends,19,21,manual
+P10_HAG2019,3,2,Introduction,20,22,outline
+P10_HAG2019,4,2,Health status,24,26,outline
+P10_HAG2019,5,2,Risk factors for health,26,28,outline
+P10_HAG2019,6,2,Access to care,28,30,outline
+P10_HAG2019,7,2,Quality of care,30,32,outline
+P10_HAG2019,8,2,Health care resources,32,34,outline
+P10_HAG2019,9,2,"health outcomes, and more health professionals?",34,36,manual
+P10_HAG2019,10,1,Chapter 2. Measuring what matters for people-centred health systems,39,41,outline
+P10_HAG2019,11,2,Introduction,40,42,outline
+P10_HAG2019,12,2,A people-centred health system needs to measure what matters to patients,40,42,outline
+P10_HAG2019,13,2,Joint replacement rates are rising but are patients reporting improvement?,44,46,outline
+P10_HAG2019,14,2,treatment choices,50,52,manual
+P10_HAG2019,15,2,care,56,58,manual
+P10_HAG2019,16,2,Conclusion,59,61,outline
+P10_HAG2019,17,1,Chapter 3. Health status,65,67,outline
+P10_HAG2019,18,2,Trends in life expectancy,66,68,outline
+P10_HAG2019,19,2,Life expectancy by sex and education level,68,70,outline
+P10_HAG2019,20,2,Main causes of mortality,70,72,outline
+P10_HAG2019,21,2,Avoidable mortality (preventable and treatable),72,74,outline
+P10_HAG2019,22,2,Mortality from circulatory diseases,74,76,outline
+P10_HAG2019,23,2,Cancer incidence and mortality,76,78,outline
+P10_HAG2019,24,2,Chronic disease morbidity,78,80,outline
+P10_HAG2019,25,2,Infant health,80,82,outline
+P10_HAG2019,26,2,Mental health,82,84,outline
+P10_HAG2019,27,2,Self-rated health,84,86,outline
+P10_HAG2019,28,1,Chapter 4. Risk factors for health,87,89,outline
+P10_HAG2019,29,2,Smoking among adults,88,90,outline
+P10_HAG2019,30,2,Alcohol consumption among adults,90,92,outline
+P10_HAG2019,31,2,Opioids use,92,94,outline
+P10_HAG2019,33,2,Diet and physical activity among adults,94,96,outline
+P10_HAG2019,34,2,Overweight and obesity among adults,96,98,outline
+P10_HAG2019,35,2,Overweight and obesity among children,98,100,outline
+P10_HAG2019,36,2,Air pollution and extreme temperatures,100,102,outline
+P10_HAG2019,37,1,Chapter 5. Access to care,103,105,outline
+P10_HAG2019,38,2,Population coverage for health care,104,106,outline
+P10_HAG2019,39,2,Extent of health care coverage,106,108,outline
+P10_HAG2019,40,2,Use of primary care services,108,110,outline
+P10_HAG2019,41,2,Unmet need for health care,110,112,outline
+P10_HAG2019,42,2,Financial hardship and out-of-pocket expenditure,112,114,outline
+P10_HAG2019,43,2,Geographic distribution of doctors,114,116,outline
+P10_HAG2019,44,2,Waiting times for elective surgery,116,118,outline
+P10_HAG2019,45,1,Chapter 6. Quality and outcomes of care,119,121,outline
+P10_HAG2019,46,2,Safe primary care – prescribing,120,122,outline
+P10_HAG2019,47,2,Safe acute care – surgical complications and health care-associated infections,122,124,outline
+P10_HAG2019,48,2,Safe acute care – obstetric trauma,124,126,outline
+P10_HAG2019,49,2,Avoidable hospital admissions,126,128,outline
+P10_HAG2019,50,2,Diabetes care,128,130,outline
+P10_HAG2019,51,2,Mortality following ischaemic stroke,130,132,outline
+P10_HAG2019,52,2,Mortality following acute myocardial infarction (AMI),132,134,outline
+P10_HAG2019,53,2,Hip and knee surgery,134,136,outline
+P10_HAG2019,54,2,Care for people with mental health disorders,136,138,outline
+P10_HAG2019,55,2,Breast cancer outcomes,138,140,outline
+P10_HAG2019,56,2,Screening and survival for colorectal cancer,140,142,outline
+P10_HAG2019,57,2,Survival for other major cancers,142,144,outline
+P10_HAG2019,58,2,Vaccinations,144,146,outline
+P10_HAG2019,59,2,Patient experiences of ambulatory care,146,148,outline
+P10_HAG2019,60,1,Chapter 7. Health expenditure,149,151,outline
+P10_HAG2019,61,2,Health expenditure per capita,150,152,outline
+P10_HAG2019,62,2,Health expenditure in relation to GDP,152,154,outline
+P10_HAG2019,63,2,Prices in the health sector,154,156,outline
+P10_HAG2019,64,2,Health expenditure by financing scheme,156,158,outline
+P10_HAG2019,65,2,Public funding of health spending,158,160,outline
+P10_HAG2019,66,2,Health expenditure by type of service,160,162,outline
+P10_HAG2019,67,2,Health expenditure by provider,162,164,outline
+P10_HAG2019,68,2,Capital expenditure in the health sector,164,166,outline
+P10_HAG2019,69,2,Projections of health expenditure,166,168,outline
+P10_HAG2019,70,1,Chapter 8. Health workforce,169,171,outline
+P10_HAG2019,71,2,Health and social care workforce,170,172,outline
+P10_HAG2019,72,2,Doctors (overall number),172,174,outline
+P10_HAG2019,73,2,"Doctors (by age, sex and category)",174,176,outline
+P10_HAG2019,74,2,Remuneration of doctors (general practitioners and specialists),176,178,outline
+P10_HAG2019,75,2,Nurses,178,180,outline
+P10_HAG2019,76,2,Remuneration of nurses,180,182,outline
+P10_HAG2019,77,2,Medical graduates,182,184,outline
+P10_HAG2019,78,2,Medical graduates. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 182,6,8,manual
+P10_HAG2019,79,2,Nursing graduates,184,186,outline
+P10_HAG2019,80,2,International migration of doctors and nurses,186,188,outline
+P10_HAG2019,81,1,Chapter 9. Health care activities,189,191,outline
+P10_HAG2019,82,2,Consultations with doctors,190,192,outline
+P10_HAG2019,83,2,Medical technologies,192,194,outline
+P10_HAG2019,84,2,Hospital beds and discharge rates,194,196,outline
+P10_HAG2019,85,2,Average length of stay in hospitals,196,198,outline
+P10_HAG2019,86,2,Hip and knee replacement,198,200,outline
+P10_HAG2019,87,2,Caesarean sections,200,202,outline
+P10_HAG2019,88,2,Ambulatory surgery,202,204,outline
+P10_HAG2019,89,1,Chapter 10. Pharmaceutical sector,205,207,outline
+P10_HAG2019,90,2,Pharmaceutical expenditure,206,208,outline
+P10_HAG2019,91,2,Pharmacists and pharmacies,208,210,outline
+P10_HAG2019,92,2,Pharmaceutical consumption,210,212,outline
+P10_HAG2019,93,2,Generics and biosimilars,212,214,outline
+P10_HAG2019,94,2,Research and development in the pharmaceutical sector,214,216,outline
+P10_HAG2019,95,1,Chapter 11. Ageing and long-term care,217,219,outline
+P10_HAG2019,96,2,Demographic trends,218,220,outline
+P10_HAG2019,97,2,Life expectancy and healthy life expectancy at age 65,220,222,outline
+P10_HAG2019,98,2,Self-rated health and disability at age 65 and over,222,224,outline
+P10_HAG2019,99,2,Dementia,224,226,outline
+P10_HAG2019,100,2,Safe prescribing in older populations,226,228,outline
+P10_HAG2019,101,2,Safe long-term care,228,230,outline
+P10_HAG2019,102,2,Recipients of long-term care,230,232,outline
+P10_HAG2019,103,2,Informal carers,232,234,outline
+P10_HAG2019,104,2,Long-term care workers,234,236,outline
+P10_HAG2019,105,2,Long-term beds in facilities and hospitals,236,238,outline
+P10_HAG2019,106,2,Long-term care spending and unit costs,238,240,outline
+P11_HAG2021,0,1,Reader’s guide,9,11,outline
+P11_HAG2021,1,1,Executive summary,13,15,outline
+P11_HAG2021,2,1,Chapter 1. Indicator overview: Country dashboards and major trends,17,19,outline
+P11_HAG2021,3,2,Introduction,18,20,outline
+P11_HAG2021,4,2,Health status,22,24,outline
+P11_HAG2021,5,2,Risk factors for health,24,26,outline
+P11_HAG2021,6,2,Access to care,26,28,outline
+P11_HAG2021,7,2,Quality of care,28,30,outline
+P11_HAG2021,8,2,Health system capacity and resources,30,32,outline
+P11_HAG2021,9,2,COVID‑19,32,34,outline
+P11_HAG2021,10,2,outcomes?,34,36,manual
+P11_HAG2021,11,1,Chapter 2. The health impact of COVID‑19,37,39,outline
+P11_HAG2021,12,2,Introduction,38,40,outline
+P11_HAG2021,13,2,The direct impact of COVID‑19,39,41,outline
+P11_HAG2021,14,2,COVID‑19 has disproportionately hit vulnerable populations,49,51,outline
+P11_HAG2021,15,2,The longer-term impacts of COVID‑19 on health systems and society are still emerging,54,56,outline
+P11_HAG2021,16,2,Eighteen months into the pandemic – where do we stand?,65,67,outline
+P11_HAG2021,17,2,References,66,68,outline
+P11_HAG2021,18,2,Annex 2.A. Data on excess mortality and COVID‑19 deaths,75,77,outline
+P11_HAG2021,19,1,Chapter 3. Health status,79,81,outline
+P11_HAG2021,20,2,Trends in life expectancy,80,82,outline
+P11_HAG2021,21,2,Life expectancy by sex and education level,82,84,outline
+P11_HAG2021,22,2,Excess mortality,84,86,outline
+P11_HAG2021,23,2,Main causes of mortality,86,88,outline
+P11_HAG2021,24,2,Avoidable mortality (preventable and treatable),88,90,outline
+P11_HAG2021,25,2,Mortality from circulatory diseases,90,92,outline
+P11_HAG2021,26,2,Cancer incidence and mortality,92,94,outline
+P11_HAG2021,27,2,Chronic conditions,94,96,outline
+P11_HAG2021,28,2,"Infant, child and adolescent health",96,98,outline
+P11_HAG2021,29,2,Mental health,98,100,outline
+P11_HAG2021,30,2,Self-rated health,100,102,outline
+P11_HAG2021,31,2,References,102,104,outline
+P11_HAG2021,32,1,Chapter 4. Risk factors for health,105,107,outline
+P11_HAG2021,33,2,Smoking among adults,106,108,outline
+P11_HAG2021,34,2,Alcohol consumption among adults,108,110,outline
+P11_HAG2021,35,2,Smoking and alcohol consumption among adolescents,110,112,outline
+P11_HAG2021,36,2,Diet and physical activity among adults,112,114,outline
+P11_HAG2021,38,2,Diet and physical activity among adolescents,114,116,outline
+P11_HAG2021,39,2,Overweight and obesity among adults,116,118,outline
+P11_HAG2021,40,2,Overweight and obesity among adolescents,118,120,outline
+P11_HAG2021,41,2,Air pollution and environmental degradation,120,122,outline
+P11_HAG2021,42,2,References,122,124,outline
+P11_HAG2021,43,1,"Chapter 5. Access: Affordability, availability and use of services",125,127,outline
+P11_HAG2021,44,2,Population coverage for health care,126,128,outline
+P11_HAG2021,45,2,Unmet needs for health care,128,130,outline
+P11_HAG2021,46,2,Extent of health care coverage,130,132,outline
+P11_HAG2021,47,2,Financial hardship and out-of-pocket expenditure,132,134,outline
+P11_HAG2021,48,2,Consultations with doctors,134,136,outline
+P11_HAG2021,49,2,Digital health,136,138,outline
+P11_HAG2021,50,2,Hospital beds and occupancy,138,140,outline
+P11_HAG2021,51,2,Hospital discharges and average length of stay,140,142,outline
+P11_HAG2021,52,2,Diagnostic technologies,142,144,outline
+P11_HAG2021,53,2,Hip and knee replacement,144,146,outline
+P11_HAG2021,54,2,Ambulatory surgery,146,148,outline
+P11_HAG2021,55,2,Waiting times for elective surgery,148,150,outline
+P11_HAG2021,56,2,References,150,152,outline
+P11_HAG2021,57,1,Chapter 6. Quality and outcomes of care,153,155,outline
+P11_HAG2021,58,2,Routine vaccinations,154,156,outline
+P11_HAG2021,59,2,Safe prescribing in primary care,156,158,outline
+P11_HAG2021,60,2,People‑centredness of ambulatory care,158,160,outline
+P11_HAG2021,61,2,Avoidable hospital admissions,160,162,outline
+P11_HAG2021,62,2,Diabetes care,162,164,outline
+P11_HAG2021,63,2,Mortality following acute myocardial infarction (AMI),164,166,outline
+P11_HAG2021,64,2,Mortality following ischaemic stroke,166,168,outline
+P11_HAG2021,65,2,Hip and knee surgery,168,170,outline
+P11_HAG2021,66,2,Safe acute care – surgical complications and obstetric trauma,170,172,outline
+P11_HAG2021,67,2,Safe acute care – workplace culture and patient experiences,172,174,outline
+P11_HAG2021,68,2,Care for people with mental health disorders,174,176,outline
+P11_HAG2021,69,2,Breast cancer care,176,178,outline
+P11_HAG2021,70,2,Survival for other major cancers,178,180,outline
+P11_HAG2021,71,2,Integrated care,180,182,outline
+P11_HAG2021,72,2,References,182,184,outline
+P11_HAG2021,73,1,Chapter 7. Health expenditure,187,189,outline
+P11_HAG2021,74,2,Health expenditure in relation to GDP,188,190,outline
+P11_HAG2021,75,2,Health expenditure per capita,190,192,outline
+P11_HAG2021,76,2,Prices in the health sector,192,194,outline
+P11_HAG2021,77,2,Health expenditure by financing scheme,194,196,outline
+P11_HAG2021,78,2,Public funding of health spending,196,198,outline
+P11_HAG2021,79,2,Health expenditure by type of service,198,200,outline
+P11_HAG2021,80,2,Health expenditure on primary health care,200,202,outline
+P11_HAG2021,81,2,Health expenditure by provider,202,204,outline
+P11_HAG2021,82,2,Capital expenditure in the health sector,204,206,outline
+P11_HAG2021,83,2,References,206,208,outline
+P11_HAG2021,84,2,References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206,6,8,outline
+P11_HAG2021,85,1,Chapter 8. Health workforce,209,211,outline
+P11_HAG2021,86,2,Health and social care workforce,210,212,outline
+P11_HAG2021,87,2,Doctors (overall number),212,214,outline
+P11_HAG2021,88,2,"Doctors (by age, sex and category)",214,216,outline
+P11_HAG2021,89,2,Geographic distribution of doctors,216,218,outline
+P11_HAG2021,90,2,Remuneration of doctors (general practitioners and specialists),218,220,outline
+P11_HAG2021,91,2,Nurses,220,222,outline
+P11_HAG2021,92,2,Remuneration of nurses,222,224,outline
+P11_HAG2021,93,2,Hospital workers,224,226,outline
+P11_HAG2021,94,2,Medical graduates,226,228,outline
+P11_HAG2021,95,2,Nursing graduates,228,230,outline
+P11_HAG2021,96,2,International migration of doctors and nurses,230,232,outline
+P11_HAG2021,97,2,References,232,234,outline
+P11_HAG2021,98,1,Chapter 9. Pharmaceutical sector,235,237,outline
+P11_HAG2021,99,2,Pharmaceutical expenditure,236,238,outline
+P11_HAG2021,100,2,Pharmacists and pharmacies,238,240,outline
+P11_HAG2021,101,2,Pharmaceutical consumption,240,242,outline
+P11_HAG2021,102,2,Generics and biosimilars,242,244,outline
+P11_HAG2021,103,2,Pharmaceutical research and development,244,246,outline
+P11_HAG2021,104,2,References,246,248,outline
+P11_HAG2021,105,1,Chapter 10. Ageing and long-term care,249,251,outline
+P11_HAG2021,106,2,Demographic trends,250,252,outline
+P11_HAG2021,107,2,Life expectancy and healthy life expectancy at age 65,252,254,outline
+P11_HAG2021,108,2,Self-rated health and disability at age 65 and over,254,256,outline
+P11_HAG2021,109,2,Dementia,256,258,outline
+P11_HAG2021,110,2,Safe long-term care,258,260,outline
+P11_HAG2021,111,2,Access to long-term care,260,262,outline
+P11_HAG2021,112,2,Informal carers,262,264,outline
+P11_HAG2021,113,2,Long-term care workers,264,266,outline
+P11_HAG2021,114,2,Long-term care settings,266,268,outline
+P11_HAG2021,115,2,Long-term care spending and unit costs,268,270,outline
+P11_HAG2021,116,2,End-of-life care,270,272,outline
+P11_HAG2021,117,2,References,272,274,outline
+P12_HAG2023,0,1,Foreword,3,5,outline
+P12_HAG2023,1,1,Reader’s guide,9,11,outline
+P12_HAG2023,2,1,Executive summary,13,15,outline
+P12_HAG2023,3,1,1 Indicator overview: Country dashboards and major trends,17,19,outline
+P12_HAG2023,4,2,Introduction,18,20,outline
+P12_HAG2023,5,2,Health status,20,22,outline
+P12_HAG2023,6,2,Risk factors for health,22,24,outline
+P12_HAG2023,7,2,Access to care,24,26,outline
+P12_HAG2023,8,2,Quality of care,26,28,outline
+P12_HAG2023,9,2,Health system capacity and resources,28,30,outline
+P12_HAG2023,10,2,"To what extent does health spending translate into better health outcomes, access and quality of care?",30,32,outline
+P12_HAG2023,11,1,2 Digital health at a glance,33,35,outline
+P12_HAG2023,12,2,Introduction,34,36,outline
+P12_HAG2023,13,2,Framework for digital health readiness assessment,36,38,outline
+P12_HAG2023,14,2,Indicators of digital health readiness,40,42,outline
+P12_HAG2023,15,2,Assessing digital health as a determinant of health,54,56,outline
+P12_HAG2023,16,2,Concluding thoughts,56,58,outline
+P12_HAG2023,17,2,References,56,58,outline
+P12_HAG2023,18,2,Notes,58,60,outline
+P12_HAG2023,19,1,3 Health status,61,63,outline
+P12_HAG2023,20,2,Life expectancy at birth,62,64,outline
+P12_HAG2023,21,2,Trends in all-cause mortality,64,66,outline
+P12_HAG2023,22,2,Main causes of mortality,66,68,outline
+P12_HAG2023,23,2,Avoidable mortality (preventable and treatable),68,70,outline
+P12_HAG2023,24,2,Major public health threats,70,72,outline
+P12_HAG2023,25,2,Mortality from circulatory diseases,72,74,outline
+P12_HAG2023,26,2,Cancer mortality,74,76,outline
+P12_HAG2023,27,2,Chronic conditions,76,78,outline
+P12_HAG2023,28,2,Maternal and infant mortality,78,80,outline
+P12_HAG2023,29,2,Mental health,80,82,outline
+P12_HAG2023,30,2,Self-rated health,82,84,outline
+P12_HAG2023,31,1,4 Risk factors for health,85,87,outline
+P12_HAG2023,32,2,Smoking,86,88,outline
+P12_HAG2023,33,2,Alcohol consumption,88,90,outline
+P12_HAG2023,34,2,Illicit drug use,90,92,outline
+P12_HAG2023,35,2,Diet and physical activity,92,94,outline
+P12_HAG2023,36,2,Overweight and obesity,94,96,outline
+P12_HAG2023,37,2,Environment and health,96,98,outline
+P12_HAG2023,38,1,"5 Access: Affordability, availability and use of services",99,101,outline
+P12_HAG2023,39,2,Population coverage for healthcare,100,102,outline
+P12_HAG2023,40,2,Unmet needs for healthcare,102,104,outline
+P12_HAG2023,41,2,Extent of healthcare coverage,104,106,outline
+P12_HAG2023,42,2,Financial hardship and out-of-pocket expenditure,106,108,outline
+P12_HAG2023,43,2,Consultations with doctors,108,110,outline
+P12_HAG2023,44,2,Digital health,110,112,outline
+P12_HAG2023,45,2,Hospital beds and occupancy,112,114,outline
+P12_HAG2023,46,2,Hospital activity,114,116,outline
+P12_HAG2023,47,2,Diagnostic technologies,116,118,outline
+P12_HAG2023,48,2,Hip and knee replacement,118,120,outline
+P12_HAG2023,49,2,Ambulatory surgery,120,122,outline
+P12_HAG2023,50,2,Waiting times for elective surgery,122,124,outline
+P12_HAG2023,51,1,6 Quality and outcomes of care,125,127,outline
+P12_HAG2023,52,2,Routine vaccinations,126,128,outline
+P12_HAG2023,53,2,Cancer screening,128,130,outline
+P12_HAG2023,54,2,Safe prescribing in primary care,130,132,outline
+P12_HAG2023,55,2,Avoidable hospital admissions,132,134,outline
+P12_HAG2023,56,2,Diabetes care,134,136,outline
+P12_HAG2023,57,2,People-centredness of ambulatory care,136,138,outline
+P12_HAG2023,58,2,Safe acute care – workplace culture and patient experiences,138,140,outline
+P12_HAG2023,59,2,Safe acute care – surgical complications and obstetric trauma,140,142,outline
+P12_HAG2023,60,2,Mortality following acute myocardial infarction (AMI),142,144,outline
+P12_HAG2023,61,2,Mortality following ischaemic stroke,144,146,outline
+P12_HAG2023,62,2,Patient-reported outcomes in acute care,146,148,outline
+P12_HAG2023,63,2,Care for people with mental health disorders,148,150,outline
+P12_HAG2023,64,2,Integrated care,150,152,outline
+P12_HAG2023,65,1,7 Health expenditure,153,155,outline
+P12_HAG2023,66,2,Health expenditure in relation to GDP,154,156,outline
+P12_HAG2023,67,2,Health expenditure per capita,156,158,outline
+P12_HAG2023,68,2,Prices in the health sector,158,160,outline
+P12_HAG2023,69,2,Health expenditure by financing scheme,160,161,outline
+P12_HAG2023,70,2,Public funding of health spending,162,164,outline
+P12_HAG2023,71,2,Health expenditure by type of service,164,166,outline
+P12_HAG2023,72,2,Health expenditure on primary healthcare,166,168,outline
+P12_HAG2023,73,2,Health expenditure by provider,168,170,outline
+P12_HAG2023,74,2,Capital expenditure in the health sector,170,172,outline
+P12_HAG2023,75,1,8 Health workforce,173,175,outline
+P12_HAG2023,76,2,Health and social care workforce,174,176,outline
+P12_HAG2023,77,2,Doctors (overall number),176,178,outline
+P12_HAG2023,78,2,"Doctors (by age, sex and category)",178,180,outline
+P12_HAG2023,79,2,Geographic distribution of doctors,180,182,outline
+P12_HAG2023,80,2,Remuneration of doctors,182,184,outline
+P12_HAG2023,81,2,Nurses,184,186,outline
+P12_HAG2023,82,2,Remuneration of nurses,186,188,outline
+P12_HAG2023,83,2,Hospital workers,188,190,outline
+P12_HAG2023,84,2,Medical graduates,190,192,outline
+P12_HAG2023,85,2,Nursing graduates,192,194,outline
+P12_HAG2023,86,2,International migration of doctors and nurses,194,196,outline
+P12_HAG2023,87,1,9 Pharmaceutical sector,197,199,outline
+P12_HAG2023,88,2,Pharmaceutical expenditure,198,200,outline
+P12_HAG2023,89,2,Pharmacists and pharmacies,200,202,outline
+P12_HAG2023,90,2,Pharmaceutical consumption,202,204,outline
+P12_HAG2023,91,2,Generics and biosimilars,204,206,outline
+P12_HAG2023,92,2,Pharmaceutical research and development,206,208,outline
+P12_HAG2023,93,1,10 Ageing and long-term care,209,211,outline
+P12_HAG2023,94,2,Demographic trends,210,212,outline
+P12_HAG2023,95,2,Life expectancy and healthy life expectancy at age 65,212,214,outline
+P12_HAG2023,96,2,Self-rated health and disability at age 65 and over,214,216,outline
+P12_HAG2023,97,2,Dementia,216,218,outline
+P12_HAG2023,98,2,Safe long-term care,218,220,outline
+P12_HAG2023,99,2,Access to long-term care,220,222,outline
+P12_HAG2023,100,2,Informal carers,222,224,outline
+P12_HAG2023,101,2,Long-term care workers,224,226,outline
+P12_HAG2023,102,2,Long-term care settings,226,228,outline
+P12_HAG2023,103,2,Long-term care spending and unit costs,228,230,outline
+P12_HAG2023,104,2,End-of-life care,230,232,outline
+P13_HAG2025,0,1,Foreword,3,5,outline
+P13_HAG2025,1,1,Reader’s guide,7,9,outline
+P13_HAG2025,2,1,Executive summary,10,12,outline
+P13_HAG2025,3,1,1 Indicator overview: Country dashboards and major trends,13,15,outline
+P13_HAG2025,4,2,Introduction,14,16,outline
+P13_HAG2025,5,2,Health status,16,18,outline
+P13_HAG2025,6,2,Non-medical determinants and risk factors for health,18,20,outline
+P13_HAG2025,7,2,Access to care,20,22,outline
+P13_HAG2025,8,2,Quality of care,22,24,outline
+P13_HAG2025,9,2,Health system capacity and resources,24,26,outline
+P13_HAG2025,10,2,Cross-cutting dimensions of health system performance – quadrant charts,26,28,outline
+P13_HAG2025,11,2,Links to further indicators of cross-cutting health system performance,27,29,outline
+P13_HAG2025,12,2,References,28,30,outline
+P13_HAG2025,13,1,2 Which diseases affect men and women differently – and why this matters,29,31,outline
+P13_HAG2025,14,2,Introduction,31,33,outline
+P13_HAG2025,15,2,How do causes of mortality differ between women and men?,33,35,outline
+P13_HAG2025,16,2,"Despite living longer, women experience more prolonged physical and mental illness",40,42,outline
+P13_HAG2025,17,2,access to and experiences of healthcare,45,47,manual
+P13_HAG2025,18,2,Concluding thoughts,51,53,outline
+P13_HAG2025,19,2,References,51,53,outline
+P13_HAG2025,20,2,Notes,55,57,outline
+P13_HAG2025,21,1,3 Health status,57,59,outline
+P13_HAG2025,22,2,Life expectancy at birth,58,60,outline
+P13_HAG2025,23,2,Main causes of mortality,60,62,outline
+P13_HAG2025,24,2,Avoidable mortality (preventable and treatable),62,64,outline
+P13_HAG2025,25,2,Mortality from circulatory diseases,64,66,outline
+P13_HAG2025,26,2,Cancer incidence and mortality,66,68,outline
+P13_HAG2025,27,2,Maternal and infant mortality,68,70,outline
+P13_HAG2025,28,2,Adolescent health,70,72,outline
+P13_HAG2025,29,2,Chronic conditions,72,74,outline
+P13_HAG2025,30,2,Mental health,74,76,outline
+P13_HAG2025,31,2,Self-rated health,76,78,outline
+P13_HAG2025,32,1,4 Non-medical determinants and risk factors,79,81,outline
+P13_HAG2025,33,2,Smoking and vaping,80,82,outline
+P13_HAG2025,34,2,Illicit drug use,82,84,outline
+P13_HAG2025,35,2,"Smoking, vaping and cannabis use among adolescents",84,86,outline
+P13_HAG2025,36,2,Alcohol consumption,86,88,outline
+P13_HAG2025,37,2,Alcohol consumption among adolescents,88,90,outline
+P13_HAG2025,38,2,Nutrition and physical activity,90,92,outline
+P13_HAG2025,39,2,Nutrition and physical activity among adolescents,92,94,outline
+P13_HAG2025,40,2,Overweight and obesity,94,96,outline
+P13_HAG2025,41,2,Overweight and obesity among adolescents,96,98,outline
+P13_HAG2025,42,2,Environment and health,98,100,outline
+P13_HAG2025,43,1,5 Access and coverage,101,103,outline
+P13_HAG2025,44,2,Population coverage for healthcare,102,104,outline
+P13_HAG2025,45,2,Unmet needs for healthcare,104,106,outline
+P13_HAG2025,46,2,Extent of healthcare coverage,106,108,outline
+P13_HAG2025,47,2,Financial hardship and out-of-pocket expenditure,108,110,outline
+P13_HAG2025,48,2,Waiting times,110,112,outline
+P13_HAG2025,49,2,Physical access to services,112,114,outline
+P13_HAG2025,50,2,Consultations with doctors,114,116,outline
+P13_HAG2025,51,2,Hospital beds and occupancy,116,118,outline
+P13_HAG2025,52,2,Hospital activity,118,120,outline
+P13_HAG2025,53,2,Hip and knee replacement,120,122,outline
+P13_HAG2025,54,2,Ambulatory surgery,122,124,outline
+P13_HAG2025,55,1,6 Quality and outcomes of care,125,127,outline
+P13_HAG2025,56,2,Routine vaccinations,126,128,outline
+P13_HAG2025,57,2,Cancer screening,128,130,outline
+P13_HAG2025,58,2,Safe prescribing in primary care,130,132,outline
+P13_HAG2025,59,2,Avoidable hospital admissions,132,134,outline
+P13_HAG2025,60,2,Effective care for chronic conditions,134,136,outline
+P13_HAG2025,61,2,Person-centredness of primary care,136,138,outline
+P13_HAG2025,62,2,Safe acute care – workplace culture and patient experiences,138,140,outline
+P13_HAG2025,63,2,Safe acute care – surgical complications and handling of errors,140,142,outline
+P13_HAG2025,64,2,Mortality following acute myocardial infarction (AMI),142,144,outline
+P13_HAG2025,65,2,Mortality following ischaemic stroke,144,146,outline
+P13_HAG2025,66,2,Care for people with mental health disorders,146,148,outline
+P13_HAG2025,67,2,Patient-reported outcomes in hospital care,148,150,outline
+P13_HAG2025,68,2,Integrated care,150,152,outline
+P13_HAG2025,69,1,7 Health expenditure,153,155,outline
+P13_HAG2025,70,2,Health expenditure in relation to GDP,154,156,outline
+P13_HAG2025,71,2,Health expenditure per capita,156,158,outline
+P13_HAG2025,72,2,Prices in the health sector,158,160,outline
+P13_HAG2025,73,2,Health expenditure by financing scheme,160,162,outline
+P13_HAG2025,74,2,Public funding of health spending,162,164,outline
+P13_HAG2025,75,2,Health expenditure by type of service,164,166,outline
+P13_HAG2025,76,2,Health expenditure on prevention and primary healthcare,166,168,outline
+P13_HAG2025,77,2,Health expenditure by provider,168,170,outline
+P13_HAG2025,78,2,Capital expenditure in the health sector,170,172,outline
+P13_HAG2025,79,2,Spending on crisis preparedness and critical care capacities,172,174,outline
+P13_HAG2025,80,2,Health spending projections,174,176,outline
+P13_HAG2025,81,1,8 Health workforce,177,179,outline
+P13_HAG2025,82,2,Health and social care workforce,178,180,outline
+P13_HAG2025,83,2,Doctors (overall number and distribution),180,182,outline
+P13_HAG2025,84,2,"Doctors (by age, gender and category)",182,184,outline
+P13_HAG2025,85,2,Remuneration of general practitioners,184,186,outline
+P13_HAG2025,86,2,Remuneration of specialists,186,188,outline
+P13_HAG2025,87,2,Nurses,188,190,outline
+P13_HAG2025,88,2,Remuneration of nurses,190,192,outline
+P13_HAG2025,89,2,Hospital workers,192,194,outline
+P13_HAG2025,90,2,Medical graduates,194,196,outline
+P13_HAG2025,91,2,Nursing graduates,196,198,outline
+P13_HAG2025,92,2,International migration of doctors,198,200,outline
+P13_HAG2025,93,2,International migration of nurses,200,202,outline
+P13_HAG2025,94,1,"9 Pharmaceuticals, technologies, and digital health",203,205,outline
+P13_HAG2025,95,2,Pharmaceutical expenditure,204,206,outline
+P13_HAG2025,96,2,Pharmacists and pharmacies,206,208,outline
+P13_HAG2025,97,2,Pharmaceutical consumption,208,210,outline
+P13_HAG2025,98,2,Generics and biosimilars,210,212,outline
+P13_HAG2025,99,2,Diagnostic technologies,212,214,outline
+P13_HAG2025,100,2,Data and digital,214,216,outline
+P13_HAG2025,101,2,Pharmaceutical knowledge and innovation,216,218,outline
+P13_HAG2025,102,1,10 Ageing and long-term care,219,221,outline
+P13_HAG2025,103,2,Demographic trends,220,222,outline
+P13_HAG2025,104,2,Life expectancy and healthy life expectancy at older ages,222,224,outline
+P13_HAG2025,105,2,Self-rated health and disability at age 65 and over,224,226,outline
+P13_HAG2025,106,2,Dementia,226,228,outline
+P13_HAG2025,107,2,Safe long-term care,228,230,outline
+P13_HAG2025,108,2,Access to long-term care,230,232,outline
+P13_HAG2025,109,2,Informal carers,232,234,outline
+P13_HAG2025,110,2,Long-term care workers,234,236,outline
+P13_HAG2025,111,2,Long-term care settings,236,238,outline
+P13_HAG2025,112,2,Long-term care spending and unit costs,238,240,outline
+P13_HAG2025,113,2,End-of-life care,240,242,outline
