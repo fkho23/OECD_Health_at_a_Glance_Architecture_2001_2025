@@ -1,7 +1,7 @@
 {
  "title": "Information architecture of OECD Health at a Glance, 2001–2025: code and derived data",
  "upload_type": "software",
- "version": "1.0.0",
+ "version": "1.0.1",
  "description": "Code, inputs and derived data for a study of the document structure of 13 editions of the OECD report Health at a Glance (2001–2025): contents hierarchy, allocation of pages, indicator units, text density, in-text references and links to data. The reports and their extracted full text are not redistributed; DOIs, addresses and SHA-256 checksums are included.",
  "creators": [
   {

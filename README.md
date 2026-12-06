@@ -4,7 +4,7 @@ Code, inputs and derived data for the manuscript *Longitudinal Analysis of the I
 
 The study measures how 13 editions of the report are built: contents hierarchy, allocation of pages, indicator units, text density, in-text references and links to data.
 
-Repository: Furkan Karahüseyinoğlu, Munzur University, Tunceli, Türkiye (ORCID 0000-0003-1641-2387). Archive: https://doi.org/10.5281/zenodo.24902205
+Repository: Furkan Karahüseyinoğlu, Munzur University, Tunceli, Türkiye (ORCID 0000-0003-1641-2387). Archive (all versions): https://doi.org/10.5281/zenodo.24902204
 
 ## Contents
 
@@ -35,6 +35,10 @@ Analyses were run with Python 3.13.18.
 ## Use of large language models
 
 Claude (Anthropic) was used to write and run the extraction and analysis code and to compare measurements with the source pages.
+
+## Versions
+
+1.0.1: documentation and metadata only (README, CITATION, LICENSE). Code, inputs, tables and figures are the same as in 1.0.0.
 
 ## Licence
 
